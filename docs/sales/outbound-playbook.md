@@ -344,11 +344,13 @@ trader until checked.
 | 7. Invoice | Only after written approval of the design, and not before WSM has F-skatt and a moms number | Same |
 
 Getting paid (D-45): invoices come from an accounting program, monthly in advance. The offer and
-the terms state late interest, the 60 kr reminder fee and the steps in D-10. Late interest is the
-reference rate plus eight percentage points, which is 10 % a year through 31 December 2026; the
+the terms state late interest, the 60 kr reminder fee and the steps in D-10; a reminder fee can be
+charged only if it was agreed before the debt arose, so it has to be in the offer. Late interest is
+the reference rate plus eight percentage points, which is 10 % a year through 31 December 2026; the
 rate for the first half of 2027 was not yet set when this was written. The fixed 450 kr
 late-payment compensation comes from *lag (1981:739)* 4 a § and needs no prior agreement
-(R13 Q10); whether WSM charges it is Q-32. A plan B customer gets a credit check before the order
+(R13 Q10); whether WSM charges it is Q-32. The 60 kr and the condition for it come from secondary
+guides; the regulation text was not read (unverified). A plan B customer gets a credit check before the order
 confirmation. Plan on 15–25 % of invoices arriving late, so the paid date can lag the written yes
 by weeks. Professional-indemnity insurance is in place before the first customer site goes live
 (D-46).
@@ -655,7 +657,13 @@ Notes for the founders:
   brings that seller up.
 - **Objection 10:** the reply uses only what is decided (D-11, D-12). A possible extra promise —
   that customers get their site files at no cost if WSM closes down — is **Proposed (new)** and
-  must not be said until the founders have decided it and it is in the terms.
+  must not be said until the founders have decided it and it is in the terms. If the owner asks
+  what happens when WSM changes company form: the terms let WSM move the agreement to a company
+  that takes over the business, on the same terms (D-47).
+- **Objection 11:** "owning the site" is completed by a written transfer of the design and code
+  made for that customer, with the right to change it and pass it on. WSM keeps its shared
+  building blocks, and the customer gets a permanent licence to them (D-47). Say that it comes in
+  writing.
 - **Objection 12:** do-it-yourself builders cost roughly a hundred to a few hundred kronor a month
   plus the owner's own time (R08 section A, low-confidence figures). Do not quote a Wix price to a
   customer.
