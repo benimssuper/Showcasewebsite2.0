@@ -73,11 +73,11 @@ Goal: be able to contact the first businesses honestly and show them something g
 ### Company
 
 - [ ] **Both:** before anything is filed, each founder checks their own situation: student aid (CSN), unemployment support or a-kassa, another job, age under 18 (R10 §6) — by 10 Dec
-- [ ] **Sales lead:** check "WSM" as a company name, as a .se domain and as a trademark; search Svensk Handel's warning list for similar names; agree what WSM stands for — by 10 Dec
+- [ ] **Sales lead:** finish the [name check](docs/company/name-check-wsm.md) by hand (a welding firm is already registered as WSM AB); agree what WSM stands for and the longer name to register, with alternatives (D-50) — by 10 Dec
 - [ ] **Both:** write and sign the partnership agreement from [the outline](docs/company/founder-agreement-outline.md) — by 11 Dec, before filing (D-30)
 - [ ] **Sales lead:** file the handelsbolag in the verksamt.se e-service and, in the same flow, apply for F-skatt and moms registration (D-29, D-49) — **by 11 Dec**
 - [ ] **Sales lead:** file the beneficial-owner registration within four weeks of the company being registered
-- [ ] **Sales lead:** book a free advice session with NyföretagarCentrum / Start-Up Stockholm
+- [ ] **Sales lead:** book a free advice session with NyföretagarCentrum / Start-Up Stockholm; email Företagarna Tyresö to ask about the fee and the next meeting (R14)
 - [ ] **Sales lead:** start the business bank account application the day the organisation number arrives
 - [ ] **Sales lead:** choose bookkeeping and invoicing software; get three quotes for professional-indemnity insurance (D-46)
 - [ ] **Both:** customer terms v1 from [the outline](docs/company/customer-terms-outline.md), including the three clauses in D-47; have them read by a lawyer or a start-up adviser before the first customer signs
@@ -96,6 +96,7 @@ Goal: be able to contact the first businesses honestly and show them something g
 - [ ] **Sales lead:** tag every lead with its company form and source; complete the list from the free Bolagsverket and SCB data; start the do-not-contact list (D-42) — by 16 Dec
 - [ ] **Sales lead:** one-page legitimate-interest assessment and a privacy notice (D-42) — by 16 Dec
 - [ ] **Sales lead:** pipeline spreadsheet with the stages from the [playbook](docs/sales/outbound-playbook.md) — by 14 Dec
+- [ ] **Both:** count the Tyresö rows in the lead list and tag each with trade and "no site / weak site / has a site"; fewer than about 400 usable rows means the low case in R14 — by 16 Dec
 - [ ] **Both:** qualify and score the first 60 leads — by 16 Dec
 - [ ] **Both:** rehearse the [Swedish scripts](docs/sales/scripts-sv.md) on each other, ten calls each — by 16 Dec
 - [ ] **Both:** written offer and order-confirmation emails ready to send — by 18 Dec
@@ -133,7 +134,7 @@ Milestones:
 - [ ] **By 7 Feb:** assumptions in the finance model replaced with real numbers for the first time
 - [ ] **By 7 Mar (month 2):** 3 paying customers; change-request flow and uptime monitoring in use (M4)
 - [ ] **By 7 Mar:** first Google reviews from founding customers; first real example on the WSM site
-- [ ] **By 7 Mar:** Tyresö list running low? Open the next area (Haninge, Nacka, southern Stockholm)
+- [ ] **By 15 Feb:** start building the Haninge list; open Haninge when fewer than about 125 uncontacted Tyresö prospects remain (D-51)
 - [ ] **By 9 Apr (month 3):** 6 paying customers; 400 approaches made in total
 
 ### Checkpoint — Friday 9 April 2027 (D-06)

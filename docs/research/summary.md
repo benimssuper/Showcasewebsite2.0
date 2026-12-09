@@ -17,6 +17,18 @@ Nothing here is legal or tax advice._
 | Trades are the largest reachable group: 123,741 construction companies, 88 % with at most 4 employees. Hair: about 17,000 registered companies but about 8,500 real salons. Restaurants: 29,450 companies. Independent shops: about 11,300. | R09 §2 |
 | Restaurants carry the highest risk: about 3.3 % go bankrupt per year, against 1.26 % for all limited companies. | R09 §3 |
 
+## The local market
+
+| Finding | Source |
+|---|---|
+| Tyresö has about 4,300 active companies; more than nine in ten have fewer than ten employees. Registers list about 6,300, of which about 2,300 are sole traders. | R14 §1 |
+| Tyresö is a trades town: 24 % of its companies are in construction (15 % nationally), 26 % in business services, 11 % in retail. | R14 §1 |
+| Estimated reachable prospects in Tyresö: about 630 (low 310, high 1,100). At 31 approaches a week that is about 20 weeks. Enough for the three-month test in the base case; not enough for the year. | R14 §8 |
+| Haninge (about 7,500 companies) is the natural second area; Tyresö plus Haninge lasts about a year in the base case. | R14 §7 |
+| One local business network was found: Företagarna Tyresö, which runs a yearly business day and an award. | R14 §4 |
+| Local web competition is thin: one agency says it is based in Tyresö (from 10,000 kr). In Huddinge a competitor already sells from 995 kr a month with no binding period. | R14 §5 |
+| No counts per trade could be found for Tyresö. The founders' own lead list is the fastest way to get them. | R14 §2 |
+
 ## The buyer
 
 | Finding | Source |
@@ -126,6 +138,8 @@ Nothing here is legal or tax advice._
 | An HB makes both founders liable without limit | Insurance before the first site; triggers for the move to an AB (D-46, D-29) |
 | No conversion from HB to AB | Assignment clause in the customer terms from day one (D-47) |
 | Moving name servers breaks email | Website records only (D-48) |
+| Tyresö lasts about 20 weeks | Haninge next, list ready by mid-February (D-51) |
+| "WSM AB" already exists; three-letter names have been refused | Register a longer name, keep WSM as the brand (D-50) |
 
 ## What the research has not established yet
 
@@ -136,6 +150,6 @@ Nothing here is legal or tax advice._
 - Bolagsverket's own fee table and Skatteverket's current F-skatt processing time (the figures
   above come from secondary sources).
 - Current platform prices and terms for the proposed stack (R04).
-- How many reachable businesses there are in Tyresö and the neighbouring areas. The founders' own
-  lead list is the best source for this.
+- How many businesses of each trade Tyresö has. The estimate of 630 prospects rests on four assumed
+  rates; the founders' own lead list is the best source for a real count.
 - How much demand AI site builders are taking from done-for-you providers (R07).

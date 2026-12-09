@@ -23,7 +23,7 @@ questions that matter in the first weeks are answered in
 | R11 | [Sweden: outreach rules, reputation, payments](11-sweden-outreach-rules-reputation-and-payments.md) | Sweden | **Done and fact-checked** |
 | R12 | [The demo-first outbound model](12-outbound-demo-first-model.md) | Sweden + general | **Done and fact-checked** |
 | R13 | [Sweden: fifteen legal and tax facts, checked](13-sweden-verified-facts.md) | Sweden | **Done** — written by the fact-checker from the authorities' own pages |
-| R14 | The local market: Tyresö and its neighbours | Local | **To run** (run 2) |
+| R14 | [The local market: Tyresö and its neighbours](14-local-market-tyreso.md) | Local | Done, sourced. Fact-check in run 2 |
 
 Everything in the other documents that is still marked "(unverified)" is collected in the
 [verification backlog](verification-backlog.md).
@@ -49,6 +49,7 @@ Everything in the other documents that is still marked "(unverified)" is collect
   close rate); the pipeline from prospect scoring to going live; what may be used in an unsolicited
   design; funnel arithmetic comparing "design for everyone", the ladder and "ask first"; what WSM's
   own website must do.
+- **R14** — how many companies Tyresö and its neighbours have, Tyresö's industrial areas and centres, the one local business network found, local web competitors, an estimate of how many reachable prospects Tyresö holds and how many weeks that lasts, and which area to open next.
 - **R13** — fifteen questions, each with the short answer, the law and section, the source, a
   confidence level and what it means for WSM; plus a list of what is still unchecked.
 - **R01** — the same price mapping as R08 for the US, UK, Germany and the Netherlands.
@@ -75,14 +76,16 @@ Everything in the other documents that is still marked "(unverified)" is collect
 
 | Run | Content | Search allowance |
 |---|---|---|
-| 2 | R03, R04, R06, R07 and R14 (about 22–30 searches each) and a fact-check of the key prices in R08 and R09 | about 180 |
-| 3 | Fact-check of R01 and R02, a completeness review across all reports, the highest-priority items on the verification backlog, then an update of decisions and documents | about 150 |
+| 2 (started 9 December) | R03, R04, R06 and R07 (22–30 searches each), a fact-check of the figures WSM relies on in R08, R09 and R14, and a completeness review across all reports | about 150 |
+| 3 | Fact-check of R01 and R02 and of the run-2 reports, the highest-priority items on the verification backlog, then an update of decisions and documents | about 150 |
 | After 15 January 2027 | What the government's telephone-sales inquiry proposed, and whether it touches calls to businesses | a few |
 
 Workflow scripts are saved in [`../../tools/research/`](../../tools/research/):
 
 - `run1-sweden-pass2.workflow.js` — run 1 as it was executed (three capped researchers and the
   fifteen-question fact-check).
+- `run2-general.workflow.js` — run 2: four capped researchers, a fact-check of R08, R09 and R14,
+  and a completeness critic.
 - `docs-draft-reconcile-review.workflow.js` — the document pipeline: six writers, six editors who
   bring each document in line with new research, four reviewers.
 - `global-research.workflow.js` and `sweden-research.workflow.js` — the original, uncapped scripts

@@ -7,8 +7,8 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 | Area | Status |
 |---|---|
 | Founder interview | **Done** — 32 questions answered ([record](docs/founder-interview.md)) |
-| Decisions | **v1.1** — 49 decisions: 15 decided by the founders, 30 proposed, 4 partly proposed ([log](docs/decisions.md)) |
-| Research | **8 reports done**: R01, R02, R08, R09 (prices, market, business model) and R10–R13 (Swedish company and tax law, outreach rules, the demo-first method, fifteen checked legal facts). Still to run: R03, R04, R06, R07, a local-market report, and the fact-check of the first four ([index](docs/research/README.md)) |
+| Decisions | **v1.2** — 51 decisions: 15 decided by the founders, 32 proposed, 4 partly proposed ([log](docs/decisions.md)) |
+| Research | **9 reports done**: R01, R02, R08, R09 (prices, market, business model), R10–R13 (Swedish company and tax law, outreach rules, the demo-first method, fifteen checked legal facts) and R14 (the local market). Run 2 in progress: R03, R04, R06, R07 and the fact-check of R08, R09 and R14 ([index](docs/research/README.md)) |
 | Offer and price list | **v1.1** — three plans, no binding, 14 days to change your mind ([offer](docs/business/offer-and-pricing.md)) |
 | Finance model | **v1 written**, all inputs are assumptions ([model](docs/business/finance-model.md)) |
 | Sales playbook and Swedish scripts | **Draft v2** — rebuilt on the checked outreach rules (R11, R13) |
@@ -16,7 +16,7 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 | Customer terms outline, compliance checklist | **Draft v2** — still needs a lawyer or adviser to read it |
 | Tech architecture, website spec | **Draft v2** — platform prices and terms mostly unverified until R04 |
 | Delivery procedure, risk register | **Draft v2** |
-| Company | Not registered. Name "WSM" not yet checked for availability |
+| Company | Not registered. First name screen done: a welding firm is already registered as WSM AB ([name check](docs/company/name-check-wsm.md)) |
 | Code | None yet |
 | Customers | 0 approaches · 0 meetings · 0 customers |
 
@@ -24,7 +24,6 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 
 | What | Blocked by | Unblocks when |
 |---|---|---|
-| Research run 2 (R03, R04, R06, R07, local market, fact-check of R08 and R09) | Web search allowance: 200 searches per turn across all agents; run 1 used this turn's | A new turn starts: reply "continue" in the session |
 | First invoice | The company does not exist until registered: about 12 working days at Bolagsverket, then 2–6 weeks for F-skatt (R13 Q4) | Late January or February 2027, if the handelsbolag is filed by 11 December |
 | Company registration | The founders' answers to Q-08 (personal situations) and Q-26 to Q-28 | The founders answer; then file the same day |
 
@@ -41,8 +40,8 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 
 **Claude (next sessions)**
 
-1. Research run 2: R03 (customers and trades), R04 (tech stack), R06 (operations and tools), R07 (AI builders), a local-market report on Tyresö and its neighbours, and a fact-check of the key prices in R08 and R09.
-2. Research run 3: fact-check R01 and R02; completeness review; update decisions and documents.
+1. Finish research run 2 and fold it into the decisions, the architecture, the delivery procedure and the risk register.
+2. Research run 3: fact-check R01, R02 and the run-2 reports; the highest-priority items on the verification backlog.
 3. After 15 January 2027: check what the telephone-sales inquiry proposed and whether it touches calls to businesses.
 4. Start milestone M0 with the Tech lead: repository skeleton and WSM's one-page site.
 
@@ -95,8 +94,12 @@ Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 7 F
   research index and summary.
 - Every drafted document was then brought in line with R10–R13 by an editing agent and reviewed
   again (consistency, Swedish language, red team, unverified-claims audit).
-- Name check: one web search found no Swedish web agency called WSM. Not conclusive; the official
-  checks are still on the founders' list.
+- Local-market report (R14): Tyresö has about 4,300 active companies and an estimated 630 reachable
+  prospects — about 20 weeks of outreach. Haninge is the proposed second area (D-51).
+- Name screen: no Swedish web agency called WSM was found, but a welding firm is registered as
+  WSM AB and Bolagsverket has refused a bare three-letter name before. Proposal: register a longer
+  name and keep WSM as the brand (D-50). The official register checks are still to do by hand.
+- Started research run 2 (R03, R04, R06, R07, fact-check of R08, R09 and R14, completeness review).
 
 ### 9 December 2026 — session 1: interview, research start, documentation v1
 

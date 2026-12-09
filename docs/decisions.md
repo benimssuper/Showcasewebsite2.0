@@ -21,7 +21,7 @@ the [verification backlog](research/verification-backlog.md).
 
 | ID | Decision | Status | Why / evidence |
 |---|---|---|---|
-| D-01 | **Sweden only.** Start in **Tyresö and neighbouring areas**, then the rest of Stockholm. | Decided | Founders live here; local presence is the strongest trust signal against the phone-sales reputation problem (R09 §6). |
+| D-01 | **Sweden only.** Start in **Tyresö and neighbouring areas**, then the rest of Stockholm. | Decided | Founders live here; local presence is the strongest trust signal against the phone-sales reputation problem (R09 §6). Tyresö has about 4,300 active companies; the estimate of reachable prospects is about 630 (310–1,100), or about 20 weeks of outreach at 31 approaches a week. It covers the three-month test but not the year (R14). |
 | D-02 | **Customer = any small business (0–9 employees) in the home area.** Focus is by place, not by industry, for the first 3 months. | Decided | Founder choice. R09 recommends firms with 0–9 employees only: larger firms already have sites and buy from agencies. |
 | D-03 | **Product = a website designed for one specific business and proposed to it. No template catalogue.** Done-for-you: WSM builds, hosts and maintains. | Decided | Founder choice. Matches the finding that owners without a site doubt it will pay off (62–82 %) rather than finding it too expensive (4 %), so showing the result first matters (R09 §4). |
 | D-04 | **Sales motion = outbound**: phone calls and email/DM, with meetings (in person or video) once an owner is interested. | Decided | Founder choice. Only 18 % of owners without a site plan to get one, so inbound demand is weak (R09). |
@@ -62,7 +62,7 @@ the [verification backlog](research/verification-backlog.md).
 
 | ID | Decision | Status | Why / evidence |
 |---|---|---|---|
-| D-27 | **Name: WSM.** No domain, logo or accounts yet. | Decided | Founder answer. Name and domain availability not yet checked. |
+| D-27 | **Name: WSM.** No domain, logo or accounts yet. | Decided | Founder answer. First screen done ([name check](company/name-check-wsm.md)): a welding company is already registered as WSM AB, and a bare three-letter name has been refused by Bolagsverket before. See D-50. |
 | D-28 | **No aktiebolag at the start** (less than 25,000 kr available). | Decided | Founder answer. |
 | D-29 | **Register a handelsbolag (HB) this week; move to an AB at the first of: 25,000 kr of the firm's own cash, the month-6 review, or before any loan, lease, employee or unusually large contract.** Before filing, each founder checks whether student aid, unemployment support, another job or age under 18 changes the picture. | Proposed | Checked (R10, R13 Q4–Q8): an HB costs about 1,800 kr to register plus 250 kr for the beneficial-owner filing; Bolagsverket takes about 12 working days and F-skatt another 2–6 weeks, so the first invoice is realistically late January or February 2027; the HB cannot invoice before it is registered; both partners are liable for all its debts without limit, and each is taxed on half the profit with 28.97 % social fees whether or not the money is taken out. An AB costs about 600 kr more in fees but needs 25,000 kr paid in. Tax is not the reason to become an AB at WSM's size; liability is. |
 | D-30 | **50/50 ownership, written down before the first invoice** in a partnership agreement (*kompanjonsavtal*). | Decided | Founder answer. |
@@ -83,7 +83,7 @@ the [verification backlog](research/verification-backlog.md).
 
 ## Added after research run 1
 
-All of these are proposals that follow from reports R10–R13. None has been confirmed by the founders.
+All of these are proposals that follow from reports R10–R14 and the name check. None has been confirmed by the founders.
 
 | ID | Decision | Status | Why / evidence |
 |---|---|---|---|
@@ -97,6 +97,8 @@ All of these are proposals that follow from reports R10–R13. None has been con
 | D-47 | **Three clauses in the customer terms from day one:** (1) WSM may transfer the agreement to a company that takes over the business, so customers move to the future AB without re-signing; (2) plan C and buy-outs include a written transfer of the customer-specific design and code, with the right to change it and pass it on, and a permanent licence to WSM's shared building blocks, which WSM keeps; (3) a cap on WSM's liability. | Proposed | There is no conversion from HB to AB: a new company is formed and every contract is moved. Copyright passes only by agreement and only as far as the agreement says (R10 §3, §8). |
 | D-48 | **Launch rule:** WSM changes only the website records in a customer's DNS. Name servers, registrar and mail records are left alone unless the customer asks, and a test email is sent before and after every change. | Proposed | A name-server change starts from an empty zone and copies nothing; this is how a web supplier breaks a customer's email (R12 §2.6). |
 | D-49 | **Prices are always shown both excl. and incl. moms**, and WSM registers for moms from the start. | Proposed | The exemption ends at 120,000 kr of turnover a year, which WSM passes within months; without registration WSM cannot deduct moms on its own costs (R13 Q6). Customers whose own sales are moms-exempt pay the higher figure in practice (unverified). |
+| D-50 | **Register a longer company name that contains WSM, with alternatives in order of preference; keep "WSM" as the brand.** Decide first what WSM stands for. | Proposed | Bolagsverket registers the first proposal that passes and gives no advance ruling; "WSM AB" already exists; a three-letter combination without meaning has been refused for lacking distinctiveness ([name check](company/name-check-wsm.md)). |
+| D-51 | **Open Haninge as the second area when fewer than about 125 uncontacted Tyresö prospects remain; start building the Haninge list by mid-February 2027.** Then Skarpnäck and Farsta, then Nacka, then Huddinge. | Proposed | Haninge has about 7,500 companies; Tyresö plus Haninge lasts about 55 weeks in the base case. The later order is a weak call (R14 §7). |
 
 ---
 
@@ -105,4 +107,5 @@ All of these are proposals that follow from reports R10–R13. None has been con
 | Date | Change |
 |---|---|
 | 2026-12-09 | First version, from the founder interview and research reports R01, R02, R08, R09. |
+| 2026-12-09 | Local-market report (R14) and a first name screen. Evidence added to D-01 and D-27; D-50 (registered name) and D-51 (second area) added as proposals. |
 | 2026-12-09 | Research run 1 (R10–R13). Evidence updated on D-09, D-10, D-11, D-20, D-21, D-24, D-26, D-29, D-35. D-25 rewritten as "channel by company form" and widened to SMS and direct messages. D-24 gains "sales call said plainly", "no recording" and the industry code. D-29 gains the AB triggers and the personal-situation check. D-40 to D-49 added. No founder decision was changed. |
