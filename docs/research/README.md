@@ -109,8 +109,11 @@ Workflow scripts are saved in [`../../tools/research/`](../../tools/research/):
   fifteen-question fact-check).
 - `run2-general.workflow.js` — run 2: four capped researchers, a fact-check of R08, R09 and R14,
   and a completeness critic.
-- `docs-draft-reconcile-review.workflow.js` — the document pipeline: six writers, six editors who
-  bring each document in line with new research, four reviewers.
+- `docs-draft-reconcile-review.workflow.js` — the first document pipeline: six writers, six editors
+  who brought each document in line with run 1. Its output grew far too long.
+- `docs-final-rewrite-review.workflow.js` — the pipeline that produced the current working
+  documents: six editors rewriting to hard word budgets with run 2 applied, then four reviewers
+  (consistency, Swedish language, unverified-claims backlog, red team).
 - `global-research.workflow.js` and `sweden-research.workflow.js` — the original, uncapped scripts
   with the first twelve briefs. For run 2, copy the briefs that are still open, update the context
   to the decisions made since, and add the hard search cap from the run-1 script.
