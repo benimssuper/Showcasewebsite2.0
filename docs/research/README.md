@@ -1,40 +1,57 @@
 # Research — index and status
 
-_Last updated: 9 December 2026._
+_Last updated: 9 December 2026, after research run 1._
+
+A one-page summary of the findings is in [`summary.md`](summary.md). The fifteen legal and tax
+questions that matter in the first weeks are answered in
+[`13-sweden-verified-facts.md`](13-sweden-verified-facts.md).
 
 ## Status at a glance
 
 | # | Topic | Scope | Status |
 |---|---|---|---|
-| R01 | [Competitor landscape and pricing](01-competitor-landscape-and-pricing.md) | US / UK / EU | **Done**, sourced; independent fact-check not yet run |
-| R02 | [Business model and unit economics](02-business-model-and-unit-economics.md) | US / UK / EU | **Done**, sourced; independent fact-check not yet run |
-| R03 | Customers and verticals | General | **Not done** — stopped when the search budget ran out |
-| R04 | Tech stack and delivery | General | **Not done** — stopped when the search budget ran out |
-| R05 | Sales and customer acquisition | General | Not started |
-| R06 | Legal, operations and risk | General | Not started |
-| R07 | AI website builders and differentiation | General | Not started |
-| R08 | [Sweden: competitors and pricing in SEK](08-sweden-competitors-and-pricing.md) | Sweden | **Done**, sourced; independent fact-check not yet run |
-| R09 | [Sweden: market and customers](09-sweden-market-and-customers.md) | Sweden | **Done**, sourced; independent fact-check not yet run |
-| R10 | Sweden: company forms, tax, contracts, compliance | Sweden | **Not done** — stopped when the search budget ran out |
-| R11 | Sweden: outreach rules, reputation, payments | Sweden | **Not done** — stopped when the search budget ran out |
-| R12 | The demo-first outbound model | Sweden + general | Not started |
+| R01 | [Competitor landscape and pricing](01-competitor-landscape-and-pricing.md) | US / UK / EU | Done, sourced. Independent fact-check **not yet run** |
+| R02 | [Business model and unit economics](02-business-model-and-unit-economics.md) | US / UK / EU | Done, sourced. Independent fact-check **not yet run** |
+| R03 | Customers and trades: what each kind of business needs on its site | General + Sweden | **To run** (run 2) |
+| R04 | Tech stack and delivery: platform prices, limits and terms | General | **To run** (run 2) |
+| R05 | Sales and customer acquisition | General | Not planned as a separate report: covered by R11 and R12 |
+| R06 | Operations and tools: bookkeeping, invoicing, insurance, support — Swedish prices | Sweden | **To run** (run 2) |
+| R07 | AI website builders and how WSM stays different | General | **To run** (run 2) |
+| R08 | [Sweden: competitors and pricing in SEK](08-sweden-competitors-and-pricing.md) | Sweden | Done, sourced. Independent fact-check **not yet run** |
+| R09 | [Sweden: market and customers](09-sweden-market-and-customers.md) | Sweden | Done, sourced. Independent fact-check **not yet run** |
+| R10 | [Sweden: company forms, tax, contracts, compliance](10-sweden-company-tax-and-legal.md) | Sweden | **Done and fact-checked** (see its Verification log) |
+| R11 | [Sweden: outreach rules, reputation, payments](11-sweden-outreach-rules-reputation-and-payments.md) | Sweden | **Done and fact-checked** |
+| R12 | [The demo-first outbound model](12-outbound-demo-first-model.md) | Sweden + general | **Done and fact-checked** |
+| R13 | [Sweden: fifteen legal and tax facts, checked](13-sweden-verified-facts.md) | Sweden | **Done** — written by the fact-checker from the authorities' own pages |
+| R14 | The local market: Tyresö and its neighbours | Local | **To run** (run 2) |
 
-A one-page summary of the findings so far is in [`summary.md`](summary.md).
+Everything in the other documents that is still marked "(unverified)" is collected in the
+[verification backlog](verification-backlog.md).
 
-Also open: the [verification backlog](verification-backlog.md) — every statement in the other
-documents that is marked "(unverified)".
-
-## What the four finished reports cover
+## What each finished report covers
 
 - **R08** — more than 60 real Swedish price points: do-it-yourself builders, the directory companies
   that sell by phone, 25 done-for-you subscription providers, 13 fixed-price providers, agency and
-  freelancer rates, and the booking and delivery platforms. It ends with a map of crowded and empty
-  price bands. WSM's price list (D-07) comes from this report.
-- **R09** — how many Swedish small businesses there are per trade, how many lack a website, why
-  (most doubt it would bring sales; very few say price), the warnings Swedish authorities publish
-  about phone-sold websites, a ranking of trades for an outbound team, and rough market-size
-  arithmetic.
-- **R01** — the same price mapping for the US, UK, Germany and the Netherlands, for comparison.
+  freelancer rates, and the booking and delivery platforms; a map of crowded and empty price bands.
+  WSM's price list (D-07) comes from this report.
+- **R09** — how many Swedish small businesses there are per trade, how many lack a website and why,
+  the official warnings about phone-sold websites, a ranking of trades for an outbound team, and
+  rough market-size arithmetic.
+- **R10** — company forms for two founders, registration fees and lead times, 2026 tax rates, what
+  can and cannot be done before registration, bookkeeping costs, special personal situations, the
+  partnership agreement, Swedish contract law between businesses, late-payment tools, compliance of
+  delivered sites, insurance, a first-year budget and a decision tree.
+- **R11** — why a cold call offering a website starts from distrust and what marks a seller as a
+  scammer or as serious; the law on email, phone, SMS and direct messages by type of recipient;
+  GDPR for a prospect list; free official company data; payment methods and their fees; what
+  happens when a customer does not pay; a step-by-step compliant playbook with Swedish openers.
+- **R12** — what people who send unrequested designs report (very little, and nobody publishes a
+  close rate); the pipeline from prospect scoring to going live; what may be used in an unsolicited
+  design; funnel arithmetic comparing "design for everyone", the ladder and "ask first"; what WSM's
+  own website must do.
+- **R13** — fifteen questions, each with the short answer, the law and section, the source, a
+  confidence level and what it means for WSM; plus a list of what is still unchecked.
+- **R01** — the same price mapping as R08 for the US, UK, Germany and the Netherlands.
 - **R02** — one-off versus subscription versus hybrid models, published contract terms and
   cancellation benchmarks, and a unit-economics model.
 
@@ -44,38 +61,38 @@ documents that is marked "(unverified)".
   is blocked in this environment**, so every figure was read from a search-result extract of the
   cited page, not from the page itself. Re-check a figure on the live page before quoting it to a
   customer or relying on it in a contract.
-- Each report labels confidence: high (the vendor's or authority's own page), medium (reputable
-  independent source), low (vendor blog, forum, single source).
+- Each report labels confidence: high (the vendor's or authority's own page or the law text), medium
+  (reputable independent source), low (vendor blog, forum, single source).
 - Web search is capped at **200 searches per turn across all agents**. The first four reports used
-  the whole allowance (37–73 searches each). The other agents were stopped on purpose so that no
-  report would be written from memory.
-- The planned second step — an independent sceptic re-checking the most important claims in each
-  report — has **not** run for any report yet.
+  a whole allowance between them (37–73 searches each) and four other agents were stopped so that
+  no report would be written from memory. From run 1 on, every agent has a hard cap.
+- R10, R11 and R12 were followed by an independent sceptic who answered fifteen questions from the
+  authorities' pages first and only then compared with the reports. It corrected them in place;
+  each ends with a Verification log. R01, R02, R08 and R09 have not had that pass.
+- None of this is legal or tax advice.
 
 ## Plan for the remaining research
 
-Each run fits inside one turn's search allowance. Swedish topics go first because they decide
-company form, outreach rules and the sales method.
-
 | Run | Content | Search allowance |
 |---|---|---|
-| 1 | R10, R11, R12 (about 35 searches each) and the High-priority items on the verification backlog | about 165 |
-| 2 | R03, R04, R05, R06, R07 (about 22 searches each) and a fact-check of the key prices in R08 and R09 | about 170 |
-| 3 | Fact-check of R01 and R02, a completeness review across all twelve reports, then an update of decisions and documents | about 120 |
+| 2 | R03, R04, R06, R07 and R14 (about 22–30 searches each) and a fact-check of the key prices in R08 and R09 | about 180 |
+| 3 | Fact-check of R01 and R02, a completeness review across all reports, the highest-priority items on the verification backlog, then an update of decisions and documents | about 150 |
+| After 15 January 2027 | What the government's telephone-sales inquiry proposed, and whether it touches calls to businesses | a few |
 
-The research briefs are saved in [`../../tools/research/`](../../tools/research/) as workflow
-scripts:
+Workflow scripts are saved in [`../../tools/research/`](../../tools/research/):
 
-- `run1-sweden-pass2.workflow.js` — run 1, ready to launch: R10, R11 and R12 with a hard cap of
-  35 searches each, then one sceptic (55 searches) who fact-checks them and works through the
-  High-priority backlog.
+- `run1-sweden-pass2.workflow.js` — run 1 as it was executed (three capped researchers and the
+  fifteen-question fact-check).
+- `docs-draft-reconcile-review.workflow.js` — the document pipeline: six writers, six editors who
+  bring each document in line with new research, four reviewers.
 - `global-research.workflow.js` and `sweden-research.workflow.js` — the original, uncapped scripts
-  with all twelve briefs. For runs 2 and 3, copy the briefs that are still open, add the same hard
-  search cap, and remove the topics that are already done.
+  with the first twelve briefs. For run 2, copy the briefs that are still open, update the context
+  to the decisions made since, and add the hard search cap from the run-1 script.
 
 ## Using the research
 
-- Cite a report as R08, R09 and so on, with the section where useful.
+- Cite a report as R08, R11 and so on, with the section where useful; cite a checked fact as
+  R13 Q4.
 - A decision that rests on a report names it in the "Why / evidence" column of
   [`../decisions.md`](../decisions.md).
 - When a later run corrects a figure, fix the report, add a line to its verification log, and update

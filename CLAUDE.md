@@ -28,7 +28,7 @@ application code yet.**
 3. **End every session by updating `progress.md`:** a dated log entry, the task lists, and anything
    newly blocked. Tick finished tasks in `plan.md`.
 4. **Facts need sources.** A law, tax rule, fee, threshold, platform price or statistic is either
-   cited to a research report (R01, R08 …) or marked `(unverified)` and added to
+   cited to a research report (R08, R13 Q4 …) or marked `(unverified)` and added to
    [`docs/research/verification-backlog.md`](docs/research/verification-backlog.md). Never state an
    unverified legal or tax fact as certain. Never invent a URL, a company or a number.
 5. **Never commit:** the lead list, any customer's or prospect's personal data, credentials or API
@@ -60,7 +60,7 @@ application code yet.**
 | `docs/tech/showcase-site-spec.md` | Specification for WSM's own website |
 | `docs/operations/delivery-sop.md` | Lead-to-live procedure and checklists |
 | `docs/risks.md` | Risk register and the assumptions being bet on |
-| `docs/research/` | Research reports (R01 …), index, summary of findings, verification backlog |
+| `docs/research/` | Research reports (R01 …), index, summary of findings, checked legal facts (R13), verification backlog |
 | `docs/glossary.md` | Swedish business terms and WSM's own terms |
 | `tools/finance_model.py` | Finance model; `python3 tools/finance_model.py` prints the tables |
 
@@ -92,7 +92,11 @@ application code yet.**
 - Direct page fetching (curl, wget) is blocked by the network proxy. Figures come from search-result
   extracts, so every report says "re-check on the live page before quoting".
 - Research status and the list of unfinished topics are in
-  [`docs/research/README.md`](docs/research/README.md).
+  [`docs/research/README.md`](docs/research/README.md). Workflow scripts with the briefs and the
+  hard search cap are in `tools/research/`.
+- After a research run, an independent fact-check agent answers the decision-critical questions
+  from the authorities' own pages first and only then compares with the reports. Keep that step:
+  in run 1 it caught a wrong legal claim that the plan would otherwise have relied on.
 
 ## Git
 

@@ -1,6 +1,6 @@
 # Offer and pricing
 
-_Version 1, 9 December 2026. All prices in SEK **excluding moms** (25 % is added on the invoice).
+_Version 1.1, 9 December 2026 (after research run 1). All prices in SEK **excluding moms** (25 % is added on the invoice).
 Decisions referenced as D-xx are in [`../decisions.md`](../decisions.md)._
 
 ## The offer in one sentence
@@ -25,6 +25,7 @@ typical buyer has no website, an outdated one, or only a Facebook, Instagram or 
 |---|---|---|---|
 | Start / one-off | **4,900 kr** | 0 kr | **12,900 kr** |
 | Monthly | **595 kr/month** | **995 kr/month** | 0 kr for 12 months, then optional care plan **295 kr/month** |
+| The same incl. moms (D-49) | 6,125 kr + 743.75 kr/month | 1,243.75 kr/month | 16,125 kr, then 368.75 kr/month |
 | Customer pays in year 1 | 12,040 kr | 11,940 kr | 12,900 kr |
 | Customer pays in year 2 | 7,140 kr | 11,940 kr | 3,540 kr (with care plan) |
 | Binding period | None | None | None |
@@ -65,7 +66,7 @@ permission to show their site as an example and an honest Google review. Use it 
 written offers. **Do not open a cold call with "we need reference customers"** — that phrase is the
 classic opening of the website phone scam.
 
-## Terms in plain language (D-08 to D-12)
+## Terms in plain language (D-08 to D-12, D-40)
 
 1. **No binding period.** Cancel any time by email; the service runs to the end of the month
    already paid.
@@ -81,16 +82,23 @@ classic opening of the website phone scam.
    after 24 paid months.
 6. **Written confirmation, always.** Nothing agreed on the phone counts until the customer has
    received the offer by email and answered yes in writing.
+7. **14 days to change your mind.** A new customer can cancel within 14 days of the written yes and
+   get everything paid back (D-40, proposed).
 
-These six points go on WSM's website word for word. The legal text behind them is outlined in
+These seven points go on WSM's website word for word. Points 6 and 7 are WSM's own promises, not
+legal duties: between businesses an oral yes is binding and there is no right of withdrawal
+([R13](../research/13-sweden-verified-facts.md) Q9). That gap is why owners distrust phone sellers,
+and closing it voluntarily is the point. The legal text behind them is outlined in
 [`../company/customer-terms-outline.md`](../company/customer-terms-outline.md) and must be checked
-before the first contract is signed.
+before the first contract is signed. What the law lets WSM charge a late payer is fixed: 10 % annual
+interest through 31 December 2026, 450 kr in late-payment compensation, and a 60 kr reminder fee if
+the terms say so (R13 Q10).
 
 ## Why these prices
 
 All figures below come from the Swedish price research
 ([R08](../research/08-sweden-competitors-and-pricing.md)); they were read from search extracts in
-December 2026 and have not yet been through the second verification pass.
+December 2026 and have not yet been through an independent fact-check.
 
 | Market fact | What it means for WSM |
 |---|---|
@@ -123,7 +131,10 @@ hours of work. That is the accepted cost of D-08. Two rules keep it under contro
 
 ## Moms (VAT)
 
-- Quote prices excl. moms to businesses and state "exkl. moms" every time.
+- WSM registers for moms from the start (D-49): the exemption ends at 120,000 kr of turnover a
+  year (R13 Q6).
+- Quote prices excl. moms to businesses, state "exkl. moms" every time, and show the amount incl.
+  moms next to it in writing.
 - Most customers deduct the moms, so the price excl. moms is their real cost. Some cannot — for
   example businesses whose own sales are moms-exempt, such as much of healthcare and dental care —
   and for them the real cost is 25 % higher. Say the price incl. moms to those customers.

@@ -7,15 +7,15 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 | Area | Status |
 |---|---|
 | Founder interview | **Done** — 32 questions answered ([record](docs/founder-interview.md)) |
-| Decisions | **v1 written** — 39 decisions: 15 decided by the founders, 20 proposed, 4 partly proposed ([log](docs/decisions.md)) |
-| Research | **4 of 12 topics done** (R01, R02, R08, R09). 8 topics and all fact-checking still to run ([index](docs/research/README.md)) |
-| Offer and price list | **v1 written** — three plans, no binding ([offer](docs/business/offer-and-pricing.md)) |
+| Decisions | **v1.1** — 49 decisions: 15 decided by the founders, 30 proposed, 4 partly proposed ([log](docs/decisions.md)) |
+| Research | **8 reports done**: R01, R02, R08, R09 (prices, market, business model) and R10–R13 (Swedish company and tax law, outreach rules, the demo-first method, fifteen checked legal facts). Still to run: R03, R04, R06, R07, a local-market report, and the fact-check of the first four ([index](docs/research/README.md)) |
+| Offer and price list | **v1.1** — three plans, no binding, 14 days to change your mind ([offer](docs/business/offer-and-pricing.md)) |
 | Finance model | **v1 written**, all inputs are assumptions ([model](docs/business/finance-model.md)) |
-| Sales playbook and Swedish scripts | **Draft v1** — outreach-law section is preliminary |
-| Company set-up, partnership agreement outline | **Draft v1** — built on unverified legal and tax facts |
-| Customer terms outline, compliance checklist | **Draft v1** — needs legal review |
-| Tech architecture, website spec | **Draft v1** — platform prices and terms unverified |
-| Delivery procedure, risk register | **Draft v1** |
+| Sales playbook and Swedish scripts | **Draft v2** — rebuilt on the checked outreach rules (R11, R13) |
+| Company set-up, partnership agreement outline | **Draft v2** — on checked fees, lead times and tax facts (R10, R13) |
+| Customer terms outline, compliance checklist | **Draft v2** — still needs a lawyer or adviser to read it |
+| Tech architecture, website spec | **Draft v2** — platform prices and terms mostly unverified until R04 |
+| Delivery procedure, risk register | **Draft v2** |
 | Company | Not registered. Name "WSM" not yet checked for availability |
 | Code | None yet |
 | Customers | 0 approaches · 0 meetings · 0 customers |
@@ -24,26 +24,26 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 
 | What | Blocked by | Unblocks when |
 |---|---|---|
-| Research topics R03–R07, R10–R12 | Web search allowance (200 searches per turn across all agents) was used up by the first four reports | A new turn starts: reply "continue" in the session, or raise the search limit |
-| Independent fact-check of R01, R02, R08, R09 | Same | Same |
-| Company registration | Unverified facts about company forms, fees and tax (R10) | Research run 1 is done, or the founders confirm the facts with Verksamt / Skatteverket themselves |
-| Cold email to sole traders | Unverified marketing-law rule (D-25) | Research run 1 (R11) |
+| Research run 2 (R03, R04, R06, R07, local market, fact-check of R08 and R09) | Web search allowance: 200 searches per turn across all agents; run 1 used this turn's | A new turn starts: reply "continue" in the session |
+| First invoice | The company does not exist until registered: about 12 working days at Bolagsverket, then 2–6 weeks for F-skatt (R13 Q4) | Late January or February 2027, if the handelsbolag is filed by 11 December |
+| Company registration | The founders' answers to Q-08 (personal situations) and Q-26 to Q-28 | The founders answer; then file the same day |
 
 ## Next actions
 
 **Founders**
 
-1. Read [`docs/decisions.md`](docs/decisions.md); confirm or change the proposals.
-2. Answer Q-01 to Q-08 in [`docs/open-questions.md`](docs/open-questions.md).
-3. Check that "WSM" is free as a company name and as a .se domain.
-4. Document the lead list and move it out of any git repository.
-5. Start reading the [partnership agreement outline](docs/company/founder-agreement-outline.md) together.
+1. Read [`docs/decisions.md`](docs/decisions.md); confirm or change the proposals — especially D-40 to D-49, which are new.
+2. Answer Q-01 to Q-08 and Q-24 to Q-30 in [`docs/open-questions.md`](docs/open-questions.md).
+3. Each of you: check whether student aid, unemployment support, another job or your age affects starting a company (Q-08) — **before** filing anything.
+4. Check that "WSM" is free as a company name, a .se domain and a trademark, and is not close to a name on Svensk Handel's warning list.
+5. Sign the partnership agreement ([outline](docs/company/founder-agreement-outline.md)), then file the handelsbolag with F-skatt and moms registration — by 11 December if the first invoice is to go out in late January.
+6. Document the lead list, tag each lead with company form and source, and move it out of any git repository.
 
 **Claude (next sessions)**
 
-1. Research run 1: R10 (Swedish company, tax, legal), R11 (outreach rules, reputation, payments), R12 (demo-first model), plus the High-priority items on the [verification backlog](docs/research/verification-backlog.md).
-2. Research run 2: R03–R07 and a fact-check of the key prices in R08 and R09.
-3. Research run 3: fact-check R01 and R02; completeness review; update decisions and documents.
+1. Research run 2: R03 (customers and trades), R04 (tech stack), R06 (operations and tools), R07 (AI builders), a local-market report on Tyresö and its neighbours, and a fact-check of the key prices in R08 and R09.
+2. Research run 3: fact-check R01 and R02; completeness review; update decisions and documents.
+3. After 15 January 2027: check what the telephone-sales inquiry proposed and whether it touches calls to businesses.
 4. Start milestone M0 with the Tech lead: repository skeleton and WSM's one-page site.
 
 ## Weekly numbers
@@ -75,6 +75,28 @@ Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 7 F
 | Fixed costs per month | 3,000 kr | | |
 
 ## Log
+
+### 9 December 2026 — session 1, continued: research run 1 and reconciliation
+
+- Ran research run 1 with a hard search cap per agent: R10 (Swedish company forms, tax, contracts,
+  compliance), R11 (outreach law, the reputation problem, getting paid), R12 (the demo-first
+  method), and R13, where a separate fact-checker answered fifteen legal and tax questions from the
+  authorities' own pages and corrected the three reports.
+- What the check changed: a business buyer, sole traders included, has **no** statutory right of
+  withdrawal (one report had said they appear to); registration takes about 12 working days plus
+  2–6 weeks for F-skatt, so the first invoice is late January or February 2027; cold email to sole
+  traders needs prior consent according to the preparatory works, not only according to blogs.
+- Updated the decision log: evidence on nine decisions, D-25 rewritten as "channel by company form",
+  ten new proposed decisions D-40 to D-49 (14-day right, what an unsolicited design may contain,
+  lead data rules, follow-up rhythm, the first-100 experiment, payment handling, insurance, three
+  contract clauses, the DNS launch rule, prices excl. and incl. moms). No founder decision changed.
+- Updated the offer (seven plain-language terms, prices incl. moms), the plan (three dates fixed by
+  the research; file the handelsbolag by 11 December), the open questions (Q-24 to Q-34) and the
+  research index and summary.
+- Every drafted document was then brought in line with R10–R13 by an editing agent and reviewed
+  again (consistency, Swedish language, red team, unverified-claims audit).
+- Name check: one web search found no Swedish web agency called WSM. Not conclusive; the official
+  checks are still on the founders' list.
 
 ### 9 December 2026 — session 1: interview, research start, documentation v1
 
