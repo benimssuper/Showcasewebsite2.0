@@ -25,7 +25,9 @@ code for customer sites. There is no application code yet.
 | Build the system | [`docs/tech/architecture.md`](docs/tech/architecture.md) and [`docs/tech/showcase-site-spec.md`](docs/tech/showcase-site-spec.md) |
 | Deliver a site from yes to live | [`docs/operations/delivery-sop.md`](docs/operations/delivery-sop.md) |
 | See what could go wrong | [`docs/risks.md`](docs/risks.md) |
-| Read the research behind it | [`docs/research/README.md`](docs/research/README.md) |
+| Read what the research found, on one page | [`docs/research/summary.md`](docs/research/summary.md) |
+| See every report and what is still open | [`docs/research/README.md`](docs/research/README.md) |
+| Look up a Swedish term | [`docs/glossary.md`](docs/glossary.md) |
 
 ## Important limits of this version
 

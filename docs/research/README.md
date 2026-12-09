@@ -19,6 +19,8 @@ _Last updated: 9 December 2026._
 | R11 | Sweden: outreach rules, reputation, payments | Sweden | **Not done** — stopped when the search budget ran out |
 | R12 | The demo-first outbound model | Sweden + general | Not started |
 
+A one-page summary of the findings so far is in [`summary.md`](summary.md).
+
 Also open: the [verification backlog](verification-backlog.md) — every statement in the other
 documents that is marked "(unverified)".
 
@@ -62,8 +64,14 @@ company form, outreach rules and the sales method.
 | 3 | Fact-check of R01 and R02, a completeness review across all twelve reports, then an update of decisions and documents | about 120 |
 
 The research briefs are saved in [`../../tools/research/`](../../tools/research/) as workflow
-scripts (`global-research.workflow.js`, `sweden-research.workflow.js`). Before re-running them, add
-a hard search cap to each agent's prompt and remove the topics that are already done.
+scripts:
+
+- `run1-sweden-pass2.workflow.js` — run 1, ready to launch: R10, R11 and R12 with a hard cap of
+  35 searches each, then one sceptic (55 searches) who fact-checks them and works through the
+  High-priority backlog.
+- `global-research.workflow.js` and `sweden-research.workflow.js` — the original, uncapped scripts
+  with all twelve briefs. For runs 2 and 3, copy the briefs that are still open, add the same hard
+  search cap, and remove the topics that are already done.
 
 ## Using the research
 

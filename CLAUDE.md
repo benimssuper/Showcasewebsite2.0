@@ -60,7 +60,8 @@ application code yet.**
 | `docs/tech/showcase-site-spec.md` | Specification for WSM's own website |
 | `docs/operations/delivery-sop.md` | Lead-to-live procedure and checklists |
 | `docs/risks.md` | Risk register and the assumptions being bet on |
-| `docs/research/` | Research reports (R01 …), index, verification backlog |
+| `docs/research/` | Research reports (R01 …), index, summary of findings, verification backlog |
+| `docs/glossary.md` | Swedish business terms and WSM's own terms |
 | `tools/finance_model.py` | Finance model; `python3 tools/finance_model.py` prints the tables |
 
 ## Writing conventions
