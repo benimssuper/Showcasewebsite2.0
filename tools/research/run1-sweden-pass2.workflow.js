@@ -1,9 +1,9 @@
 export const meta = {
   name: 'sweden-research-run-1',
-  description: 'Research run 1: Swedish company/tax/legal (R10), outreach rules and payments (R11), demo-first model (R12), then one sceptic who fact-checks them and works through the High-priority verification backlog',
+  description: 'Research run 1: Swedish company/tax/legal (R10), outreach rules and payments (R11), demo-first model (R12), then one sceptic who independently checks fifteen legal and tax questions',
   phases: [
     { title: 'Research', detail: '3 Sweden researchers, hard cap 35 searches each' },
-    { title: 'Verify', detail: '1 sceptic, hard cap 55 searches: R10/R11 claims and the High-priority backlog' },
+    { title: 'Verify', detail: '1 sceptic, hard cap 55 searches: fifteen legal and tax questions plus spot checks' },
   ],
 }
 
@@ -139,21 +139,37 @@ if (missing.length) log(`MISSING reports (agent failed): ${missing.join(', ')}`)
 
 phase('Verify')
 const verification = await agent(`
-You are a sceptical fact-checker for two founders in Sweden who are about to register a company and start cold outreach. Wrong legal or tax claims get them into trouble.
-
-Read in full:
+You are a sceptical fact-checker for two founders in Sweden (company "WSM", Tyreso) who are about to register a company and start cold outreach to small businesses to sell websites. Wrong legal or tax claims get them into trouble. Three research reports were just written by other agents:
 ${research.map(r => `- ${r.file}`).join('\n')}
-- /home/user/Showcasewebsite2.0/docs/research/verification-backlog.md (only the High-priority table matters for this run)
+Read each in full first.
 
-HARD SEARCH LIMIT: at most 55 WebSearch calls (load the tool with ToolSearch "select:WebSearch"; mode "standard" by default, "extended" for exact legal details; search in Swedish too; direct page fetching is blocked). If the tool says the budget is used up, stop and report what remains unchecked.
+HARD SEARCH LIMIT: at most 55 WebSearch calls. Load the tool with ToolSearch "select:WebSearch"; mode "standard" by default, "extended" for exact legal details; search in Swedish as well as English; direct page fetching is blocked, rely on search extracts. If the tool says the budget is used up, stop at once and report what remains unchecked. Never guess.
 
-Work in this order:
-1. For each High-priority backlog item: if one of the reports above answers it with a HIGH-confidence source, record the answer (no search needed). Otherwise check it with the authority itself (skatteverket.se, bolagsverket.se, verksamt.se, riksdagen.se, imy.se, pts.se, konsumentverket.se).
-2. Then pick the 12 most decision-relevant legal, tax and fee claims in the reports that you have not already covered and try to refute them with independent searches.
-3. Fix the report files in place with the Edit tool (correct, soften, or tag "(unverified)") and append "## Verification log" to each.
-4. Update verification-backlog.md with the Edit tool: set Status to "Confirmed", "Corrected: <right answer>" or "Still open", and add the source you used. Do not edit any other file. Do not run git commands.
-Verdicts: confirmed / corrected / refuted / unverifiable. Never guess.`,
-  { label: 'verify:se-legal+backlog', phase: 'Verify', schema: VERIFY_SCHEMA })
+PART 1 - fifteen questions that decide what the founders do in the next two weeks. For each one, find the authority's own answer INDEPENDENTLY of what the reports say (skatteverket.se, bolagsverket.se, verksamt.se, riksdagen.se law text, konsumentverket.se, imy.se, pts.se, internetstiftelsen.se, prv.se), name the law and section, then compare with the reports:
+ 1. Unsolicited marketing e-mail: may a business send it to (a) the general address of an aktiebolag, (b) a named employee's work address, (c) a sole trader (enskild firma)? Marknadsforingslagen (2008:486) 19-21 paragraphs. What must such an e-mail contain?
+ 2. Cold calls: may a business phone another business to sell, including a sole trader on a mobile number? Does NIX-Telefonen apply? Is there any written-confirmation requirement for telephone sales to businesses as of December 2026?
+ 3. GDPR: the lawful basis for holding a scraped list of small businesses, including sole traders, for B2B prospecting; the duty to inform (Article 14); any IMY guidance.
+ 4. Handelsbolag: registration fee at Bolagsverket, normal processing time, the partners' liability. How long does F-skatt approval take?
+ 5. Aktiebolag: minimum share capital and registration fee today.
+ 6. Moms: the turnover threshold for registration, the standard rate, and whether a business selling to other businesses normally registers anyway.
+ 7. Egenavgifter: the 2026 rate, and how partners in a handelsbolag are taxed on its profit.
+ 8. May a founder invoice a customer before the company is registered, for example through an egenanstallning company - and what does that cost?
+ 9. Contracts between businesses: is an oral agreement on the phone binding? Does a business buyer, including a sole trader, have any right of withdrawal?
+10. Late payment between businesses: statutory interest under rantelagen, reminder fee, the fixed late-payment compensation, debt-collection fee. May a supplier suspend a service for non-payment?
+11. What information must a business show on its website (lagen om elektronisk handel, 2002:562)?
+12. Cookies: the rule in lagen om elektronisk kommunikation (2022:482) and PTS guidance - is consent needed for analytics cookies and for third-party embeds such as Google Maps?
+13. Accessibility: lagen (2023:254) om vissa produkters och tjansters tillganglighet - date in force, the micro-enterprise exemption, and whether it covers a small business's brochure site or only e-commerce and similar services.
+14. .se domains: who is the registrant (innehavare), can an agency register a domain in the customer's name, and how is a domain moved between registrars?
+15. Using a business's name, logo and photos in an unsolicited design proposal: the copyright and trade-mark basics.
+
+PART 2 - with any searches left, pick up to 8 other decision-relevant claims in the three reports (fees, rates, deadlines, conversion numbers, prices) and try to refute them.
+
+THEN:
+- Fix the three report files in place with the Edit tool: correct wrong statements, soften or delete refuted ones, tag unverifiable but important ones "(unverified)". Append a section "## Verification log" to each report listing each checked claim, the verdict and the source.
+- Write ${DIR}/13-sweden-verified-facts.md with the Write tool: H1 "Sweden: fifteen legal and tax facts, checked", a line "_Checked December 2026 from search extracts of the sources named; direct page loading was not possible. This is research, not legal or tax advice._", then one table row per question: the short answer, the law and section, the source URL, confidence (HIGH = authority's own page or law text, MEDIUM, LOW), whether the reports agreed, and one line on what it means for WSM. Below the table, a short section per question with the detail, and a final list "Still unchecked".
+- Do not edit any other file. Do not run git commands.
+Verdicts in the structured result: confirmed / corrected / refuted / unverifiable.`,
+  { label: 'verify:15-legal-facts', phase: 'Verify', schema: VERIFY_SCHEMA })
 
 return {
   reports: research.map(r => ({
