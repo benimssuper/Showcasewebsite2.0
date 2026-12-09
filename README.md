@@ -1,0 +1,47 @@
+# WSM
+
+Websites for local small businesses in Tyresö and Stockholm — designed for one business, shown to
+the owner before they decide, then built, hosted and looked after by WSM. Fixed price, no binding
+period.
+
+This repository holds WSM's plan and documentation and will hold WSM's own website and the shared
+code for customer sites. There is no application code yet.
+
+## Start here
+
+| If you want to… | Read |
+|---|---|
+| See the whole plan on one page | [`plan.md`](plan.md) |
+| Know what is done and what is next | [`progress.md`](progress.md) |
+| See what has been decided and why | [`docs/decisions.md`](docs/decisions.md) |
+| Answer the questions that are waiting for you | [`docs/open-questions.md`](docs/open-questions.md) |
+| Know the prices and terms | [`docs/business/offer-and-pricing.md`](docs/business/offer-and-pricing.md) |
+| Check whether the numbers work | [`docs/business/finance-model.md`](docs/business/finance-model.md) |
+| Make calls tomorrow | [`docs/sales/outbound-playbook.md`](docs/sales/outbound-playbook.md) and [`docs/sales/scripts-sv.md`](docs/sales/scripts-sv.md) |
+| Register the company | [`docs/company/company-setup-sweden.md`](docs/company/company-setup-sweden.md) |
+| Write the partnership agreement | [`docs/company/founder-agreement-outline.md`](docs/company/founder-agreement-outline.md) |
+| Draft the customer agreement | [`docs/company/customer-terms-outline.md`](docs/company/customer-terms-outline.md) |
+| Check a site before launch | [`docs/company/compliance-checklist.md`](docs/company/compliance-checklist.md) |
+| Build the system | [`docs/tech/architecture.md`](docs/tech/architecture.md) and [`docs/tech/showcase-site-spec.md`](docs/tech/showcase-site-spec.md) |
+| Deliver a site from yes to live | [`docs/operations/delivery-sop.md`](docs/operations/delivery-sop.md) |
+| See what could go wrong | [`docs/risks.md`](docs/risks.md) |
+| Read the research behind it | [`docs/research/README.md`](docs/research/README.md) |
+
+## Important limits of this version
+
+- Four of twelve research topics are finished; eight are still to run. See
+  [`docs/research/README.md`](docs/research/README.md).
+- Statements marked **(unverified)** have not been checked against a source. They are collected in
+  [`docs/research/verification-backlog.md`](docs/research/verification-backlog.md). Do not act on a
+  legal or tax statement from these documents without checking it first.
+- Nothing here is legal or tax advice.
+
+## Finance model
+
+```
+python3 tools/finance_model.py
+```
+
+Prints the tables used in the finance document. Change the assumptions at the top of the file.
+
+Working notes for Claude Code sessions are in [`CLAUDE.md`](CLAUDE.md).

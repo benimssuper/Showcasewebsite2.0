@@ -1,0 +1,21 @@
+# Never commit prospect or customer data (decision D-26)
+leads/
+*.leads.csv
+*.leads.xlsx
+customers-private/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+.astro/
+.wrangler/
+
+# OS and editor
+.DS_Store
+*.swp
+__pycache__/
