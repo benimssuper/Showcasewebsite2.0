@@ -805,33 +805,35 @@ included; support in Swedish and English._
 _Three ways to pay. Each price is given first excluding moms and then, in brackets, including 25 %
 moms. A. Start + monthly (what we recommend): start fee 4,900 kr (6,125 kr); per month 595 kr
 (743.75 kr); year 1: 12,040 kr (15,050 kr), year 2: 7,140 kr (8,925 kr). B. Monthly only: no start
-fee; per month 995 kr (1,243.75 kr); 11,940 kr (14,925 kr) a year; if you choose B we take a credit
-report on the business before we start. C. One-off price: 12,900 kr (16,125 kr) including 12 months
+fee; per month 995 kr (1,243.75 kr); 11,940 kr (14,925 kr) a year. C. One-off price: 12,900 kr (16,125 kr) including 12 months
 of hosting and support, then an optional care plan at 295 kr (368.75 kr) a month; year 1: 12,900 kr
 (16,125 kr), year 2: 3,540 kr (4,425 kr) with the care plan._
 
 _[You are one of our first five customers. So we halve the start fee in option A: 2,450 kr
 (3,062.50 kr) instead of 4,900 kr (6,125 kr). The monthly fee is the same; year 1 then costs
-9,590 kr (11,987.50 kr). In return we would like to show your site as an example on our website and
-ask you for an honest review on Google when the site is finished.]_
+9,590 kr (11,987.50 kr). In return we would like to show your site as an example on our website.
+When the site is finished we also ask whether you would like to write an honest review on Google –
+it is a question, not a condition of the discount.]_
 
 _[Extras, only if you want them: on-site photo session 1,900 kr (2,375 kr); English version
-1,900 kr (2,375 kr); extra page 900 kr (1,125 kr); business email 900 kr (1,125 kr) plus the
-mailbox cost; changes beyond the 60 minutes 750 kr (937.50 kr) an hour.]_
+1,900 kr (2,375 kr); extra page 900 kr (1,125 kr); business email set-up 900 kr (1,125 kr), and
+you buy the mailboxes yourselves directly from the provider; changes beyond the 60 minutes 750 kr
+(937.50 kr) an hour.]_
 
-_Payment: invoice with [X] days to pay; the monthly fee is invoiced in advance, one month at a time.
+_Payment: the first invoice has 10 days to pay; the monthly fee is invoiced in advance, one month at a time.
 If an invoice is paid late we charge late interest under the Interest Act and a reminder fee of
 60 kr. What happens after that is in point 4 below._
 
 _The terms in plain language: 1. No binding period; cancel any time by email; the service runs to
-the end of the month already paid. 2. You see the design before you pay; the start fee or one-off
-price is invoiced only when you have approved the design, before the site goes live on your domain;
-the monthly fee is invoiced in advance. 3. The domain is always yours, registered in your name; we
+the end of the month already paid. 2. You see the design before you pay; the first invoice is sent
+only when you have approved the design, with 10 days to pay, and the site goes live on your domain
+when it is paid; the monthly fee is invoiced in advance. 3. The domain is always yours, registered in your name; we
 never hold on to a domain or an email address. 4. If invoices are not paid we send a reminder, then
 a written warning; 30 days after the due date the site is taken down temporarily, and after 60 days
 it is closed. 5. Leaving with the site: with the one-off price you own it; with A or B you can buy
-it out at any time for 12,900 kr minus the start fee you have paid, and after 24 paid months you get
-it at no cost on request. 6. Always in writing: nothing said on the phone counts until you have the
+it out at any time, at a price that falls every month: 12,900 kr minus the start fee you have paid,
+minus 300 kr (A) or 500 kr (B) for each month paid; after 24 paid months you get it at no cost on
+request. 6. Always in writing: nothing said on the phone counts until you have the
 offer by email and have answered yes in writing. 7. 14 days to change your mind: as a new customer
 you can change your mind within 14 days of your written yes and get back everything you have paid;
 an email is enough._
@@ -846,9 +848,10 @@ company details]._
 Notes:
 
 - **The seven terms** are the Swedish wording of the seven points in
-  [offer and pricing](../business/offer-and-pricing.md) (D-08 to D-12, D-40). Points 1 to 6 are
-  word for word as in draft 1, because WSM's website and the customer terms outline quote them;
-  point 7 is new and must be added there in the same words. Points 6 and 7 are WSM's own promises,
+  [offer and pricing](../business/offer-and-pricing.md) (D-08 to D-12, D-40). WSM's website and
+  the customer terms outline quote them word for word. Points 2 and 5 were re-worded after research
+  run 2 (D-09: the site goes live when the first invoice is paid; D-12: the buy-out price falls
+  every month), and the same words stand in both of those documents. Points 6 and 7 are WSM's own promises,
   not legal duties: between businesses an oral yes binds and there is no right of withdrawal
   (R13 Q9). D-09 to D-12 and D-40 are Proposed, and the terms need a legal check before the first
   contract. This is preparation material, not legal or tax advice.
@@ -859,13 +862,15 @@ Notes:
   from secondary guides and the regulation text was not read (unverified). The law also gives a
   fixed 450 kr late-payment compensation between businesses, without prior agreement
   (*lag (1981:739)* 4 a §, R13 Q10). The offer does not mention it until the founders have decided
-  whether to charge it (Q-32). The payment terms in days are not decided.
-- **Plan B and the credit report** (D-45, Proposed). For a sole trader the report concerns the
-  owner as a person; how the owner is told about it is (unverified).
+  whether to charge it (Q-32). The first invoice has 10 days to pay (D-09, Proposed).
+- **Plan B and the credit report.** The earlier rule that plan B needs a credit report is dropped
+  (D-45): how a credit check on a sole trader works was not researched. The offer therefore says
+  nothing about one.
 - **The founding-customer block** is used only for the first five customers (D-18), and D-18
   defines it for plan A. Whether plan B or C customers among the first five get anything is an
-  open question. The link between the discount and a Google review may conflict with review rules
-  (unverified); see playbook section 10.
+  open question (Q-12). The discount is given for the permission to show the site. The Google
+  review is a request with no condition attached (D-18): a discount in return for a review is
+  probably against Google's review rules (unverified); see playbook section 10.
 - **Moms.** 25 % is the standard rate, and WSM registers for moms from the start (R13 Q6, D-49).
   Most business customers deduct the moms, so the first figure is their real cost. Customers whose
   own sales are moms-exempt pay the figure in brackets in practice; which customers that concerns
@@ -908,7 +913,6 @@ Leverantör: WSM – [Bolagsnamn], org.nr [org.nr]
 Ert val: [A. Start + månad]
 Tillval: [inga]
 [Pris som en av våra fem första kunder: startavgift 2 450 kr (3 062,50 kr inklusive moms)]
-[Alternativ B: vi gör en kreditupplysning på företaget innan vi börjar.]
 [Alternativ C: när engångspriset är betalt får ni en skriftlig överlåtelse av sidans design och kod.]
 
 PRISER – ERT VAL ÄR MARKERAT
@@ -921,7 +925,7 @@ SÅ GÅR DET TILL
 1. Ni svarar på frågorna i det bifogade underlaget, helst före [datum].
 2. Vi bygger sidan och skickar en länk där ni ser den färdiga designen. Vårt mål är [datum].
 3. Ni godkänner designen skriftligt, med ett mejl – eller skriver vad som ska ändras.
-4. Först när ni har godkänt skickar vi den första fakturan: [startavgiften / engångspriset / första månadsavgiften]. Betalningsvillkor: [X] dagar.
+4. Först när ni har godkänt skickar vi den första fakturan: [startavgiften / engångspriset / första månadsavgiften]. Betalningsvillkor: 10 dagar.
 5. När fakturan är betald lägger vi ut sidan på [domän]. Domänen registreras i ert namn.
 6. Därefter faktureras månadsavgiften i förskott, en månad i taget.
 
@@ -954,9 +958,8 @@ this email we confirm it. If anything is wrong, reply to this email and we will 
 
 _Order: customer [Company] with its organisation number; contact person; supplier WSM with company
 name and organisation number; your choice [A. Start + monthly]; extras [none]; [price as one of our
-first five customers: start fee 2,450 kr (3,062.50 kr including moms)]; [option B: we take a credit
-report on the business before we start]; [option C: when the one-off price is paid you receive a
-written transfer of the site's design and code]._
+first five customers: start fee 2,450 kr (3,062.50 kr including moms)]; [option C: when the one-off
+price is paid you receive a written transfer of the site's design and code]._
 
 _Prices – your choice is marked. Each price is given first excluding moms and then, in brackets,
 including 25 % moms. A. Start + monthly: 4,900 kr (6,125 kr) start fee + 595 kr (743.75 kr) a
@@ -968,7 +971,7 @@ _How it works: 1. You answer the questions in the attached intake sheet, prefera
 2. We build the site and send a link where you see the finished design; our aim is [date]. 3. You
 approve the design in writing, by email, or write what should change. 4. Only when you have
 approved do we send the first invoice: [the start fee / the one-off price / the first monthly fee];
-payment terms [X] days. 5. When the invoice is paid we put the site live on [domain]; the domain is
+payment terms 10 days. 5. When the invoice is paid we put the site live on [domain]; the domain is
 registered in your name. 6. After that the monthly fee is invoiced in advance, one month at a time._
 
 _The terms in plain language: the same seven points as in the offer (S11), word for word. — So you
@@ -992,18 +995,19 @@ Notes:
 - **No invoice before F-skatt and the moms number exist,** which is mid-January to mid-February
   2027 (R13 Q4, Q8). If a customer approves a design before that, the plan is to wait, or to send
   one invoice through an invoicing company as an emergency bridge (plan.md, Phase 1).
-- **Plan B:** the credit check is done before this email is sent (D-45).
+- **Plan B:** no credit check is made; the earlier rule is dropped (D-45).
 - **Plan C and buy-outs:** the written transfer covers the design and code made for that customer,
   with the right to change it and pass it on, and a permanent licence to WSM's shared building
   blocks (D-47). This email is not the transfer.
 - **The full terms** do not exist yet; see the
-  [customer terms outline](../company/customer-terms-outline.md). They must contain the three
+  [customer terms outline](../company/customer-terms-outline.md). They must contain the four
   clauses in D-47 before the first S12 is sent: WSM's right to move the agreement to a company that
-  takes over the business, the written transfer for plan C and buy-outs, and a cap on WSM's
-  liability. Remove the link line until they exist.
-- Not decided, so left as placeholders: the payment terms in days, the delivery date, and whether
-  plan A's first invoice carries the first monthly fee together with the start fee. Paying before
-  launch follows D-09 and D-17.
+  takes over the business, the written transfer for plan C and buy-outs, a cap on WSM's
+  liability, and that the customer answers for permits, registrations and trade-specific legal
+  content shown on the site. Remove the link line until they exist.
+- Not decided, so left as placeholders: the delivery date, and whether plan A's first invoice
+  carries the first monthly fee together with the start fee. The 10 days to pay and paying before
+  launch follow D-09 and D-17.
 
 ---
 
@@ -1052,7 +1056,7 @@ Reply to this email or text [number] and we'll find a new time. Kind regards, [n
 | 3 | Vad frågar era kunder oftast om? Hur bokar eller beställer de i dag? Vad stämmer inte i utkastet? Har ni en domän och mejl på den i dag? | _What do your customers ask about most? How do they book or order today? What is wrong in the draft? Do you have a domain and email on it today?_ |
 | 3, if they have a domain with email | Då rör vi bara det som styr hemsidan. Er mejl och er domän ändrar vi inte, och vi testar mejlen före och efter. | _Then we only touch what controls the website. We don't change your email or your domain, and we test the email before and after._ |
 | 4 | Det kostar ungefär en tusenlapp i månaden första året, exklusive moms. Vårt förslag är en startavgift på 4 900 kronor och sedan 595 i månaden. Vill ni slippa startavgiften kostar det 995 i månaden. Och vill ni inte ha något abonnemang alls finns ett engångspris på 12 900 kronor. I offerten står alla priser både med och utan moms. | _It costs about a thousand kronor a month in the first year, excl. moms. Our suggestion is a start fee of 4,900 kronor and then 595 a month. If you want to avoid the start fee it costs 995 a month. And if you don't want a subscription at all there is a one-off price of 12,900 kronor. The offer shows every price both with and without moms._ |
-| 4, first five customers only | Ni skulle bli en av våra fem första kunder. Därför halverar vi startavgiften till 2 450 kronor. I gengäld vill vi få visa er sida som exempel och be om ett ärligt omdöme på Google när den är klar. | _You would be one of our first five customers. So we halve the start fee to 2,450 kronor. In return we would like to show your site as an example and ask for an honest review on Google when it is finished._ |
+| 4, first five customers only | Ni skulle bli en av våra fem första kunder. Därför halverar vi startavgiften till 2 450 kronor. I gengäld vill vi få visa er sida som exempel. När den är klar frågar vi också om ni vill skriva ett ärligt omdöme på Google – det är inget villkor. | _You would be one of our first five customers. So we halve the start fee to 2,450 kronor. In return we would like to show your site as an example. When it is finished we also ask whether you would like to write an honest review on Google – that is not a condition._ |
 | 5 | Ingen bindningstid – ni säger upp med ett mejl. Domänen står i ert namn. Ingen faktura kommer förrän ni skriftligt har godkänt den färdiga designen. Och ångrar ni er inom 14 dagar från ert skriftliga ja får ni tillbaka allt ni har betalat. | _No binding period – you cancel with an email. The domain is in your name. No invoice comes until you have approved the finished design in writing. And if you change your mind within 14 days of your written yes, you get back everything you have paid._ |
 | 6 | Ni får allt det här på mejl i dag. Läs i lugn och ro, och svara när ni har bestämt er. Inget gäller förrän ni har svarat ja skriftligt. | _You get all of this by email today. Read it in peace and answer when you have decided. Nothing counts until you have answered yes in writing._ |
 
