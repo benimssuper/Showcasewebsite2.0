@@ -85,7 +85,9 @@ Two more facts shape the pitch.
 | Pushback when the owner wants to think | An offer to hang up and send the material | D-24 |
 | A seller who keeps calling | At most four contacts in 14 days. One "no" ends it in every channel | D-42, D-43 |
 
-### Eight working rules
+### Five working rules
+
+The do and do-not lists for each contact are in section 4. These five sit above them.
 
 1. **The call earns permission to send. The picture shows that the call was not a scam. The
    meeting sells the written offer.** Nothing is sold on the phone.
@@ -93,15 +95,9 @@ Two more facts shape the pitch.
    the control half of the first 100 (D-44).
 3. **Say the price when asked,** in the first answer: _"ungefär en tusenlapp i månaden första året,
    exklusive moms"_ (_about a thousand kronor a month in the first year, excluding moms_).
-4. **A no is honoured at once.** Any "no" ends the contact politely and goes on the do-not-contact
-   list the same day (D-42, section 5).
-5. **Real names, real place, real source.** First name and surname, "här i Tyresö", a number that
-   can be called back, and where we found the business (D-42).
-6. **No promises we cannot keep.** Never promise search rankings, a number of new customers or
-   revenue. Never invent urgency. Never say that a law forces the owner to buy: services from
-   micro-enterprises are exempt from the 2025 accessibility law (R13 Q13).
-7. **Calls are never recorded** (D-24). The written yes is the proof.
-8. **Forty minutes per approach, and everything is logged.** The numbers in section 9 decide what
+4. **No promises we cannot keep.** Never promise search rankings, a number of new customers or
+   revenue. Never invent urgency.
+5. **Forty minutes per approach, and everything is logged.** The numbers in section 9 decide what
    changes, not the mood of the week.
 
 ### Before the first call: minimum trust kit — Proposed (new)
@@ -217,7 +213,7 @@ a fact check, is level 2.
 | Level | What the owner gets | Target time | Who gets it | Cost of the time at 250 kr/hour |
 |---|---|---|---|---|
 | **0** | Nothing personal: a link to WSM's prices and labelled examples | 0 minutes | The control half of the first 100 approaches (D-44) | 0 kr |
-| **1. Picture** | A phone-width screenshot of their draft. Optionally a 45-second screen video | 10 minutes (video +5) | Every other approach | about 40 kr |
+| **1. Picture** | A phone-width screenshot of their draft. Optionally a 45-second screen video | 10 minutes (video +5) | Every approach outside the control half | about 40 kr |
 | **2. Live one-page demo** | The draft on a private link: facts checked, real text, deployed | 45 minutes | Owners who reply or had a good call. Before any reply: only the best-scored tenth, at most three a week | about 190 kr |
 | **3. The full site** | The real site on the customer's domain | About 10 hours ([finance model](../business/finance-model.md)) | Only after a written yes (S12) | about 2,500 kr |
 
@@ -248,7 +244,7 @@ budget. Time per approach is measured from the first 50 approaches.
 |---|---|
 | Question | Does a level 1 picture earn its 10 minutes? |
 | Halves | 50 approaches where a picture is made and offered; 50 where it is not (level 0). The pilot's 30 calls are the first 30 of the 100 |
-| Who goes where — Proposed (new) | Every second lead in score order, so both halves have the same mix of trades and company forms. The half is written in the CRM before the call |
+| Who goes where — Proposed (new) | Every second lead in score order, so both halves have the same mix of trades and company forms. The half is written in the CRM before the call. Walk-in visits always carry a printed picture, so they are counted outside the two halves |
 | What differs | Only the offer in the opener: "a sketch I have made for you" or "a link to our prices and examples" (S1). Everything else is the same |
 | What is counted | **Conversations.** Proposed (new) definition: the owner has looked at what we sent and talks with us about it, in a meeting, a longer call or an exchange of messages with questions. "Yes, send it" is a reply, not a conversation. Replies are logged too |
 | Rule | Fewer than 1.5 times as many conversations with the picture: it is dropped for cold approaches, and demos are kept for owners who show interest |
@@ -290,10 +286,10 @@ so WSM uses nothing that needs permission. This is preparation material, not leg
 |---|---|---|---|
 | Business name | Yes | Set in a typeface, as text | A fact, not protected as such (unverified). A sole trader's name is personal data: keep the page private and delete it on request (R13 Q15) |
 | Address, phone number, opening hours, services, as published | Yes | Copy the facts and ask the owner to check them; public listings are often out of date | Facts (unverified, as above) |
-| Prices and menu items | As a placeholder or a labelled example | "Exempel" on every figure. Never presented as their current prices | D-41 lists names, addresses, phone numbers, opening hours and services, not prices |
+| Prices and menu items | As a placeholder or a labelled example | "Exempel" (_example_) on every figure. Never presented as their current prices | D-41 lists names, addresses, phone numbers, opening hours and services, not prices |
 | Colours and general style | Yes | As inspiration, not as a copy of their graphic identity | — |
 | Their logo file | **No** | The name in a typeface. Ask for the logo file after a yes | A logo is a trademark: nobody but the holder may use it in the course of trade without permission (*varumärkeslagen* 1 kap. 10 §, R13 Q15). Whether a logo is also a copyright work is (unverified) |
-| Their photos, from the website, Instagram, Facebook or Google | **No** | WSM's own kit photos or licensed stock, labelled "Exempelbild" | Not without the rights holder's permission; a photograph is protected for 50 years even when it is not an original work (*upphovsrättslagen* 49 a §). In PMÖD 2019:27 a man was sentenced to day-fines for publishing a photo taken from Instagram (R13 Q15) |
+| Their photos, from the website, Instagram, Facebook or Google | **No** | WSM's own kit photos or licensed stock, labelled "Exempelbild" (_example image_) | Not without the rights holder's permission; a photograph is protected for 50 years even when it is not an original work (*upphovsrättslagen* 49 a §). In PMÖD 2019:27 a man was sentenced to day-fines for publishing a photo taken from Instagram (R13 Q15) |
 | Photos that customers uploaded to the Google profile | **No** | — | Google's terms: content may not be used without the owner's permission (R12 section 2.2) |
 | Photos or names of staff and customers | **No** | — | Personal data; a picture of an identifiable person in advertising also needs that person's consent (R13 Q15) |
 | Review texts | **No** | A placeholder: "Här visas era Google-omdömen" (_Your Google reviews are shown here_) | Written by the reviewers (R12 section 2.2) |
@@ -350,10 +346,11 @@ the reference rate plus eight percentage points, which is 10 % a year through 31
 rate for the first half of 2027 was not yet set when this was written. The fixed 450 kr
 late-payment compensation comes from *lag (1981:739)* 4 a § and needs no prior agreement
 (R13 Q10); whether WSM charges it is Q-32. The 60 kr and the condition for it come from secondary
-guides; the regulation text was not read (unverified). A plan B customer gets a credit check before the order
-confirmation. Plan on 15–25 % of invoices arriving late, so the paid date can lag the written yes
-by weeks. Professional-indemnity insurance is in place before the first customer site goes live
-(D-46).
+guides; the regulation text was not read (unverified).
+
+A plan B customer gets a credit check before the order confirmation. Plan on 15–25 % of invoices
+arriving late, so the paid date can lag the written yes by weeks. Professional-indemnity insurance
+is in place before the first customer site goes live (D-46).
 
 ### Do
 
@@ -397,9 +394,9 @@ place so that there is one version.
 | Step | What happens |
 |---|---|
 | 1. Who and where | Full name, WSM, "här i Tyresö", in the first sentence. Ask if you are speaking to the person who runs the business |
-| 2. Honest frame | "Det här är ett säljsamtal, så säg till direkt om det passar dåligt" |
+| 2. Honest frame | "Det här är ett säljsamtal, så säg till direkt om det passar dåligt" (_This is a sales call, so tell me straight away if this is a bad time_) |
 | 3. The reason | Where we found the business, the one specific thing, and the sketch. In the control half: that we make a proposal before anything is decided |
-| 4. The ask | "Får jag mejla eller sms:a bilden?" In the control half: a link to prices and examples |
+| 4. The ask | "Får jag mejla eller sms:a bilden?" (_May I email or text you the picture?_) In the control half: a link to prices and examples |
 | 5. The promises | Nothing is decided on the phone. Everything agreed comes in writing. No binding period. Say the word and we strike you from the list |
 | 6. Address and next step | Repeat the address back. Say when the picture arrives and when you will be in touch. Log the yes |
 | 7. Close | Thank them and hang up. Do not keep selling |
@@ -528,8 +525,8 @@ premises is best in Tyresö; video is fine. Fifteen minutes is promised; thirty 
 - If the owner has a domain with working email, say what the launch rule is: WSM changes only the
   website records and leaves name servers, registrar and mail records alone (D-48).
 - Plan B: tell the owner that WSM takes a credit report before it starts (D-45).
-- If the owner says "ja, vi kör" in the meeting: thank them, and say that the written offer comes
-  today and that their written reply starts the work.
+- If the owner says "ja, vi kör" (_yes, let's do it_) in the meeting: thank them, and say that the
+  written offer comes today and that their written reply starts the work.
 
 **After**
 
@@ -559,17 +556,17 @@ trader (D-25). The design below is **Proposed (new)** and needs the founders' ye
 
 What to say at the counter:
 
-> Hej! Jag heter [Förnamn] [Efternamn] och bor här i Tyresö. Är det du som driver [Företag]? Jag är
-> här för att sälja, så säg till om det passar dåligt. Jag och min kollega bygger hemsidor åt
-> företag här omkring, och vi har gjort en skiss till er. Får jag lämna den? Priser och villkor
-> står på baksidan, och ni bestämmer ingenting i dag. Passar det dåligt just nu kommer jag gärna
-> tillbaka.
+> Hej! Jag heter [Förnamn] [Efternamn] och kommer från WSM här i Tyresö. Är det du som driver
+> [Företag]? Jag är här för att sälja, så säg till om det passar dåligt. Vi är två personer som
+> bygger hemsidor åt företag här omkring, och vi har gjort en skiss till er. Får jag lämna den?
+> Priser och villkor står på baksidan. Ni bestämmer ingenting i dag, och vi har ingen bindningstid.
+> Vill ni inte att vi hör av oss igen stryker jag er från listan direkt.
 
-_Hi! My name is [First name] [Surname] and I live here in Tyresö. Are you the one who runs
-[Company]? I'm here to sell, so tell me if this is a bad moment. My colleague and I build websites
-for businesses around here, and we have made a sketch for you. May I leave it with you? Prices and
-terms are on the back, and you decide nothing today. If this is a bad moment I'm happy to come
-back._
+_Hi! My name is [First name] [Surname] and I'm from WSM here in Tyresö. Are you the one who runs
+[Company]? I'm here to sell, so tell me if this is a bad moment. We are two people who build
+websites for businesses around here, and we have made a sketch for you. May I leave it with you?
+Prices and terms are on the back. You decide nothing today, and we have no binding period. If you
+don't want us to contact you again, I'll take you off the list right away._
 
 **Measuring and deciding.** Log walk-ins in the CRM with channel "visit" and the minutes spent,
 including travel. At the Friday review on 5 February 2027, compare walk-ins with calls on replies
@@ -610,8 +607,8 @@ start to rise (R12 section 2.5).
 
 | Question | Answer |
 |---|---|
-| What puts a business on it? | Any "no", in any words and any channel: "nej tack", "inte intresserad", "ring inte igen", "ta bort mig", "stopp", or a hang-up after the introduction. An objection to direct marketing is absolute; nothing is weighed (R13 Q3) |
-| What does not? | No answer at all. An objection inside a conversation that goes on. "Not now" with a time the owner names ("ring efter nyår"): the lead is *Parkerad* until that date |
+| What puts a business on it? | Any "no", in any words and any channel: "nej tack", "inte intresserad", "ring inte igen", "ta bort mig", "stopp" (_no thanks, not interested, don't call again, remove me, stop_), or a hang-up after the introduction. An objection to direct marketing is absolute; nothing is weighed (R13 Q3) |
+| What does not? | No answer at all. An objection inside a conversation that goes on. "Not now" with a time the owner names ("ring efter nyår", _call after New Year_): the lead is *Parkerad* until that date |
 | How fast? | The same day. The founder who received the "no" makes the entry |
 | What is stored? | The minimum needed to honour it: business name, organisation number or phone number, email address if that was the channel, the date, the channel, and who made the entry |
 | Who checks it, and when? | Both founders, when a lead is tagged and again before the first contact. Search by phone number, name and organisation number |
@@ -740,7 +737,7 @@ personal data for sole traders, and a repository keeps every version of every fi
   (Q-03).
 
 **Time log.** One row per founder per day: hours on tagging and pictures, on contact and follow-up,
-on level 2 demos, on meetings and offers, on delivery, on support. Without it, "hours per win"
+on level 2 demos, on meetings and offers, on delivery, on support. Without it, "hours per order"
 cannot be calculated.
 
 Move to a CRM tool when follow-ups start slipping in the spreadsheet or there are more than about
@@ -959,7 +956,7 @@ plan.md.
 | 5 or more, and a close rate at or above 2 % | Continue to Phase 3. Fix the weakest step in the funnel (step 2). If nobody objects to the price, apply the price-rise rule in [offer and pricing](../business/offer-and-pricing.md). Consider narrowing to the trades that close best (Q-22) |
 | 5 or more, but a close rate under 2 % — Proposed (new) | The floor in D-06 is met, but the hours do not add up: at 2 % a customer costs about 43 founder hours (finance model). Continue, and change the weakest step for the next 100 approaches |
 | 2 to 4 | D-06 applies. Change one of offer, price or target for the next six weeks, then check again. Use step 2 to choose which. "The same thing with more calls" is not an allowed outcome |
-| 0 or 1 after 300 or more approaches | Stop the current model. Decide together whether to try a different one |
+| 0 or 1 | After 300 or more approaches: stop the current model, and decide together whether to try a different one. After fewer: D-06 applies as in the row above, and the missing volume is the first thing to fix (step 3) |
 
 **Step 2. Find where the funnel breaks, and change one thing for the next 100 approaches.**
 
@@ -1007,8 +1004,8 @@ legal or tax advice.**
 | Objection | A person can object to direct marketing at any time, and the data may then no longer be used for it. Nothing is weighed (GDPR Art. 21) | One "no" in any channel blocks all channels, the same day (D-42) | Argue, or try another channel | R13 Q3, HIGH |
 | A scraped list | No IMY guidance on prospect lists built from scraped listings was found, and Google's terms for such data were not read | Rebuilds or completes the list from the free Bolagsverket and SCB data (D-42) | Rely on a list whose source cannot be documented | R13 Q3 (unverified) |
 | Recording calls | Recording your own call is not a crime, but a business recording is personal data and the other party must be told | Never records (D-24) | — | R11 section 2.2, MEDIUM |
-| The prospect's own material | Photos need the rights holder's permission. A logo is a trademark. Names, addresses and opening hours are facts | Follows section 3 and D-41 | Copy photos, logos, texts or reviews into a design; publish a proposal; register their name as a domain | R13 Q15: HIGH for photos, MEDIUM for how it applies to a private proposal |
-| Claims | Services from micro-enterprises are exempt from the 2025 accessibility law, and a plain brochure site falls outside it | Says only what is true and can be shown. Builds accessible sites as a quality point | Sell on legal fear. Promise rankings or customers. Claim a partnership with Google. Invent urgency. Say "gratis" about something that is paid for | R13 Q13, HIGH for the exemption. The Marketing Act's rules on misleading claims were not researched (unverified) |
+| The prospect's own material | Photos need the rights holder's permission. A logo is a trademark. Names, addresses and opening hours are facts | Follows section 3 and D-41 | Copy photos, logos, texts or reviews into a design; publish a proposal; register their name as a domain | R13 Q15: HIGH for photos, MEDIUM for how it applies to a private proposal. That facts are not protected as such is general knowledge (unverified) |
+| Claims | Services from micro-enterprises are exempt from the 2025 accessibility law, and a plain brochure site falls outside it | Says only what is true and can be shown. Builds accessible sites as a quality point | Sell on legal fear. Promise rankings or customers. Claim a partnership with Google. Invent urgency. Say "gratis" about something that is paid for | R13 Q13: HIGH for the exemption, MEDIUM for brochure sites. The Marketing Act's rules on misleading claims were not researched (unverified) |
 | Reviews (D-18) | Not researched | Asks for an honest review, after the site is live | Write or dictate reviews, or make a discount depend on what a review says | Whether Google's rules or the marketing rules forbid a discount in return for a review is (unverified); see section 11 |
 | The domain | The business itself must always be the holder of its .se domain, also when someone else registers it | Registers every domain in the customer's name and says so in the offer (D-11). Changes only the website records at launch (D-48) | Hold a domain or an email address | R13 Q14, HIGH |
 | Before WSM is registered | A handelsbolag exists only once it is in the trade register. It cannot invoice before that, and a customer who pays a legal person without F-skatt for work must withhold 30 % tax | Says that the company is newly started. Shows designs and prices. Holds the order confirmation until the organisation number exists and the invoice until F-skatt and the moms number exist — Proposed (new) | Quote an organisation number or F-skatt status that does not exist yet | R13 Q4 and Q8, HIGH. Who is bound by a yes given before registration was not researched (unverified) |
@@ -1070,3 +1067,6 @@ Questions this playbook raises that are not yet in [`../open-questions.md`](../o
 8. May an addressed letter be used as the first touch for sole traders who cannot be reached by
    phone? It is lawful (R11 section 2.1) but is not among the channels chosen in D-22, and the
    price of small volumes was not found.
+9. In the pilot, may the picture be emailed or texted to an owner who says yes on the call? This
+   playbook assumes yes, because plan.md has half of the pilot calls offer a picture. The default
+   answer to Q-24 says "no email", which this playbook reads as "no cold email".

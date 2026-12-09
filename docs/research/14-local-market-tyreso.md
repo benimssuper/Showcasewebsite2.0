@@ -1,18 +1,20 @@
 # The local market: Tyresö and its neighbours
 
-_Research snapshot: December 2026. Local: Tyreso and neighbouring areas. Not yet independently fact-checked._
+_Research snapshot: December 2026. Local: Tyreso and neighbouring areas. Fact-checked in December 2026: the figures WSM uses were re-checked with independent searches (45 searches shared between R08, R09 and R14). Corrections are marked "fact-check" in the text and every checked claim is listed in the Verification log at the end._
 
 > **Method and limits.** 30 web searches (the full allowance; no budget error appeared) were run in Swedish on 9 December 2026. Direct page loading was blocked, so every figure was read from search-engine extracts of the cited pages, not from a live page view. Confidence: **HIGH** = authority or the organisation's own page; **MEDIUM** = reputable secondary source or two agreeing sources; **LOW** = directory, vendor page or a single unconfirmed extract. "Derived" = our arithmetic on sourced figures; "our assumption" is not a researched fact. R09 and R12 are earlier reports in this folder.
+>
+> **Fact-check, December 2026.** A second, independent pass re-checked the Tyresö company count and sector mix, the Haninge and Huddinge counts, Företagarna Tyresö and the business day, and re-did all the arithmetic in section 8. It also worked from search extracts. The Tyresö figures held. The Haninge figure of 7,500 could not be found again, and the municipality itself says about 9,000. Nacka, Skarpnäck, Farsta and most of the competitor table were not re-checked. Sources [54] and higher were added by the fact-check.
 
 ## Key takeaways
 
-- **Tyresö has about 4,300 active companies** (4,341 in 2023 per Företagarna; "över 4 300" per the municipality) [1][2]. Company registers list about 6,300, of which 2,317 are sole traders (*enskilda firmor*) [4][5]. We read the gap as low-activity registrations (our reading, not sourced).
-- **More than nine in ten have fewer than ten employees, and 24 % are construction firms** (15 % nationally) [1][2]. Tyresö is a trades town, which fits starter kit 3 in D-39.
+- **Tyresö has about 4,300 active companies** (4,341 in 2023 per Företagarna, of which 2,699 limited companies and 1,490 sole traders; "över 4 300" per the municipality) [1][2]. Both figures were confirmed in the fact-check. Company registers list about 6,300, of which 2,317 are sole traders (*enskilda firmor*) [4][5]. We read the gap as low-activity registrations (our reading, not sourced).
+- **More than nine in ten have fewer than ten employees, and 24 % are construction firms** (15 % nationally, according to the municipality) [1][2]. Confirmed in the fact-check; construction also has 16 % of the working population in Tyresö against 7 % nationally. Tyresö is a trades town, which fits starter kit 3 in D-39.
 - **Our base estimate is about 630 reachable prospects in Tyresö** (low 310, high 1,100). At 31 approaches a week that is **20 weeks** (low 10, high 35) and about 19 orders at 33 prospects per order. Tyresö alone cannot carry the 12-month goal of about 42 customers.
 - **Tyresö is enough for the three-month test in the base case, not in the low case.** The checkpoint on 9 April 2027 needs about 390 approaches.
-- **Open Haninge next** (about 7,500 companies [23]), then Skarpnäck and Farsta, then Nacka, then Huddinge. Tyresö plus Haninge lasts about 55 weeks in the base case.
-- **One local network was found: Företagarna Tyresö**, which runs Tyresö näringslivsdag (12 November 2026, 395 kr excl. moms) and the Årets Företagare award [11][12][13]. No BNI, Rotary, municipal business breakfast or NyföretagarCentrum office for Tyresö was found.
-- **Local web competition is thin but not empty.** One agency says it is based in Tyresö (Webbless, from 10,000 kr) [34]; the rest are landing pages from agencies elsewhere. In Huddinge, Siteflow sells sites from 995 kr/month with no binding period, the same as our plan B [44].
+- **Open Haninge next** (about 7,500 companies [23]; unverified, because the fact-check could not find this figure again and Haninge municipality itself says about 9,000 [57]), then Skarpnäck and Farsta, then Nacka, then Huddinge. Tyresö plus Haninge lasts about 55 weeks in the base case with 7,500 companies, or about 62 weeks with 9,000.
+- **One local network was found: Företagarna Tyresö.** Together with the municipality it arranges Tyresö näringslivsdag (12 November 2026, 395 kr excl. moms), where the Årets Företagare award is handed out [11][12][13][54][55][56]. No BNI, Rotary, municipal business breakfast or NyföretagarCentrum office for Tyresö was found.
+- **Local web competition is thin but not empty.** One agency says it is based in Tyresö (Webbless, from 10,000 kr) [34] (unverified: a fact-check search for it found nothing); the rest are landing pages from agencies elsewhere. In Huddinge, Siteflow sells sites from 995 kr/month with no binding period, the same as our plan B [44]. The fact-check confirmed that price and those terms on Siteflow's pages for other towns, so it is a national offer.
 - **No per-trade counts could be read** for hair, restaurants, cleaning, dentists or accounting. The founders' own scraped list is the fastest way to replace our assumptions with a count.
 
 ## 1. How many businesses
@@ -21,14 +23,14 @@ _Research snapshot: December 2026. Local: Tyreso and neighbouring areas. Not yet
 
 | Measure | Figure | Reference | Conf. | Src |
 |---|---|---|---|---|
-| Active companies | 4,341 | 2023 (Retriever Business data) | MEDIUM | [1] |
-| Active companies, municipality's wording | "över 4 300" | autumn 2024 data | HIGH | [2] |
+| Active companies | 4,341, of which 2,699 limited companies and 1,490 sole traders | 2023 (Retriever Business data) | MEDIUM (confirmed in the fact-check) | [1] |
+| Active companies, municipality's wording | "över 4 300" | autumn 2024 data | HIGH (confirmed in the fact-check) | [2] |
 | Companies listed in registers | 6,329 (page heading says 5,916) | December 2026 | LOW | [4][5] |
 | of which sole traders | 2,317 (37 % of 6,329, derived) | December 2026 | LOW | [4] |
 | Share with fewer than 10 employees | "fler än 9 av 10" | 2023 | MEDIUM | [1][2] |
 | Share with fewer than 50 employees | 98 % | autumn 2024 | HIGH | [2] |
 | Split 0 / 1-4 / 5-9 employees | not found | - | - | - |
-| New companies per year | 320 (2023); 299 (2017) | - | MEDIUM | [1][6] |
+| New companies per year | 320 (2023); 299 (2017) (unverified: neither figure was seen in the fact-check extracts) | - | MEDIUM | [1][6] |
 | "Newly started" in the last 12 months, register | 605; 43 bankruptcies | December 2026 | LOW | [5] |
 | New firms per 1,000 residents aged 15-74 | 11 (comparison value 9.7, unlabelled) | 2025 | MEDIUM | [3] |
 | Population | 49,179 | year not shown | MEDIUM | [3] |
@@ -41,23 +43,29 @@ The two totals measure different things. Use 4,341 as "firms that really trade" 
 
 | Sector | Share of Tyresö companies | Derived count (share x 4,341) | Conf. | Src |
 |---|---|---|---|---|
-| *Företagstjänster* (business services) | 26 % | about 1,130 | HIGH (share) | [2] |
-| *Bygg* (construction) | 24 % (Sweden 15 %) | about 1,040 | HIGH (share) | [2] |
-| *Handel* (retail, wholesale, motor trade) | 11 % | about 480 | HIGH (share) | [2] |
-| Everything else (derived remainder) | 39 % | about 1,690 | derived | [2] |
+| *Företagstjänster* (business services) | 26 % | about 1,130 | HIGH (share; confirmed) | [2] |
+| *Bygg* (construction) | 24 % (Sweden 15 %) | about 1,040 | HIGH (share; confirmed) | [2] |
+| *Handel* (retail, wholesale, motor trade) | 11 % | about 480 | HIGH (share; confirmed) | [2] |
+| *Informations- och kommunikationsverksamhet* (added in the fact-check) | 10 % | about 430 | HIGH (share) | [2] |
+| Everything else (derived remainder) | 29 % (the first draft said 39 %, before the 10 % row above was found) | about 1,260 | derived | [2] |
+
+The shares are the municipality's own, dated autumn 2024. So is the national 15 % for construction. It does not match R09, where 123,741 construction companies out of 1,353,026 is 9 %; the two sources count different company populations. Either way Tyresö is well above the national share. Measured by jobs, construction has 16 % of the working population in Tyresö against 7 % nationally [2].
 
 ### Neighbours
 
 | Area | Headline count | What it measures | Reference | Conf. | Src |
 |---|---|---|---|---|---|
 | Tyresö | 4,341 companies | active companies | 2023 | MEDIUM | [1] |
-| Haninge | about 7,500 companies; more than 9 in 10 under 10 employees | Företagarfakta 2024 as quoted by NyföretagarCentrum | 2023-2024 | MEDIUM | [23] |
-| Huddinge | 9,748 companies; 93.7 % under 5 employees | Företagarna fact sheet | February 2026 | MEDIUM | [25] |
+| Haninge | about 7,500 companies; more than 9 in 10 under 10 employees (unverified: the fact-check could not find the source page or the figure again) | Företagarfakta 2024 as quoted by NyföretagarCentrum | 2023-2024 | LOW | [23] |
+| Haninge, other counts (fact-check) | "9 000 företag" and just over 100,000 residents; 9,541 active companies and organisations; 8,686 active companies; 11,066 registered | The municipality's website; the municipality's UC-based register; a lead-list vendor; Bolagsfakta | 2026 | MEDIUM / LOW | [57] |
+| Huddinge | 9,748 companies; 93.7 % under 5 employees | Företagarna fact sheet (Företagarfakta 2026) | February 2026 | MEDIUM (confirmed in the fact-check) | [25] |
 | Nacka | 13,883 private workplaces | Företagarna, 2020 edition | about 2019 | LOW (old, other measure) | [27] |
 | Skarpnäck (Stockholm) | 2,224 workplaces; 46,520 residents | Stockholm Business Region | about 2024 | MEDIUM | [28][29] |
 | Farsta (Stockholm) | 2,421 workplaces; 62,335 residents | Stockholm Business Region | about 2024 | MEDIUM | [28] |
 
 The district figures count workplaces (*arbetsställen*), not companies, and are far lower per resident than Tyresö's company count. They probably leave out many sole traders (our reading, unverified), so treat them as a floor. Earlier years: Skarpnäck 2,156 and Farsta 2,284 in 2020 [30].
+
+For Haninge, use a range of 7,500 to 9,000. If the 7,500 is right, it is the same kind of count as Tyresö's 4,341 (Företagarna's fact sheet). The 9,000 is the municipality's own round number and includes organisations. Register listings (about 11,000) are the Haninge match for Tyresö's 6,329.
 
 ## 2. Counts per trade in Tyresö
 
@@ -94,8 +102,8 @@ The number of firms per industrial area was not found. The municipality's invent
 | Organisation | What it does | How to join or attend | Cost | Conf. | Src |
 |---|---|---|---|---|---|
 | Företagarna Tyresö | Local branch of the national small-business association; networking, legal advice, insurance, member benefits. Chair: Susanne Odelvall | tyreso@foretagarna.se | Membership fee not found | HIGH | [11] |
-| Tyresö näringslivsdag | Business day with networking, B2B mini-fair, talks and awards; held 12 November 2026 in the new Tyresö ishall | Företagarna's event page; 2026 registration closed 3 November | 395 kr excl. moms incl. lunch and a standing table at the mini-fair | HIGH | [12] |
-| Årets Företagare i Tyresö | Award each October, run by Företagarna Tyresö with the municipality | The 2025 call for nominations came in May | - | HIGH | [13] |
+| Tyresö näringslivsdag | Business day with networking, B2B mini-fair, talks and awards. Arranged by the municipality together with Företagarna Tyresö (the first draft named only Företagarna). Held 12 November 2026, 11:00-17:00, in the new Tyresö ishall, Simgatan 8; theme "Mod" | Företagarna's event page and the municipality's page; 2026 registration closed 3 November | 395 kr excl. moms incl. lunch and fika (Företagarna's page adds a standing table at the mini-fair) | HIGH (confirmed in the fact-check) | [12][54][55] |
+| Årets Företagare i Tyresö | Award run by Företagarna Tyresö with the municipality. In 2026 it was handed out at näringslivsdagen in November (winner: Niklas Olausson, Relax Rör & Värme), together with Årets eldsjäl and Årets nyföretagare. The first draft said "each October"; that was not confirmed | The 2025 call for nominations came in May | - | HIGH | [13][56] |
 | Tyresö kommun, business pages | Facts on local business; points to UC's local company register for addresses, turnover and employees | tyreso.se/foretagare | - | HIGH | [2] |
 | Municipal business breakfast, named business officer | Not found | - | - | - | - |
 | NyföretagarCentrum | No Tyresö office found. Nearest: Nynäshamn-Haninge (free advice) and Botkyrka-Huddinge; Stockholm's municipal funding has ended | - | Free advice | MEDIUM | [23][50][51] |
@@ -109,13 +117,13 @@ Local Facebook groups were not searched.
 
 | Who | Base | What they publish | Conf. | Src |
 |---|---|---|---|---|
-| Webbless | Says it is based in Tyresö | Websites, SEO, social media; simple sites for trades and local firms from 10,000 kr | LOW | [34] |
+| Webbless | Says it is based in Tyresö | Websites, SEO, social media; simple sites for trades and local firms from 10,000 kr (unverified: a fact-check search for the agency found nothing) | LOW | [34] |
 | Alla Webbyråer directory | - | Four web companies registered in Tyresö, among them HemsidePortalen.se and EKorporation. For Haninge: EMS Design plus 7 firms based elsewhere that work there | LOW | [39][43] |
 | Webbempire, Webbyrå24, Prizma Partner | Not verified | "Webbyrå Tyresö" landing pages; Webbyrå24 always quotes a fixed price; Prizma sells tiered packages | LOW | [35][36][37] |
 | Fahnehielm406 | Sollentuna | Webflow sites; a Tyresö landing page | LOW | [38] |
 | Studio Pixel | Haninge page | Targets small firms and sports clubs in Västerhaninge, Tyresö, Haninge and southern Stockholm | LOW | [40] |
 | WebByggarn; Höög Digital | Haninge pages | From 9,900 kr excl. moms (top tier from 39,900 kr); 10,000-40,000 kr | LOW | [41][42] |
-| Siteflow | Huddinge page | **From 995 kr/month, no binding period, local SEO included** | LOW | [44] |
+| Siteflow | Huddinge page | **From 995 kr/month, no binding period, local SEO included.** Fact-check: the same price, no set-up fee and one month notice are on Siteflow's pages for other towns (for example Uppsala and Sundsvall), so this is a national offer, not a Huddinge one. Synlighetsverket publishes the same 995 kr with no binding (R08) | MEDIUM | [44] |
 | Sitepulse; Makun | Huddinge pages | 14,900-36,900 kr excl. moms; start package 9,499 kr excl. moms | LOW | [45][46] |
 | Webbkreativ | Stockholm/Nacka | Company site of about 5 pages from 9,900 kr (extract; source page probably [47]) | LOW | [47] |
 
@@ -126,7 +134,8 @@ Most "webbyrå Tyresö" results are search-engine landing pages from firms based
 | Indicator | Tyresö | Comparison | Conf. | Src |
 |---|---|---|---|---|
 | Sole traders among register-listed firms | 37 % (2,317 of 6,329, derived) | - | LOW | [4] |
-| Residents who run a business | 10.9 % | Sweden 8.8 %; Haninge 8.9 %; Huddinge 10 % | MEDIUM | [3][24][26] |
+| Sole traders among active companies (added in the fact-check) | 34 % (1,490 of 4,341, derived) | - | MEDIUM | [1] |
+| Residents who run a business | 10.9 % (confirmed in the fact-check) | Sweden 8.8 %; Haninge 8.9 %; Huddinge 10 % | MEDIUM | [3][24][26] |
 | Median income, 2024 | 407,500 kr | 355,900 kr (comparison unlabelled, probably Sweden) | MEDIUM | [3] |
 | Employment rate, 2024 | 83.5 % | 80.5 % | MEDIUM | [3] |
 | Residents working in Stockholm municipality | "about half" of employed residents | - | LOW (garbled extract) | [52] |
@@ -139,7 +148,7 @@ Adjacency is from general knowledge (unverified); travel times were not research
 
 | Rank | Area | Pool indicator | Next to Tyresö? | Web competition seen | Why |
 |---|---|---|---|---|---|
-| 1 | Haninge | about 7,500 companies | Yes | Several agencies, 9,900-40,000 kr; no subscription offer seen | Nearest large pool; agencies already treat Tyresö and Haninge as one area [40] |
+| 1 | Haninge | about 7,500 companies (unverified); about 9,000 per the municipality | Yes | Several agencies, 9,900-40,000 kr; no subscription offer seen | Nearest large pool; agencies already treat Tyresö and Haninge as one area [40] |
 | 2 | Skarpnäck and Farsta | 2,224 + 2,421 workplaces | Yes | Not researched | Close; two small pools that can be worked together |
 | 3 | Nacka | 13,883 private workplaces (old figure) | Yes | Stockholm agencies; little found | Largest pool, weakest data |
 | 4 | Huddinge | 9,748 companies | No | A direct price twin at 995 kr/month | Large, but not adjacent and with the closest competitor |
@@ -174,11 +183,13 @@ Neighbours use Tyresö's ratio of prospects to companies (low 7.1 %, base 14.5 %
 
 A year at 31 a week needs about 1,600 prospects (31 x 52 = 1,612). Tyresö plus Haninge covers that in the base and high cases, not in the low case.
 
+**Fact-check.** Every product, sum, week count and date in this section was re-computed and is right. The weak input is Haninge's company count. With 9,000 companies (the municipality's figure) instead of 7,500, Tyresö plus Haninge gives 947 / 1,930 / 3,371 prospects, which is 31 / 62 / 109 weeks. The conclusion does not change: the two areas together cover a year in the base and high cases, not in the low case. The four rates in steps B to E are still assumptions; nothing in the fact-check tested them.
+
 ## What this means for us
 
 1. **Count the scraped list this week.** Tag every Tyresö row with company form, trade and "has a site / weak site / none". If fewer than about 400 usable rows remain, we are in the low case and Haninge must be ready before the 9 April checkpoint.
 2. **Call order inside Tyresö:** (a) trades and workshops in Södra Lindalen, Petterboda, Bollmora industriområde and Trollbäckens industriområde, which are also the best walk-in afternoons for D-23; (b) independent shops and salons around Alléplan; (c) only the independents in Tyresö Centrum, since most tenants are chains; (d) home-based trades firms by phone.
-3. **First month:** e-mail Företagarna Tyresö, ask the fee and the next meeting, and join if the fee fits the budget. Ask the municipality's business office how to use UC's local company register and whether any business meetings are planned. Put Årets Företagare (October) and näringslivsdagen (November 2027, about 395 kr) in the calendar.
+3. **First month:** e-mail Företagarna Tyresö, ask the fee and the next meeting, and join if the fee fits the budget. Ask the municipality's business office how to use UC's local company register and whether any business meetings are planned. Put näringslivsdagen (November 2027, about 395 kr; the Årets Företagare award was handed out there in 2026) and the call for nominations (it came in May in 2025) in the calendar.
 4. **Widening rule:** start building the Haninge list by mid-February 2027. Open Haninge when fewer than about 125 uncontacted Tyresö prospects remain (four weeks of supply).
 5. **Plan for phone-first.** At least a third of the pool are sole traders.
 6. **Do not sell on "995 kr with no binding period" alone.** Siteflow already does that in Huddinge. Our difference is the design made in advance and two founders who live in Tyresö.
@@ -198,13 +209,13 @@ A year at 31 a week needs about 1,600 prospects (31 x 52 = 1,612). Tyresö plus 
 
 The 30-search limit was reached, so these stay open:
 
-- SCB size classes for Tyresö (0, 1-4, 5-9 employees) and the Företagarfakta 2026 edition for Tyresö.
+- SCB size classes for Tyresö (0, 1-4, 5-9 employees) and the Företagarfakta 2026 edition for Tyresö. The fact-check confirmed that Företagarfakta 2026 exists (290 municipal sheets; Huddinge's is dated February 2026) [58] but could not read Tyresö's sheet, so 4,341 is still the 2023 count. Open the 2026 sheet and replace it.
 - Directory counts for hair and beauty, restaurants and cafés, cleaning, dentists and clinics, accounting (searched; the counts were not in the extracts).
 - Firms per industrial area; Tyresö Strand, Granängsringen and Krusboda as local centres.
 - A named municipal business officer and any business breakfast (searched, not found).
 - BNI and Rotary (searched, nothing found); local Facebook groups (not searched).
 - Ad prices for Mitt i Tyresö and Tyresö Nyheter (searched, not found).
-- A current company count for Nacka; the original Företagarfakta sheet for Haninge.
+- A current company count for Nacka; the original Företagarfakta sheet for Haninge (the fact-check could not find it either). Nacka, Skarpnäck and Farsta were not re-checked.
 - Exact commuting figures, household purchasing power, travel times to each neighbour.
 - Whether anyone locally already sends unsolicited designs; competitors' visibility on Google Maps.
 
@@ -263,3 +274,39 @@ The 30-search limit was reached, so these stay open:
 51. https://www.spiris.se/nyhetsrum/spiris-partner-nyforetagarcentrum - Spiris press release on NyföretagarCentrum Stockholm's funding.
 52. https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/befolkning/forvarvsarbetande/forvarvsarbetande-rapport-2024.pdf - Stockholms stad, employment report 2024: commuting into Stockholm.
 53. https://www.reco.se/min-bil-tyreso - Reco profile of a car workshop described as located in Bollmora.
+
+Added by the fact-check, December 2026 (search extracts, not full page reads):
+
+54. https://www.tyreso.se/foretagare/tyresos-naringslivsutveckling/varfor-tyreso/tyreso-naringslivsdag/valkommen-till-tyreso-naringslivsdag-2026.html - Tyresö kommun, Näringslivsdag 2026: 12 November, 11:00-17:00, Simgatan 8, 395 kr excl. moms with lunch and fika.
+55. https://www.tyreso.se/foretagare/tyresos-naringslivsutveckling/varfor-tyreso/tyreso-naringslivsdag.html - Tyresö kommun: the day is arranged together with Företagarna Tyresö.
+56. https://www.mitti.se/nyheter/han-ar-arets-foretagare-i-tyreso-6.3.397073.dc918fd72d - Mitt i, November 2026: Årets företagare, Årets eldsjäl and Årets nyföretagare in Tyresö.
+57. https://www.haninge.se/naringsliv-och-foretag/mark-och-lokaler/ (Haninge kommun: just over 100,000 residents and 9,000 companies), https://haninge.naringsregister.se/ (the municipality's register: 9,541 active companies and organisations), https://leadster.ai/foretag/lan/stockholm/haninge (8,686 active companies) and https://www.bolagsfakta.se/bransch/haninge-kommun (11,066 registered, of which 4,823 limited companies and 4,556 sole traders).
+58. https://www.foretagarna.se/politik-paverkan/rapporter/2026/foretagarfakta-2026/ - Företagarna, Företagarfakta 2026: 290 municipal reports.
+
+## Verification log
+
+Fact-check run in December 2026. Method: independent web searches in Swedish, reading search-engine extracts of the original publisher's own page where one exists (direct page loading was still blocked). The 45-search limit was shared between R08, R09 and R14 and was used in full; items marked "not re-checked" are open. Verdicts: **confirmed**, **corrected** (the right figure is given), **refuted**, **unverifiable**.
+
+| # | Claim in this report | Verdict | What the check found | Source |
+|---|---|---|---|---|
+| 1 | Tyresö had 4,341 active companies in 2023 | Confirmed | Företagarna's fact sheet of April 2024: 4,341, of which 2,699 limited companies and 1,490 sole traders | [1] |
+| 2 | "Över 4 300" active companies per the municipality | Confirmed | Municipality's page, data from autumn 2024 | [2] |
+| 3 | 98 % have fewer than 50 employees; about nine in ten fewer than 10 | Confirmed | Municipality's page | [2] |
+| 4 | Sector mix: business services 26 %, construction 24 % (Sweden 15 %), trade 11 % | Confirmed | Municipality's page. It also gives information and communication 10 %, so the "everything else" remainder is 29 %, not 39 %. The national 15 % is the municipality's figure and differs from the 9 % implied by R09 | [2] |
+| 5 | 320 new companies in 2023 | Unverifiable | Not seen in the extracts of the fact sheet | [1] |
+| 6 | Registers list 6,329 companies (heading 5,916); 605 new in 12 months | Confirmed as listed | Bolagsfakta shows both numbers; it is a commercial register and counts registrations, not activity | [4] |
+| 7 | 10.9 % of residents run a business (Sweden 8.8 %); ranking 86 of 290; rating 3.5 to 3.7 | Confirmed | Ekonomifakta and the municipality | [3][7] |
+| 8 | Haninge has about 7,500 companies | Unverifiable | Neither the NyföretagarCentrum document nor Företagarna's Haninge sheet could be found. Other counts: municipality "9 000 företag"; its register 9,541 active companies and organisations; lead-list vendor 8,686; Bolagsfakta 11,066 registered. Use 7,500-9,000 | [23][57] |
+| 9 | Huddinge has 9,748 companies; 93.7 % under 5 employees | Confirmed | Företagarna's Huddinge sheet, February 2026 | [25] |
+| 10 | Nacka 13,883 private workplaces; Skarpnäck 2,224 and Farsta 2,421 workplaces | Not re-checked | Search limit reached | [27][28] |
+| 11 | Företagarna Tyresö exists as a local network | Confirmed | Named by the municipality as co-organiser of the business day | [11][55] |
+| 12 | Företagarna Tyresö "runs" Tyresö näringslivsdag | Corrected | The municipality arranges it together with Företagarna Tyresö | [55] |
+| 13 | Näringslivsdag held 12 November 2026 in the new Tyresö ishall; 395 kr excl. moms | Confirmed | 11:00-17:00, Simgatan 8, lunch and fika included, theme "Mod" | [54] |
+| 14 | Årets Företagare is awarded "each October" | Corrected | In 2026 it was handed out at näringslivsdagen in November. Other years were not checked | [56] |
+| 15 | Webbless is a Tyresö-based agency selling from 10,000 kr | Unverifiable | A search for the agency found nothing | [34] |
+| 16 | Siteflow sells from 995 kr/month with no binding period | Confirmed | Seen on Siteflow's pages for several other towns; no set-up fee, one month notice. The Huddinge page itself was not seen | [44] |
+| 17 | Sizing table, steps A to E; weeks; orders; end dates | Confirmed (arithmetic) | 308 / 628 / 1,097 prospects; 10 / 20 / 35 weeks; 9 / 19 / 33 orders; 22 March, 31 May and 13 September 2027. All four rates remain assumptions | - |
+| 18 | Neighbour table and the ratios 7.1 % / 14.5 % / 25.3 % | Confirmed (arithmetic) | All 15 pool figures and 15 week counts re-computed. With Haninge at 9,000: 947 / 1,930 / 3,371 prospects, 31 / 62 / 109 weeks | - |
+| 19 | Other derived figures: sector counts, 37 % sole traders, 1.4 new prospects a week, about 390 approaches to 9 April, 125 prospects = four weeks, about 40 salons and 135 restaurant companies pro rata | Confirmed (arithmetic) | No errors. The salon figure rests on a 2022 national count (see R09) | - |
+
+Not re-checked (search limit): the rest of the competitor table, the industrial areas and centres, Tyresö Centrum's tenant count, Reco counts, median income and employment rate, NyföretagarCentrum, and the local papers.

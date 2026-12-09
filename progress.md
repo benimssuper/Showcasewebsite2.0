@@ -8,9 +8,9 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 |---|---|
 | Founder interview | **Done** — 32 questions answered ([record](docs/founder-interview.md)) |
 | Decisions | **v1.2** — 51 decisions: 15 decided by the founders, 32 proposed, 4 partly proposed ([log](docs/decisions.md)) |
-| Research | **9 reports done**: R01, R02, R08, R09 (prices, market, business model), R10–R13 (Swedish company and tax law, outreach rules, the demo-first method, fifteen checked legal facts) and R14 (the local market). Run 2 in progress: R03, R04, R06, R07 and the fact-check of R08, R09 and R14 ([index](docs/research/README.md)) |
-| Offer and price list | **v1.1** — three plans, no binding, 14 days to change your mind ([offer](docs/business/offer-and-pricing.md)) |
-| Finance model | **v1 written**, all inputs are assumptions ([model](docs/business/finance-model.md)) |
+| Research | **13 reports done.** Fact-checked: R08–R14. Not yet fact-checked: R01–R04, R06, R07. One-page [summary](docs/research/summary.md); [index](docs/research/README.md) |
+| Offer and price list | **v1.2** — same prices; the reasoning was corrected after the fact-check: the prices are mid-market and matched by competitors, not a gap ([offer](docs/business/offer-and-pricing.md)) |
+| Finance model | **v1.1** — all inputs are assumptions; Base is the target, Low is what to plan personal money on ([model](docs/business/finance-model.md)) |
 | Sales playbook and Swedish scripts | **Draft v2** — rebuilt on the checked outreach rules (R11, R13) |
 | Company set-up, partnership agreement outline | **Draft v2** — on checked fees, lead times and tax facts (R10, R13) |
 | Customer terms outline, compliance checklist | **Draft v2** — still needs a lawyer or adviser to read it |
@@ -32,7 +32,8 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 **Founders**
 
 1. Read [`docs/decisions.md`](docs/decisions.md); confirm or change the proposals — especially D-40 to D-49, which are new.
-2. Answer Q-01 to Q-08 and Q-24 to Q-30 in [`docs/open-questions.md`](docs/open-questions.md).
+2. Answer Q-01 to Q-08, Q-24 to Q-30 and Q-36 to Q-50 in [`docs/open-questions.md`](docs/open-questions.md).
+   The ones that block everything else: Q-08 (personal situations), Q-26 (company form, once more), Q-28 (the name to register), Q-36 (what the checkpoint counts).
 3. Each of you: check whether student aid, unemployment support, another job or your age affects starting a company (Q-08) — **before** filing anything.
 4. Check that "WSM" is free as a company name, a .se domain and a trademark, and is not close to a name on Svensk Handel's warning list.
 5. Sign the partnership agreement ([outline](docs/company/founder-agreement-outline.md)), then file the handelsbolag with F-skatt and moms registration — by 11 December if the first invoice is to go out in late January.
@@ -40,8 +41,8 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 
 **Claude (next sessions)**
 
-1. Finish research run 2 and fold it into the decisions, the architecture, the delivery procedure and the risk register.
-2. Research run 3: fact-check R01, R02 and the run-2 reports; the highest-priority items on the verification backlog.
+1. Research run 3: fact-check R03, R04, R06 and R07; the researchable gaps listed in the [research index](docs/research/README.md).
+2. Help the founders turn the first 30 pilot calls into numbers (answer rate, conversations, objections word for word).
 3. After 15 January 2027: check what the telephone-sales inquiry proposed and whether it touches calls to businesses.
 4. Start milestone M0 with the Tech lead: repository skeleton and WSM's one-page site.
 
@@ -99,7 +100,18 @@ Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 7 F
 - Name screen: no Swedish web agency called WSM was found, but a welding firm is registered as
   WSM AB and Bolagsverket has refused a bare three-letter name before. Proposal: register a longer
   name and keep WSM as the brand (D-50). The official register checks are still to do by hand.
-- Started research run 2 (R03, R04, R06, R07, fact-check of R08, R09 and R14, completeness review).
+- Research run 2: R03 (what each trade needs), R04 (tech stack), R06 (operations and tools), R07 (AI
+  builders), a fact-check of R08, R09 and R14, and a completeness review of all thirteen reports.
+- **What run 2 corrected.** The claim that WSM's prices sat in nearly empty price bands was refuted:
+  competitors publish 595 kr a month, 995 kr with no start fee and no binding, and 12,900 kr one-off,
+  and an AI-built offer sits at 5,000 kr + 500 kr a month. The prices stay as a level to test; the
+  offer now says plainly what does and does not set WSM apart. The "4 % too expensive" figure was
+  from 2016 (2019: 18 %, and 46 % said nobody had time). The launch rule D-48 could not work for
+  bare domains on Cloudflare and was rewritten around www.
+- Revised 20 proposed decisions and corrected the evidence on 10 more; added 15 questions for the
+  founders (Q-36 to Q-50). No founder decision was changed.
+- The finance model gained a cancellation sensitivity table and a clear statement that Base is a
+  target, not a forecast.
 
 ### 9 December 2026 — session 1: interview, research start, documentation v1
 

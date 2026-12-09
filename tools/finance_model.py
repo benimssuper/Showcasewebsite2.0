@@ -132,6 +132,17 @@ def break_even_hours():
     return "\n".join(out)
 
 
+def sensitivity():
+    """Base scenario's new-customer path under different monthly cancellation rates."""
+    out = ["| Monthly cancellations (plans A and B) | Live sites, month 12 | Recurring revenue, month 12 | Profit, month 12 | Cumulative profit, 12 months |",
+           "|---|---|---|---|---|"]
+    for churn in (0.025, 0.04, 0.05, 0.07, 0.10):
+        rows = run({"new": SCENARIOS["Base"]["new"], "churn": churn})
+        last = rows[-1]
+        out.append(f"| {churn:.1%} | {last['live']:.1f} | {kr(last['recurring'])} | {kr(last['profit'])} | {kr(last['cumulative'])} |")
+    return "\n".join(out)
+
+
 def funnel():
     a = ASSUMPTIONS
     out = ["| Close rate | Approaches per customer | Founder hours per won customer | Approaches per week for 2 / 4 / 6 customers a month | Most customers two founders can win and deliver per month |",
@@ -167,6 +178,8 @@ if __name__ == "__main__":
     print("|---|---|---|---|---|---|---|---|")
     for s in summary:
         print(f"| {s[0]} | {s[1]} | {s[2]} | {s[3]:.1f} | {kr(s[4])} | {kr(s[5])} | {kr(s[6])} | {kr(s[7])} |")
+    print("\n## Sensitivity: what cancellations do to the Base scenario\n")
+    print(sensitivity())
     print("\n## Subscription base needed for a profit target (recurring income only)\n")
     print("| Monthly profit target | Live subscription sites needed | Average monthly fee used |")
     print("|---|---|---|")

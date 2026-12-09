@@ -1,6 +1,6 @@
 # Open questions for the founders
 
-_Last updated: 9 December 2026 (after research run 1). Answer in a Claude Code session or write the answer under the
+_Last updated: 9 December 2026 (after research runs 1 and 2). Answer in a Claude Code session or write the answer under the
 question; the answer then moves into [`decisions.md`](decisions.md)._
 
 "Default" is what the plan assumes until you answer.
@@ -23,30 +23,50 @@ question; the answer then moves into [`decisions.md`](decisions.md)._
 | # | Question | Why it matters | Default if unanswered |
 |---|---|---|---|
 | Q-24 | The company cannot be registered before 23 December. Do you run the pilot calls anyway, saying openly that WSM is newly started, or wait for the organisation number (about 30 December)? | Owners are told to check who is calling; a seller with no organisation number fails that check (R11). Against that: the pilot is for practice and learning | Run 30 pilot calls, phone only, no email, no invoices |
-| Q-25 | Do you accept D-40: every new customer can cancel within 14 days of the written yes and get everything back, even if the site is already built? | The law gives a business buyer no such right, so it is a strong, cheap trust signal (R13 Q9). It can cost a finished site | Yes, full refund |
+| Q-25 | Do you accept D-40: every new customer can cancel within 14 days and get everything back, even if the site is already built? Does the clock start at the written yes or when the site goes live? What is not returned — a domain fee WSM paid for them? | The law gives a business buyer no such right, so it is a strong, cheap trust signal (R13 Q9). With launch in a week, the 14 days end after the site is live | Yes; from the written yes; everything refunded, the domain stays theirs |
 | Q-26 | With the new facts, is an aktiebolag from day one still out of reach? It needs 25,000 kr paid in (which stays in the company) plus about 2,650 kr in fees — for example as a private loan to you both. | Starting as an HB means each of you is liable for all the firm's debts with private assets, and moving to an AB later means a new organisation number and moving every customer contract (R10) | No — handelsbolag now (D-29) |
 | Q-27 | What private assets would each of you be exposing in a handelsbolag, and are you both comfortable with that? | One partner can be made to pay the whole of a company debt (R13 Q4) | Yes, with insurance (D-46) and the 500 kr rule (D-33) |
 | Q-28 | Which longer name will you file, and which two alternatives, in order? | Bolagsverket registers the first proposal that passes and does not say which were rejected ([name check](company/name-check-wsm.md)) | The words WSM stands for, then WSM plus trade and town |
 | Q-29 | Who keeps the books, and will you pay an accountant for the first year-end? | An HB needs year-end accounts and each partner a tax form (R10 §5) | Sales lead keeps the books; one paid review at year-end |
 | Q-30 | Who is named as responsible for personal data and keeps the do-not-contact list (D-42)? | GDPR needs a named contact; one "no" must stop every channel | Sales lead |
 
+## New after research run 2 — answer by 16 December
+
+| # | Question | Why it matters | Default if unanswered |
+|---|---|---|---|
+| Q-36 | On 9 April, does "paying customer" mean money received, an invoice sent, or a written yes? Do founding customers at half the start fee count towards the five? If about 390 approaches give exactly five customers (1.3 %), which rule wins — the count in D-06 or the 1.5 % line in the finance model? | No invoice can be sent before February; the first five do not test the full price; the two rules can disagree | A written yes plus an invoice sent as soon as invoicing is possible; founding customers count; the count wins, but hours per customer are looked at too |
+| Q-37 | In year 2, plan A costs the customer 7,140 kr, plan B 11,940 kr and plan C 3,540 kr. Which plan do you want most customers on? | The price list steers customers; today the cheapest long-term plan for them is the one that brings WSM least | Plan A; review C's care-plan price after ten customers |
+| Q-38 | An owner says yes on 20 January and F-skatt arrives on 15 February. Do you build and launch unpaid, ask them to wait, or send that one invoice through an invoicing company (about 4–6 %)? | D-09 says the site goes live when the first invoice is paid, and no invoice can be sent yet | Build, show it on a private link, launch when the invoice can be sent and is paid |
+| Q-39 | Should a 30-minute photo visit be included in plan A inside the home area, instead of costing 1,900 kr? | Real photos are the visible difference from AI-built offers at the same price (R07); it costs founder time | Include it for the five founding customers, then decide |
+| Q-40 | The reports' figures add up to roughly 8,000–26,000 kr before the first customer pays. If money is short, in what order do you cut: insurance, Företagarna, the more expensive AI plan, a paid legal check of the terms? | The budget is 5,000–25,000 kr | Cheapest AI plan first; Företagarna's phone line instead of a lawyer; insurance decided on the quotes |
+| Q-41 | What is the smallest business you will pitch? | A firm that cannot deduct moms pays 15,050 kr in year 1 on plan A; about 9,000 Swedish hair companies report turnover of at most 499,000 kr (R09) | Not chair-renters or dormant firms |
+| Q-42 | D-16 says every kind of business. Is there any you refuse, and who decides? | Better agreed before the first awkward request | Either founder can say no; both must agree to say yes to a doubtful one |
+| Q-43 | A handelsbolag has no office. Whose home address goes in the public register, in the footer of your site and on every email? | The law requires an address on the site and in marketing email (R13 Q1, Q11) | One founder's address; a box address if neither wants that |
+| Q-44 | What profit will each of you give Skatteverket as your estimate for 2027? | It sets your monthly preliminary tax from registration; too low means a tax bill later (R10 §3) | The Low scenario |
+| Q-45 | An owner likes the design but is bound to another supplier for a year. Park them with a date, or build now and start charging when their contract ends? | R12 expects this; the directory sellers use 12–24 month terms | Park with a date |
+| Q-46 | Neither of you has sold before and no call is recorded. How does each of you get feedback — listening in on each other's calls, a weekly review of notes, someone from outside? What do you write down after every call? | In April you must be able to tell a weak offer from weak calling or a weak list | Sit in on five of each other's calls a week; five fixed fields per call |
+| Q-47 | Who is the main owner of each customer's Google Business Profile, and who holds the login to their domain? What is handed over, and within how many days, when a customer leaves or is closed for non-payment? | It decides whether "the domain is always yours" is true in practice | The customer owns both; WSM is a manager; handover within 5 working days |
+| Q-48 | How long do you keep a business that never answered on your list, and the file behind a proposal after its page is deleted? | GDPR needs a retention period for sole traders' details (D-42) | 12 months without contact, then deleted; proposal files with the page |
+| Q-49 | Plan B is the weak spot: a customer who leaves after three months has paid 2,985 kr for about 32 hours of work. Do you invoice its first three months together? | Limits the loss without adding a binding period (D-08 stands) | Yes |
+| Q-50 | After looking at what the three competitors on your prices actually deliver: in one sentence that does not use the word "local", what does a Tyresö owner get from you that they do not get there? | Every price and every claim except the ready-made design and the two named people is matched (R07, R08) | — |
+
 ## Answer before the pilot batch (by 16 December)
 
 | # | Question | Why it matters | Default if unanswered |
 |---|---|---|---|
-| Q-09 | Level 1 of the demo ladder (D-20): a mock-up image, a 30-second screen recording, or a live one-page site? | Sets minutes per approach, the biggest lever in the finance model | Mock-up image |
-| Q-10 | Will you try walk-ins one afternoon a week for a month (D-23)? | Tyresö is small enough to be visibly local, which phone sellers cannot fake | Yes, as a test |
+| Q-09 | For a sole trader, who may be sent nothing before a yes: do you make the picture before the call, knowing many will not answer, or within the hour after they say yes? | Sets minutes per approach, the biggest lever in the finance model. At least a third of Tyresö's firms are sole traders (D-20, R14) | Make it before the call only for the best-scored leads |
+| Q-10 | You did not choose walk-ins. The research now says a visit is the only way to show a sole trader the design before they have agreed to receive anything (D-23). One afternoon a week? | Being visibly local is the one thing neither a call centre nor an AI-built rival can copy (R11, R07) | Yes, one afternoon a week from January |
 | Q-11 | Which phone number and email address will customers see? | Trust and continuity; one shared number is easier to hand over | One new shared mobile number and one shared mailbox |
-| Q-12 | Is the founding-customer offer (D-18: first 5 customers, start fee halved) acceptable? | Costs 12,250 kr in start fees, buys the first examples and reviews | Yes |
+| Q-12 | Is the founding-customer offer (D-18: first 5 customers, start fee halved, in return for showing their site) acceptable? What does a founding customer on plan B or C get? | Costs up to 12,250 kr in start fees if all five choose plan A; buys the first real examples | Yes; plan B: first two months free; plan C: 2,450 kr off |
 | Q-13 | Do you personally know any business owner in Tyresö well enough for an honest first conversation? | A warm first customer is worth more than 50 cold calls | No |
 
 ## Answer before the first customer signs
 
 | # | Question | Why it matters | Default if unanswered |
 |---|---|---|---|
-| Q-14 | Is the buy-out rule right (D-12: 12,900 kr minus the start fee paid; free after 24 paid months)? | It will be printed on the website | As proposed |
+| Q-14 | Is the falling buy-out right (D-12: 12,900 kr minus the start fee, minus 300 kr a month paid on plan A or 500 kr on plan B; free after 24 months)? | It will be printed on the website. A competitor at plan B's price offers 1,995 kr after 6 months and free after 12 (R08) | As proposed |
 | Q-15 | Is 60 minutes of changes a month the right allowance (D-13)? | Support time decides how many customers two people can carry | 60 minutes |
-| Q-16 | How will customers pay: invoice with bank transfer only, or also card or direct debit? Which bank? | Direct debit costs about 2 kr a payment, a card payment on plan A about 13 kr; Swish and direct-debit fees differ between banks (R11 §5) | Invoice only at first; direct debit at 15–20 customers (D-45) |
+| Q-16 | How will customers pay: invoice with bank transfer only, or also card or direct debit? Which bank? | Direct debit costs about 2 kr a payment, a card payment on plan A about 18 kr; bank fees differ and some banks are reported to charge a start fee of up to 2,500 kr (R11 §5, R06) | Invoice only at first; direct debit at 15–20 customers (D-45) |
 | Q-17 | How many days after a missed payment does a site go offline (D-10: 30 days)? | You said "we close the website" — the customer needs to know when | 30 days after the due date |
 | Q-18 | A webshop request arrives in week 2. Do you quote it (D-17) or refer it? | "Take everything" versus the time one shop consumes | Quote it, hosted platform only |
 | Q-19 | Who signs customer agreements and who can approve a discount? | Avoids two founders promising different things | Either signs; no discounts beyond D-18 |

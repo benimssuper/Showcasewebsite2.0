@@ -301,13 +301,14 @@ page says 4–6 % (R13 Q8). On a 10,000 kr invoice the fee is about 600 kr. Empl
 of this is true: a customer has approved the design and is ready to pay; F-skatt has still not
 arrived; both founders agree; the amount is a one-off (a start fee or the plan C price), never a
 monthly fee; and it is at most two invoices in total. R10's judgement is the same: acceptable for
-one or two invoices in January if registration is delayed. The Sales lead takes the decision when
-the case comes up ([plan](../../plan.md), Phase 1). Tell the customer in writing beforehand whose
-name will be on the invoice and why.
+one or two invoices in January if registration is delayed. The [plan](../../plan.md) puts the
+question on the Sales lead's list for Phase 1: the Sales lead raises it, and both founders agree
+before it is used. Tell the customer in writing beforehand whose name will be on the invoice and
+why.
 
 **Why the HB cannot simply invoice without F-skatt.** A customer who pays an HB without F-skatt for
-work must withhold 30 % tax on the payment (R13 Q8), and without a moms number the invoice cannot
-carry moms. No small-business owner wants that from a web supplier.
+work must withhold 30 % tax on the payment (R13 Q8), and the seller's moms number is a required
+field on an invoice (R10 §8). No small-business owner wants that from a web supplier.
 
 ## Step-by-step checklist
 
@@ -593,9 +594,10 @@ _Thank you for your yes. We are finishing the site now. We will send the invoice
 is fully registered, which we expect in [January/February]. The site goes live on your domain when
 the first invoice is paid, exactly as the offer says. Until then it stays on the preview link._
 
-The 14 days in D-40 run from the written yes. For a customer who says yes in December they will
-have passed before the first invoice. Whether these customers get 14 days from the invoice date
-instead is a question for the customer terms.
+The 14 days to change your mind are WSM's own promise (D-40): the law gives a business buyer, sole
+traders included, no right of withdrawal (R13 Q9). They run from the written yes, so for a customer
+who says yes in December they will have passed before the first invoice. Whether these customers
+get 14 days from the invoice date instead is a question for the customer terms.
 
 ### Timeline against the outreach dates
 
@@ -626,8 +628,6 @@ Consequences for planning:
   month 1 (11 January – 7 February). That money arrives only if F-skatt comes at the early end of
   the range and the bank account is open. The company track is on the critical path for the first
   cash.
-- If F-skatt is late when a customer is ready to pay, the default is to wait. The bridge is the
-  exception (P-4).
 
 ## First-year compliance calendar
 
@@ -641,7 +641,6 @@ Consequences for planning:
 | At each half-year, first on 1 January 2027 | The Riksbank sets a new reference rate. Late interest is that rate plus eight points: 10 % through 31 December 2026 | Sales lead | R13 Q10 |
 | 15 January 2027 | Read what the telephone-sales inquiry proposes | Sales lead | R13 Q2 |
 | After each financial year | Year-end accounts (*årsbokslut*) for the HB; each partner declares half the result on form N3A | Both | R10 §5; R13 Q7 |
-| The year turnover passes 120,000 kr | Nothing to do: WSM is registered for moms from the start (D-49) | | R13 Q6 |
 
 ### Not checked: confirm every date with Skatteverket
 

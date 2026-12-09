@@ -148,10 +148,11 @@ The rest of this table is (unverified).
     site is built. Sales lead: call lists, scripts, the CRM routine, follow-up.
   - **Both must agree on:** money above 500 kr (D-33); any new recurring cost; the price list,
     discounts and standard terms; any customer deal outside the published price list and terms,
-    including every webshop quote (D-17); guarantees; subcontracting; a new partner; bank and
-    signing arrangements; legal disputes; a change of target, offer or business area; closing the
-    company. Loans, leases and employment are not decided in the HB at all: they are AB triggers
-    (clause 13), and the move to an AB cannot be blocked once a trigger is met.
+    including every webshop quote (D-17); guarantees; a new partner; bank and signing
+    arrangements; legal disputes; a change of target, offer or business area; closing the company.
+    Loans, leases and employment are not decided in the HB at all: they are AB triggers
+    (clause 13), and the move to an AB cannot be blocked once a trigger is met. Clause 13 proposes
+    to treat a subcontractor the same way; until that is agreed, subcontracting needs both.
   - **One fixed weekly meeting** of 30 minutes. Joint decisions are written into the decision log
     the same day. What is not written down is not decided.
   - **Deadlock ladder:**
@@ -216,7 +217,7 @@ of a debt from either of them (R13 Q4; see "The main danger" in
     3. Operating buffer: two months of fixed costs, which is 6,000 kr at the 3,000 kr a month in
        the [finance model](../business/finance-model.md). The buffer also carries late payers:
        D-45 plans on 15–25 % of invoices arriving late.
-    4. Tax drawings: each partner may take out 35 % of their share of the profit booked so far
+    4. Tax drawings: each partner may take out 35 % of their share of the booked profit
        (clause 6a).
     5. The AB fund: everything above that stays in the company until the fund holds about
        27,650 kr: 25,000 kr share capital, about 2,400 kr registration fee and 250 kr for the
@@ -357,11 +358,11 @@ of a debt from either of them (R13 Q4; see "The main danger" in
 - **Question to answer.** How long is the notice period? What is a fair price for half the company,
   agreed now, before either of you knows who would be the one leaving? For how long does the split
   stay 50/50 during illness?
-- **Background (unverified).** An HB needs at least two partners. After a buy-out the remaining
+- **Background.** An HB needs at least two partners (R10 §1). After a buy-out the remaining
   founder has to bring in a new partner within six months or move the business to another form, a
-  sole-trader firm or an AB. A buy-out therefore means: one founder takes over the whole business
-  and the HB in its current form ends. The transfer clause in the customer terms (D-47) is what
-  lets the customer contracts follow without each customer signing again.
+  sole-trader firm or an AB (unverified). A buy-out therefore means: one founder takes over the
+  whole business and the HB in its current form ends. The transfer clause in the customer terms
+  (D-47) is what lets the customer contracts follow without each customer signing again.
 - **Suggested starting position: what happens in each case.**
 
 | Event | What happens | Price for the leaver's half |
@@ -391,8 +392,8 @@ of a debt from either of them (R13 Q4; see "The main danger" in
     have paid their latest invoice and have not cancelled. Start fees, one-off prices and extras do
     not count.
   - **M** = 0 until the checkpoint on 9 April 2027; 3 from then until 31 December 2027; 6 from
-    1 January 2028. A founder who leaves in the first year therefore gets less, which is what R10
-    means by reverse vesting.
+    1 January 2028. A founder who leaves in the first year therefore gets less; R10 §7 lists this
+    ("reverse vesting") among the points to cover.
   - **Payment.** The net-asset part within 30 days. The goodwill part in 12 equal monthly
     instalments without interest (24 for an estate).
   - **Two safety rules for the one who stays.** Customers who cancel within 90 days after the exit
@@ -515,8 +516,9 @@ of a debt from either of them (R13 Q4; see "The main danger" in
     pays for it.
   - The content of this agreement is carried over into a shareholders' agreement
     (*aktieägaravtal*), including the valuation formula, the table in clause 10a, the customer
-    protection in clause 11 and a right of first refusal when shares are sold. This is the
-    document to spend the lawyer's fee on (R10 §7).
+    protection in clause 11 and a right of first refusal when shares are sold (*hembud*, which
+    belongs in the AB's documents and not in this agreement; unverified). This is the document to
+    spend the lawyer's fee on (R10, "What this means for us").
   - The HB makes its final accounts and is closed. The partners remain 50/50 between themselves
     for its old debts.
   - **Two additions that are not in D-29** (Proposed): a subcontractor counts as an employee; and

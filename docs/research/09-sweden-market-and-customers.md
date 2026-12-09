@@ -1,18 +1,20 @@
 # The Swedish small-business market: size, digital maturity and where the opportunity is
 
-_Research snapshot: December 2026. Sweden-specific._
+_Research snapshot: December 2026. Sweden-specific. Fact-checked in December 2026: the figures WSM uses were re-checked with independent searches (45 searches shared between R08, R09 and R14). Corrections are marked "fact-check" in the text and every checked claim is listed in the Verification log at the end._
 
 > **Method and limits.** 35 web searches (Swedish and English) were run on 9 December 2026. Direct page loading was blocked in the research sandbox (scb.se, igdrasil.se and others could not be opened), so every figure below was read from search-engine extracts of the cited pages, not from a live page view. The shared search budget ran out before four planned searches (Swish, Fortnox/Bokio/Visma, Foodora/Wolt, Offerta/Servicefinder), so those items are marked "not found". Confidence: **HIGH** = authority or the organisation's own page; **MEDIUM** = reputable independent publication or two agreeing sources; **LOW** = vendor blog, directory site, forum or a single unconfirmed source. Numbers in square brackets refer to the Sources list. Anything labelled "our assumption" or "our judgement" is not a researched fact. Legal points are research, not legal advice. Re-check any figure on the live page before quoting it publicly.
+>
+> **Fact-check, December 2026.** A second, independent pass re-checked the market figures WSM quotes (company counts, the no-website surveys and their reasons, new companies, construction, hair, restaurants and bankruptcies, and the scam warnings) and re-did the arithmetic. It also worked from search extracts, so "confirmed" means "a second search of the original publisher showed the same figure". One figure was wrong in a way that matters for the sales script: the share of owners who say a site is too expensive (4% in 2016, but 18% in 2019). Figures not named in the Verification log were **not** re-checked. Sources [61] and higher were added by the fact-check.
 
 ## Key takeaways
 
-- **Sweden has about 1.35 million active companies and 96% of them have fewer than 10 employees.** SCB's business register counted 1,353,026 active companies in November 2025: 1,018,821 (75.3%) with no employees and 279,311 (20.6%) with 1-9 [1][2]. That is our whole market.
+- **Sweden has about 1.35 million active companies and 96% of them have fewer than 10 employees.** SCB's business register counted 1,353,026 active companies in 2025 (one secondary source dates the figure November 2025, another January 2025): 1,018,821 (75.3%) with no employees and 279,311 (20.6%) with 1-9 [1][2]. The total and the 96% share were confirmed in the fact-check; the split by size class rests on one secondary source. That is our whole market.
 - **Firms with 10+ employees are saturated; micro firms are not.** About 89% of Swedish firms with 10+ employees had a website in 2023 and over 90% in 2025 [36][37]. Among small-business owners, surveys keep finding 38-45% without a site (Visma 2019: 38%; STRATO/YouGov January 2025: 45%) [39][41].
-- **The main objection is relevance, not price.** Of owners without a site, 62% (2019) to 82% (2016) did not believe a site would bring more sales; only 4% said it was too expensive [41][42]. Only 18% said they planned to invest in one [39]. Inbound demand from this group is weak, which supports an outbound model that shows the result first.
-- **Trades are the largest reachable vertical by far**: 123,741 construction companies, 88% with at most 4 employees [1]. Hair has about 17,000 registered companies but only about 8,500-9,000 real salons [16][18]. Restaurants: 29,450 companies [22]. Retail: about 65,200 companies but only about 30,000 physical shops, of which about 19,000 belong to chains [24][25].
+- **The main objection is relevance, then time. Price comes third, but it is not negligible.** Of owners without a site, 62% in 2019 did not believe a site would bring more sales (2016: "a large majority" in Visma's own release, 82% in a secondary report) [41][42][62]. In 2019, 46% also said nobody in the firm had time to look after a site and **18% said it was too expensive** [61]. The first draft's "only 4% said it was too expensive" is the 2016 figure; do not quote it as current. In the 2025 STRATO survey only 18% planned to invest in a site in the coming year [39]. Inbound demand from this group is weak, which supports an outbound model that shows the result first.
+- **Trades are the largest reachable vertical by far**: 123,741 construction companies, 88% with at most 4 employees [1]. Hair has about 17,000 registered companies but only about 8,500-9,000 real salons (the 8,500 is from the 2022 *Frisörbarometer*; no newer salon count was found) [16][18][64]. Restaurants: 29,450 companies [22]. Retail: about 65,200 companies but only about 30,000 physical shops, of which about 19,000 belong to chains [24][25].
 - **About 74,400 genuinely new companies start each year** (2025: 74,436, up 5%) [8]. Roughly a quarter are gone within three years; for sole traders (*enskild firma*) it is a third [12].
 - **Restaurants are the riskiest customers.** 961 bankruptcies in SNI 56 in 2025 against 29,450 companies is about 3.3% a year, versus 1.26% for all limited companies [14][22].
-- **Phone sales of websites have a bad name in Sweden.** Internetstiftelsen and PTS publish warnings about exactly this kind of call [52]. Our trust signals must be visibly the opposite of the scam pattern.
+- **Phone sales of websites have a bad name in Sweden.** Internetstiftelsen's guide for businesses describes exactly this kind of call [52]. PTS warns small firms about pressure selling by phone; its 2026 warning is about telecom services, not websites, but the advice fits [65]. Our trust signals must be visibly the opposite of the scam pattern.
 - **Recommended start (our judgement): trades first, hair/barber/beauty second, car workshops third, in the founders' home region, anchored on a mid-size city.** Market size is not the constraint; outreach capacity and conversion are.
 - **Big data gaps remain**: no current Swedish study of *bad* or outdated small-business sites, no Swedish data on how consumers pick local firms, and no official counts for car workshops, physiotherapists or gyms were found. A 200-site audit of our own would fill the most important gap and double as sales material.
 
@@ -22,13 +24,13 @@ _Research snapshot: December 2026. Sweden-specific._
 
 | Size class | Companies | Share | Reference | Conf. | Src |
 |---|---|---|---|---|---|
-| All active companies (SCB *Företagsdatabasen*) | 1,353,026 | 100% | Nov 2025 | HIGH (two sources agree) | [1][2] |
+| All active companies (SCB *Företagsdatabasen*) | 1,353,026 | 100% | 2025 (Nov 2025 per [2]; another site dates the same value Jan 2025) | HIGH (confirmed in the fact-check) | [1][2] |
 | 0 employees | 1,018,821 | 75.3% | Nov 2025 | MEDIUM (SCB via secondary) | [2] |
 | 1-9 employees | 279,311 | 20.6% | Nov 2025 | MEDIUM | [2] |
 | 10+ employees (derived: total minus the two rows above) | 54,894 | 4.1% | Nov 2025 | derived | [2] |
 | 1-4 vs 5-9 split | not found | - | - | - | [5] |
 
-A different SCB product (*Företagens ekonomi*, non-financial business sector, 2024) gives 1,034,462 companies with 0-9 employees, 16,690 with 10-19 and 9,919 with 20-49 [3]. The two series use different populations and should not be mixed. Ekonomifakta's summary is that 96% of Swedish companies have 0-9 employees [4]. One commercial analysis argues that only about 880,000 of 1.8 million registered companies are "commercially active" (week 42, 2026) [2]; treat the 1.35 million as an upper bound that includes many dormant and side businesses.
+A different SCB product (*Företagens ekonomi*, non-financial business sector, 2024) gives 1,034,462 companies with 0-9 employees, 16,690 with 10-19 and 9,919 with 20-49 [3]. The two series use different populations and should not be mixed. Ekonomifakta's summary is that 96% of Swedish companies have 0-9 employees [4] (confirmed in the fact-check; the exact counts per size class in the table above were not found a second time). SCB's whole register is larger still: 1,804,297 entries including public bodies and associations [69]. One commercial analysis argues that only about 880,000 of 1.8 million registered companies are "commercially active" (week 42, 2026) [2]; treat the 1.35 million as an upper bound that includes many dormant and side businesses.
 
 ### By legal form
 
@@ -53,11 +55,12 @@ SNI codes are changing: SNI 2025 replaces SNI 2007, and for example hairdressers
 | - installation (electricians, plumbers etc.) | 24,200 | same | 2025 | HIGH | [1] |
 | - finishing (painters, floor layers, joiners etc.) | 35,500 | same | 2025 | HIGH | [1] |
 | - other specialised | 13,500 | same | 2025 | HIGH | [1] |
-| Hairdressers and barbers (SNI 96.021 / 96210) | 17,004 registered companies; about 8,500 salons; about 25,000 working hairdressers | Frisörföretagarna's *Frisörbarometern* | 2025 | HIGH | [16] |
+| Hairdressers and barbers (SNI 96.021 / 96210) | 17,004 registered companies (16,959 the year before); about 9,000 of them report turnover of at most 499,000 kr | Frisörföretagarna's *Frisörbarometern 2025* | 2025 | HIGH (confirmed in the fact-check) | [16] |
+| | about 8,500 salons; about 25,000 working hairdressers | *Frisörbarometern 2022* (17,297 registered companies that year). The fact-check did not find these two figures in the 2025 edition | 2022 | MEDIUM, four years old | [64] |
 | | 17,209 companies | register count | Oct 2026 | LOW | [17] |
 | | "about 9,000 active companies, 24,000+ people" | industry debate article | May 2025 | LOW | [18] |
 | Beauty salons (SNI 96.022) | 14,554 companies (undated) or "about 6,800 salons" | directory / booking vendor citing SCB | undated | LOW | [20][21] |
-| Restaurants, catering, bars (SNI 56) | 29,450 companies, of which 27,383 restaurants (56.10) | SCB register via secondary | Nov 2025 | MEDIUM | [22] |
+| Restaurants, catering, bars (SNI 56) | 29,450 companies, of which 27,383 restaurants (56.10) | SCB register via one secondary compilation; SCB's own table could not be opened in the fact-check either | Nov 2025 | MEDIUM (single secondary source) | [22] |
 | | about 22,000 active restaurant companies | Visita via secondary | 2025 | LOW | [22] |
 | Cafés | 2,968 cafés and *konditorier* (origin unclear) | unsourced figure | unclear | LOW | [22] |
 | Retail (SNI 47) | about 65,200 companies; just over 30,000 physical shops | Svensk Handel, *Läget i handeln 2026* | 2026 | HIGH | [24] |
@@ -70,13 +73,13 @@ SNI codes are changing: SNI 2025 replaces SNI 2007, and for example hairdressers
 | Cleaning firms (SNI 81.2) | 11,364 active (or 13,337 with a wider selection); 4,694 active AB | trade press / directory | 2025-2026 | LOW | [30][31] |
 | Accounting firms (SNI 69.201) | 9,468 firms; 10,932 AB with annual accounts | Spiris industry report / directory | 2025 | MEDIUM / LOW | [33][34] |
 
-Reading the table: independent shops number only about 11,300 (30,362 shops minus about 19,040 chain shops at end 2024, derived from [25]). Hair looks large on paper, but the 17,000 registrations correspond to only about 8,500 salons; *Frisörbarometern* itself notes many companies with very low turnover [16]. The rest are probably chair-renters (*hyrstol*) and near-dormant firms (our inference).
+Reading the table: independent shops number only about 11,300 (30,362 shops minus about 19,040 chain shops at end 2024, derived from [25]). Hair looks large on paper, but the 17,000 registrations correspond to only about 8,500 salons (a 2022 count [64]); *Frisörbarometern 2025* itself notes that about 9,000 companies report turnover of at most 499,000 kr [16]. The rest are probably chair-renters (*hyrstol*) and near-dormant firms (our inference).
 
 ## 3. New businesses and survival
 
 | Metric | Figure | Reference | Conf. | Src |
 |---|---|---|---|---|
-| Genuinely new companies | 74,436 (+5% on 2024; 2024 was +9%) | full year 2025 | HIGH | [8] |
+| Genuinely new companies | 74,436 (+5% on 2024; 2024 was +9%) | full year 2025 | HIGH (confirmed in the fact-check) | [8][68] |
 | Per month (derived) | about 6,200 | 2025 | derived | [8] |
 | First quarter 2026 | 21,320 | Q1 2026 | HIGH | [8] |
 | Bolagsverket new registrations | 49,884 in Jan-Sep 2026; 83% AB in Q3 | 2026 | MEDIUM | [11] |
@@ -84,12 +87,12 @@ Reading the table: independent shops number only about 11,300 (30,362 shops minu
 | Fastest growing start-up sector | advertising and marketing, +18% (1,566 new firms) | 2025 | MEDIUM | [9] |
 | Three-year survival | 76% (2014 cohort, measured 2017); AB 91%, sole traders 67% | published about 2018 | HIGH but old | [12] |
 | Survival, weakest sector group | trade, transport, hotels, restaurants: 68% | 2012 cohort | HIGH but old | [13] |
-| Bankruptcies, limited companies | 10,158 in 2025, flat on 2024; 1.26% of about 808,000 AB | 2025 | MEDIUM | [14][15] |
-| - construction | 1,719 (-5%) | 2025 | MEDIUM | [14] |
-| - retail | 1,135 (+16%) | 2025 | MEDIUM | [14] |
-| - hotel and restaurant | 930 (+4%); 961 for SNI 56 in all legal forms | 2025 | MEDIUM | [14][22] |
+| Bankruptcies, limited companies | 10,158 in 2025, flat on 2024 (10,157); 1.26% of about 808,000 AB (1.30% in 2024) | 2025 | MEDIUM (confirmed in the fact-check) | [14][15][66] |
+| - construction | 1,719 (-5%) | 2025 | MEDIUM (confirmed) | [14][66] |
+| - retail | 1,135 (+16%) (unverified: not found in the fact-check) | 2025 | LOW | [14] |
+| - hotel and restaurant | 930 (+4%) (unverified: not found in the fact-check); 961 for SNI 56 in all legal forms (confirmed by two further sources; 943 in 2024, the two highest years in the series) | 2025 | MEDIUM | [14][22][67] |
 
-Rough annual bankruptcy intensity (our arithmetic; numerators are mostly AB-only, denominators all legal forms, so treat as indicative): restaurants 961 / 29,450 = 3.3%; retail 1,135 / 65,200 = 1.7%; construction 1,719 / 123,741 = 1.4%. No bankruptcy figure for hairdressers was found. New-firm survival data newer than the 2014 cohort was not found.
+Rough annual bankruptcy intensity (our arithmetic, re-checked; numerators are mostly AB-only, denominators all legal forms, so treat as indicative): restaurants 961 / 29,450 = 3.3%; retail 1,135 / 65,200 = 1.7% (numerator unverified); construction 1,719 / 123,741 = 1.4%. No bankruptcy figure for hairdressers was found. New-firm survival data newer than the 2014 cohort was not found.
 
 Note for us: marketing start-ups grew fastest in 2025 [9], and SCB reports that almost every second firm with 10+ employees used AI in 2026 (45% in the 10-49 group, up from 30.8% in 2025) [38]. More AI-assisted competitors are entering; our outbound, design-first approach is the differentiator, not the technology.
 
@@ -102,11 +105,13 @@ Note for us: marketing start-ups grew fastest in 2025 [9], and SCB reports that 
 | Has a website, EU average | 75.6% small (10-49), 94.7% large | EU firms | 2023 | HIGH | [36] |
 | Took orders via own website/app | 30% | Swedish firms with 10+ employees | 2025 | HIGH | [38] |
 | Basic digital intensity | 80% of SMEs, second in the EU after Finland | Swedish SMEs | 2023 | HIGH | [45] |
-| Has own website | 55% (45% do not) | 216 small-business owners, YouGov for STRATO | Jan 2025 | LOW (small sample, hosting vendor) | [39] |
+| Has own website | 55% (45% do not) | 216 small-business owners, YouGov for STRATO, 6-16 January 2025 | Jan 2025 | LOW (small sample, hosting vendor; figures confirmed in the fact-check) | [39][63] |
 | Has a webshop | 32% | same | Jan 2025 | LOW | [39] |
-| Plans to invest in a website | 18% | same | Jan 2025 | LOW | [39] |
-| No website | 38% | 992 small firms, Visma | 2019 | MEDIUM, old | [41] |
-| No website | 44% | 1,100 small firms, Visma | 2016 | MEDIUM, old | [42] |
+| Plans to invest in a website in the coming year | 18% | same survey. The base is unclear: STRATO's own text reads as all owners asked; Driva Eget reports it as "of those without a site" | Jan 2025 | LOW | [39][63] |
+| No website | 38% | small-business owners, Visma e-mail survey 1-13 May 2019, published 5 December 2019 (sample of 992: unverified) | 2019 | MEDIUM, old (38% confirmed) | [41][61] |
+| Reasons for having no site (several answers allowed) | would not increase sales 62%; nobody has time to look after a site 46%; **too expensive 18%** | owners without a site, same Visma survey | 2019 | MEDIUM, old (added in the fact-check) | [41][61] |
+| No website | 44% | small firms, Visma e-mail survey sent to about 14,600 companies, 8-14 September 2016 (1,100 answers: unverified) | 2016 | MEDIUM, old (44% confirmed) | [42][62] |
+| Reasons for having no site | "a large majority" would not sell more (82% only in a secondary report); do not know why 34%; too expensive 4% | owners without a site, same Visma survey | 2016 | MEDIUM, old | [42][62] |
 | No mobile-adapted site | "more than one in four" | Swedish companies, Loopia | 2017 | LOW, very old | [43] |
 | Uses digital tools for marketing "to a large extent" | 30% | firms with 1-9 employees, Tillväxtverket | 2023 | HIGH | [44] |
 
@@ -121,7 +126,7 @@ SCB and Eurostat do not survey firms under 10 employees, so there is no official
 | Platform-only (Facebook, Instagram, Bokadirekt) | not found; Bokadirekt alone lists 15,000-20,000 businesses, against about 8,500 hair salons and about 6,800 beauty salons | [16][21][49] |
 | Newly started | 74,436 a year, about 6,200 a month | [8] |
 
-Two attitudes matter for the sales script. First, owners without a site mostly doubt it would sell anything (62% in 2019, 82% in 2016) and only 4% named price [41][42]. Second, Swedish small firms rate digitalisation as vital for survival (85%) but fewer (69%) see it as a key to winning customers, lower than elsewhere in Europe [40]. Tillväxtverket also finds micro and small firms in rural municipalities less digitalised than those elsewhere [44].
+Two attitudes matter for the sales script. First, owners without a site mostly doubt it would sell anything (62% in 2019; 82% in 2016 according to a secondary report). Price was a small objection in 2016 (4%) but was named by 18% in 2019, and "nobody has time to look after it" by 46% [41][42][61][62]. The first draft quoted only the 4%. A done-for-you service answers the time objection directly, so say so in the pitch. Second, Swedish small firms rate digitalisation as vital for survival (85%) but fewer (69%) see it as a key to winning customers, lower than elsewhere in Europe [40]. Tillväxtverket also finds micro and small firms in rural municipalities less digitalised than those elsewhere [44].
 
 ## 5. How Swedish consumers find local businesses
 
@@ -155,7 +160,7 @@ All from 2026 price guides published by sellers, so read them as the anchors own
 
 ### Trust
 
-Swedish owners are primed to distrust website cold calls. Internetstiftelsen's guide for businesses describes the classic scam: a caller "needs reference customers", offers a "free" site where you only pay hosting, and pushes for a decision on the spot; one company it names tricked over a thousand owners [52]. PTS advises never to decide while the seller is on the line and to demand written terms [52][53]. News media repeat such warnings [53]. Whether a business buyer has any cooling-off right (*ångerrätt*) was not verified here; a forum post claimed it covers consumers only. Treat that as unconfirmed and check it in the legal report.
+Swedish owners are primed to distrust website cold calls. Internetstiftelsen's guide for businesses (Internetguide #29, written in 2016 and still published) describes the classic scam: a caller says they "need reference customers" and offers a "free" website, and the customer ends up in a long, expensive contract. That much was confirmed in the fact-check. Three details from the first draft were not seen in the fact-check extracts and are unverified: that the customer "only pays hosting", that the caller pushes for a decision on the spot, and that one named company tricked over a thousand owners [52]. PTS's advice to small firms is: do not let yourself be rushed into a contract, ask for the agreement in writing, and read the terms calmly before you sign. Its 2026 warning ("Varning för fulsälj - småföretag särskilt utsatta") is about misleading sales on the telecom market, not about websites specifically [65]. News media repeat such warnings [53]. Both the Internetstiftelsen guide and the press coverage of PTS's warning say that the right of withdrawal (*ångerrätt*) does not cover business buyers; rely on the legal report (R13) for that point, not on this one.
 
 No survey ranking trust factors was found. Our inference is that the trust kit should mirror those warnings: visible *organisationsnummer* and *F-skatt* so we can be looked up, a written offer by email, no pressure to decide on the call, invoice (*faktura*) after delivery, short or no lock-in, named local references, and Swedish-language contact.
 
@@ -236,6 +241,8 @@ Illustrative price (our assumption, not a recommendation): SEK 12,000 excl. moms
 | SAM, first region | assume the home region holds 3% of Swedish businesses | about 1,300 companies |
 | SOM, year 1 | 2 founders x 20 personalised approaches a week x 44 weeks = 1,760 approaches; 2-4% close rate (assumption; no Swedish benchmark found) | 35-70 customers, about SEK 0.4-0.8 million excl. moms |
 
+Fact-check: every sum and product in this table was re-computed and is right (TAM 262,240; SAM 143,958 x 0.6 x 0.5 = 43,187; region 1,296; SOM 35-70). The inputs are another matter: the 60% and 50% filters, the 3% region share and the 2-4% close rate are assumptions, the 9,000 hair figure comes from a debate article, and the 6,800 beauty and 4,417 workshop figures are LOW confidence and were not re-checked.
+
 Year-one SOM is about 0.1-0.2% of the national SAM. Halving any assumption still leaves a national market hundreds of times larger than two people can serve; the real unknowns are close rate and hours per sale. One warning from the same arithmetic: a 3% region holds only about 4,300 firms in the three verticals before filters (143,958 x 3%) and about 1,300 after, while the plan makes 1,760 approaches a year. The home region lasts months, not years, so expect to widen geography or add a vertical during year one.
 
 ## What this means for us
@@ -244,7 +251,7 @@ Year-one SOM is about 0.1-0.2% of the national SAM. Halving any assumption still
 2. **Start with trades.** Pick one or two sub-trades (for example painters and electricians) so the spec design, ROT block and sales script can be reused. Add hair/barber/beauty in parallel as the volume and portfolio vertical, then car workshops.
 3. **Stay out of restaurants and webshops in year one.** If a restaurant asks, take payment up front. Do not build e-commerce until brochure sites sell reliably.
 4. **Start in the home region, anchored on a mid-size city, and call the three big cities later.** Local references and the option of a visit are trust assets, and one city holds enough prospects per vertical. Record close rates by city to test the thin-competition hypothesis.
-5. **Pitch outcomes, never "a website".** The objection is "it will not bring customers", so the opening is the spec design plus what a customer sees today when they google the business.
+5. **Pitch outcomes, never "a website".** The main objection is "it will not bring customers" (62% in 2019), so the opening is the spec design plus what a customer sees today when they google the business. Be ready for the next two as well: "nobody here has time for a website" (46%; our answer is that we do all of it) and "it is too expensive" (18% in 2019, not the 4% the first draft quoted).
 6. **Build the anti-scam trust kit before the first call**: company registered, *organisationsnummer* and *F-skatt* on every email, written offer, no decision on the phone, invoice after go-live, short lock-in, the customer owns the domain.
 7. **Price with risk in mind.** One in three sole-trader start-ups is gone in three years, so take a setup fee that covers build cost rather than relying only on monthly payments.
 8. **Integrate by linking, not building**: Bokadirekt for booking, ROT/RUT price blocks, Google profile and reviews, click-to-call. That keeps a site to hours of work.
@@ -328,3 +335,49 @@ Year-one SOM is about 0.1-0.2% of the national SAM. Halving any assumption still
 58. https://boio.se/guide/rot-avdrag , https://offerta.se/guider/ovrigt/rot-och-rutavdrag and https://www.skattereduktion.se/rutavdrag/ - ROT and RUT rules 2026 (secondary; confirm on skatteverket.se).
 59. https://frisorekonomi.se/jamforelse-bokadirekt-timma-bokamera - comparison of salon booking systems.
 60. https://samlad.se/foretagslistor/sverige/byggforetag , https://aianimo.com/foretagslistor/sverige/byggforetag and https://lstn.se/bransch/redovisning/skane - examples of commercial SNI-filtered company lists.
+
+Added by the fact-check, December 2026 (search extracts, not full page reads):
+
+61. https://www.visma.com/newsroom/fyra-av-tio-smaforetagare-har-ingen-hemsida-df47feee - Visma's 2019 release on visma.com: 38% without a site; reasons 62% (no more sales), 46% (no time), 18% (too expensive); survey 1-13 May 2019. Regional coverage: https://www.nwt.se/2019/12/05/manga-varmlandska-smaforetagare-har-ingen-hemsida/
+62. https://www.visma.com/newsroom/vartannat-smaforetag-saknar-egen-hemsida-f9d74cab (Visma's 2016 release: 44% without a site, 4% too expensive, 34% do not know; sent to about 14,600 companies, 8-14 September 2016), with secondary reports at https://ff.se/vartannat-smaforetag-saknar-hemsida-har-ditt-foretag/ and https://www.svt.se/nyheter/lokalt/jonkoping/manga-smaforetag-saknar-hemsida (the 82% figure was seen only in a secondary report; the extract did not show which).
+63. https://driva-eget.se/artiklar/halften-av-smaforetagare-saknar-hemsida-2025 - Driva Eget on the STRATO/YouGov survey: 216 owners, 6-16 January 2025; reads the 18% as "of those without a site".
+64. https://frisor.se/media/bninnlbp/frisorbarometern2022-1_klar.pdf - *Frisörbarometern 2022*: 17,297 registered companies, 25,000 working hairdressers, 8,500 salons.
+65. https://via.tt.se/pressmeddelande/4517801/varning-for-fulsalj-smaforetag-sarskilt-utsatta and https://driva-eget.se/artiklar/fulsalj-drabbar-sarskilt-smaforetag - PTS press release 2026 on misleading sales to small firms on the telecom market, and coverage of it.
+66. https://www.mynewsdesk.com/se/creditsafe/pressreleases/konkursaaret-2025-hoega-konkurstal-men-oekningen-har-stannat-av-3423335 - Creditsafe press release on bankruptcies in 2025: 10,158 limited companies, 1.26%, 1,719 in construction.
+67. https://statistikdata.se/verktyg/foretag and https://newsroom.notified.com/visitapress/posts/pressreleases/fortsatt-pressat-lage-for-restauranger-under - restaurant bankruptcies: 943 in 2024 and 961 in 2025.
+68. https://www.ekonomifakta.se/sakomraden/foretagande/entreprenorskap/nystartade-foretag_1208678.html - Ekonomifakta on new companies 2025, citing Tillväxtanalys.
+69. https://www.scb.se/vara-tjanster/bestall-data-och-statistik/foretagsregistret/ - SCB's business register: 1,804,297 entries and 1,436,285 workplaces in total.
+
+## Verification log
+
+Fact-check run in December 2026. Method: independent web searches in Swedish, reading search-engine extracts of the original publisher's own page where one exists (direct page loading was still blocked). The 45-search limit was shared between R08, R09 and R14 and was used in full; items marked "not re-checked" are open. Verdicts: **confirmed**, **corrected** (the right figure is given), **refuted**, **unverifiable**.
+
+| # | Claim in this report | Verdict | What the check found | Source |
+|---|---|---|---|---|
+| 1 | 1,353,026 active companies (SCB, November 2025) | Confirmed, date uncertain | The number is SCB's count of active companies and is repeated by Byggföretagen for 2025. One site dates it November 2025, another January 2025 | [1][2] |
+| 2 | 96% of companies have 0-9 employees | Confirmed | Ekonomifakta: "96 procent av alla företag i Sverige har mellan 0 och 9 anställda" | [4] |
+| 3 | 1,018,821 with no employees and 279,311 with 1-9 | Unverifiable | Found only in the one secondary report already cited. The arithmetic is right (75.3% + 20.6% = 95.9%) | [2] |
+| 4 | 38% of small-business owners had no website (Visma 2019) | Confirmed | Visma release of 5 December 2019; e-mail survey 1-13 May 2019. The sample size of 992 was not seen | [41][61] |
+| 5 | 45% had no website (STRATO/YouGov, January 2025) | Confirmed | 55% have a site; 216 owners; 6-16 January 2025 | [39][63] |
+| 6 | 62% of those without a site doubted it would bring more sales (2019) | Confirmed | Visma 2019; several answers allowed | [61] |
+| 7 | 82% doubted it (2016) | Confirmed in a secondary report only | Visma's own 2016 release says "a large majority"; the 82% appears in a secondary report of the survey | [62] |
+| 8 | "Only 4% said it was too expensive" | Corrected | 4% is the 2016 answer. In the 2019 survey **18%** said a site was too expensive and 46% said nobody had time to look after one. In 2016, 34% said they did not know why they had no site | [61][62] |
+| 9 | Only 18% planned to invest in a website | Confirmed, base unclear | 18% is right. STRATO's text reads as all owners asked; Driva Eget says "of those without a site" | [39][63] |
+| 10 | 74,436 genuinely new companies in 2025, up 5% | Confirmed | Tillväxtanalys; 2024 was +9%, 2023 was -11%. 74,436 / 12 = 6,203 a month | [8][68] |
+| 11 | 123,741 construction companies; 88% with at most 4 employees; split by sub-trade | Confirmed | Byggföretagen's statistics page, built on SCB's register, 2025. An older extract gives 121,444 (SCB 2022) and 87% | [1] |
+| 12 | 17,004 registered hair companies | Confirmed | *Frisörbarometern 2025*; 16,959 the year before | [16] |
+| 13 | About 8,500 salons and about 25,000 working hairdressers (2025) | Corrected (date) | Both figures are in the 2022 edition. They were not found in the 2025 edition. Use "about 8,500 salons (2022)" | [64] |
+| 14 | 29,450 restaurant, catering and bar companies; 27,383 restaurants | Unverifiable beyond the cited source | Found again only in the same secondary compilation of SCB data | [22] |
+| 15 | 961 bankruptcies in SNI 56 in 2025; about 3.3% a year | Confirmed | 961 in 2025 and 943 in 2024 per two further sources; 961 / 29,450 = 3.26% | [22][67] |
+| 16 | 10,158 limited-company bankruptcies in 2025; 1.26% of about 808,000 AB | Confirmed | Creditsafe; 10,157 and 1.30% in 2024 | [14][66] |
+| 17 | Construction bankruptcies 1,719 (-5%) | Confirmed | Creditsafe | [66] |
+| 18 | Retail bankruptcies 1,135 (+16%); hotel and restaurant 930 (+4%) | Unverifiable | Not found in the fact-check extracts | [14] |
+| 19 | Internetstiftelsen warns about callers who "need reference customers" and offer a "free" website | Confirmed | Internetguide #29 (2016, still published). The extract also shows callers telling business owners they have no right of withdrawal | [52] |
+| 20 | "You only pay hosting", pressure to decide on the call, "one company tricked over a thousand owners" | Unverifiable | Not seen in the extracts | [52] |
+| 21 | "Internetstiftelsen and PTS publish warnings about exactly this kind of call" | Corrected | True for Internetstiftelsen. PTS's 2026 warning concerns misleading sales on the telecom market; its advice is: do not be rushed, get the agreement in writing, read the terms before signing | [65] |
+| 22 | TAM / SAM / SOM table | Confirmed (arithmetic) | 262,240; 143,958; 43,187; 1,296; 1,760 approaches; 35-70 customers; SEK 0.42-0.84 million. All inputs marked "assumption" remain assumptions | - |
+| 23 | Size-class shares, the 490,000-585,000 "no website" pool, 6,200 new firms a month, the bankruptcy rates and the nine vertical scores | Confirmed (arithmetic) | All re-computed; no errors | - |
+
+Related checks recorded in R08's log: Google closed its free Business Profile websites on 5 March 2024 (confirmed), and Svensk Handel's warning list held 347 companies (confirmed).
+
+Not re-checked (search limit): website shares for firms with 10+ employees, three-year survival, new companies by sector and legal form, retail and shop counts, beauty salons, car workshops, dental, cleaning, accounting, the consumer-channel table, the price anchors in section 6, immigrant-run businesses, regional counts, and ROT/RUT rules.

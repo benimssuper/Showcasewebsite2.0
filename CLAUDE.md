@@ -13,7 +13,7 @@ application code yet.**
 
 ## Read these first
 
-1. [`docs/decisions.md`](docs/decisions.md) — every decision, with an ID (D-01 …) and a status. **Source of truth.**
+1. [`docs/decisions.md`](docs/decisions.md) — every decision, with an ID (D-01 to D-51) and a status. **Source of truth.**
 2. [`plan.md`](plan.md) — phases, dated tasks, targets.
 3. [`progress.md`](progress.md) — what is done, what is blocked, what is next.
 4. [`docs/founder-interview.md`](docs/founder-interview.md) — what the founders actually said.
@@ -53,6 +53,7 @@ application code yet.**
 | `docs/sales/outbound-playbook.md` | How outreach is run, targets, objections, metrics |
 | `docs/sales/scripts-sv.md` | Swedish call, email and message scripts |
 | `docs/company/company-setup-sweden.md` | Company form, registration checklist, first-year budget |
+| `docs/company/name-check-wsm.md` | First screen of the name "WSM" and what is left to check by hand |
 | `docs/company/founder-agreement-outline.md` | Outline for the partnership agreement |
 | `docs/company/customer-terms-outline.md` | Outline of the customer agreement |
 | `docs/company/compliance-checklist.md` | Per-site and company compliance checklists |

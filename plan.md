@@ -1,6 +1,6 @@
 # WSM — plan
 
-_Version 1.1, 9 December 2026 (after research run 1). Decisions are in
+_Version 1.2, 9 December 2026 (after research runs 1 and 2). Decisions are in
 [`docs/decisions.md`](docs/decisions.md) (D-xx); status and the session log are in
 [`progress.md`](progress.md). Tick tasks here as they are done._
 
@@ -16,7 +16,8 @@ the owner sends a message. Fixed price, three ways to pay, no binding period.
 | Customer | Any small business with 0–9 employees (D-02) |
 | Offer | A: 4,900 kr + 595 kr/month · B: 995 kr/month · C: 12,900 kr one-off — excl. moms (D-07) |
 | Terms | No binding period; 14 days to change your mind; domain always in the customer's name (D-08, D-40, D-11) |
-| Sales | Outbound: phone, email/DM, meetings after interest (D-04). Sole traders are called first; cold email only to companies (D-25) |
+| Sales | Outbound: phone, email/DM, meetings after interest (D-04). Sole traders are called or visited first; cold email only to companies (D-25) |
+| What sets WSM apart | The design is already made, by two named people from the same town, on written terms. Not price, not "no binding", not AI — competitors match all three ([offer](docs/business/offer-and-pricing.md)) |
 | Build | AI-assisted coded static sites; changes made by WSM (D-34 to D-36) |
 | Company | Handelsbolag now, aktiebolag later — proposed (D-29) |
 | Goal | 30,000–40,000 kr/month profit after 12 months (D-05) |
@@ -35,7 +36,10 @@ From the [finance model](docs/business/finance-model.md), Base scenario:
 At a 3 % close rate this takes about **31 personalised approaches a week** between the two founders
 and about half of their working time. The close rate is a guess: nobody publishes one for this way
 of selling, and the one Swedish first-hand account found ended with two customers at 600 kr a month
-(R12). The first 100 approaches exist to replace the guess with a number.
+(R12). The first 300 approaches exist to replace the guess with a number.
+
+**Base is the target, not the forecast.** Plan personal money on the Low scenario: about 20
+customers and about 15,000 kr a month in month 12 (D-05).
 
 ## Three dates that the research fixed
 
@@ -43,6 +47,7 @@ of selling, and the one Swedish first-hand account found ended with two customer
 |---|---|---|
 | About 30 December 2026 | Organisation number, if the handelsbolag is filed and paid by 11 December (about 12 working days at Bolagsverket) | R13 Q4 |
 | Mid-January to mid-February 2027 | F-skatt and moms number (2–6 weeks after that). **No invoice can be sent before this.** | R13 Q4, Q8 |
+| 5–15 banking days after registration | Business bank account at a large bank (comparison-site figure) | R06 §3 |
 | 15 January 2027 | A government inquiry on telephone sales reports. It is framed around consumers; check whether it touches calls to businesses | R13 Q2 |
 
 So WSM can sell and sign in December and January, and invoices when the numbers exist.
@@ -67,8 +72,9 @@ Goal: be able to contact the first businesses honestly and show them something g
 - [ ] **Both:** answer [`docs/open-questions.md`](docs/open-questions.md) — Q-01 to Q-08 and Q-24 to Q-27 by 11 Dec
 - [ ] **Both:** decide who is Sales lead and who is Tech lead (D-32) — by 11 Dec
 - [x] **Claude:** research run 1 — Swedish company, tax and legal (R10), outreach rules and payments (R11), the demo-first model (R12), fifteen checked legal facts (R13) — done 9 Dec
-- [ ] **Claude:** research run 2 — customers and trades (R03), tech stack (R04), operations and tools (R06), AI builders (R07), the local market (new), and a fact-check of the prices in R08 and R09
-- [ ] **Claude:** research run 3 — fact-check R01 and R02; completeness review; update decisions and documents
+- [x] **Claude:** research run 2 — what each trade needs (R03), tech stack (R04), operations and tools (R06), AI builders (R07), the local market (R14), fact-check of R08, R09 and R14, completeness review — done 9 Dec
+- [ ] **Claude:** research run 3 — fact-check R01, R02 and the run-2 reports; the open items the completeness review listed ([backlog](docs/research/verification-backlog.md))
+- [ ] **Both:** half a day on what competitors actually deliver: ask one for its free sketch, read the examples of the three that sit on WSM's prices, and run one Tyresö business through a free AI site builder. Then finish this sentence without the word "local": a Tyresö owner gets from us what they do not get there, namely … (R07, completeness review)
 
 ### Company
 
@@ -79,16 +85,19 @@ Goal: be able to contact the first businesses honestly and show them something g
 - [ ] **Sales lead:** file the beneficial-owner registration within four weeks of the company being registered
 - [ ] **Sales lead:** book a free advice session with NyföretagarCentrum / Start-Up Stockholm; email Företagarna Tyresö to ask about the fee and the next meeting (R14)
 - [ ] **Sales lead:** start the business bank account application the day the organisation number arrives
-- [ ] **Sales lead:** choose bookkeeping and invoicing software; get three quotes for professional-indemnity insurance (D-46)
+- [ ] **Sales lead:** try two invoicing programs and choose the one that does recurring invoices in advance for a handelsbolag (D-45)
+- [ ] **Sales lead:** ask for three insurance quotes with the four written questions in D-46; ask two banks about opening time and start fee
+- [ ] **Tech lead:** read the terms of the AI coding subscription for business use, and Cloudflare's agency terms, before the company is registered (D-34, D-35)
 - [ ] **Both:** customer terms v1 from [the outline](docs/company/customer-terms-outline.md), including the three clauses in D-47; have them read by a lawyer or a start-up adviser before the first customer signs
 
 ### Product and tech (milestone M0)
 
-- [ ] **Tech lead:** repository skeleton as in [architecture](docs/tech/architecture.md) — by 15 Dec
+- [ ] **Tech lead:** repository skeleton as in [architecture](docs/tech/architecture.md): Astro, one repository, deploys from GitHub Actions to Cloudflare Pages, all proposals in one project (D-35) — by 15 Dec
+- [ ] **Tech lead:** test the launch path once with a real .se domain: www pointed with one record, the bare domain redirected at the DNS host, https on both, a test email before and after (D-48) — by 18 Dec
 - [ ] **Tech lead:** register the WSM domain; shared email address; one shared phone number — by 15 Dec
 - [ ] **Tech lead + Claude:** WSM one-page website, Swedish first: who the founders are, prices excl. and incl. moms, the seven plain-language terms, and the page "you received a proposal from us" ([spec](docs/tech/showcase-site-spec.md)) — live by 22 Dec
-- [ ] **Tech lead + Claude:** first starter kit, chosen from what the lead list contains most of, built so that a level-1 image is a phone screenshot of a draft made from one small data file per prospect (target 10 minutes) — by 22 Dec
-- [ ] **Tech lead:** proposal rules built in (D-41): banner, no indexing, forms off, no photos or logos from the business, deleted after 21 days
+- [ ] **Tech lead + Claude:** first starter kit — trades and local services with the ROT/RUT switch, unless the lead count says otherwise (D-39, [R03](docs/research/03-what-each-trade-needs.md)) — built so that a level-1 picture is a phone screenshot of a draft made from one small data file per prospect (target 10 minutes) — by 22 Dec
+- [ ] **Tech lead:** proposal rules built in (D-41): banner, WSM's own no-index header, forms off, no photos or logos from the business, no AI-generated people or premises, deleted after 21 days
 
 ### Sales
 
@@ -96,11 +105,11 @@ Goal: be able to contact the first businesses honestly and show them something g
 - [ ] **Sales lead:** tag every lead with its company form and source; complete the list from the free Bolagsverket and SCB data; start the do-not-contact list (D-42) — by 16 Dec
 - [ ] **Sales lead:** one-page legitimate-interest assessment and a privacy notice (D-42) — by 16 Dec
 - [ ] **Sales lead:** pipeline spreadsheet with the stages from the [playbook](docs/sales/outbound-playbook.md) — by 14 Dec
-- [ ] **Both:** count the Tyresö rows in the lead list and tag each with trade and "no site / weak site / has a site"; fewer than about 400 usable rows means the low case in R14 — by 16 Dec
+- [ ] **Both:** one day on the lead list: count the Tyresö rows and classify 100 of them by hand — trading or dormant, sells to the public or not, no site / weak site / fine, company form. Fewer than about 400 usable rows means the low case in R14 and Haninge is needed before April — by 16 Dec
 - [ ] **Both:** qualify and score the first 60 leads — by 16 Dec
 - [ ] **Both:** rehearse the [Swedish scripts](docs/sales/scripts-sv.md) on each other, ten calls each — by 16 Dec
 - [ ] **Both:** written offer and order-confirmation emails ready to send — by 18 Dec
-- [ ] **Both:** **pilot batch — 30 approaches (15 each) by 23 Dec** (D-21): phone calls only, half with a level-1 image offered and half without (D-44), saying openly that the company is newly started
+- [ ] **Both:** **pilot batch — 30 approaches (15 each) by 23 Dec** (D-21): phone calls only, to businesses WSM can afford to lose rather than the best prospects, alternating between offering the level-1 picture and not (D-44), saying openly that the company is newly started
 
 ## Phase 1 — Build while it is quiet (23 December 2026 – 10 January 2027)
 
@@ -109,7 +118,7 @@ Goal: turn what the pilot taught into better tools before full-pace outreach.
 - [ ] **Both:** review the pilot: answers, objections heard, minutes per approach; rewrite the opener
 - [ ] **Tech lead + Claude:** starter kits two and three (D-39); contact form; quality checks in CI (milestones M1–M2)
 - [ ] **Tech lead + Claude:** WSM website v1: all pages in Swedish and English, three concept designs labelled as concepts, organisation number added when it arrives
-- [ ] **Sales lead:** 150 qualified, tagged leads ready for January
+- [ ] **Sales lead:** 150 qualified, tagged leads ready for January; start the Haninge list (D-51)
 - [ ] **Both:** intake questionnaire, launch checklist and handover message ready ([delivery SOP](docs/operations/delivery-sop.md))
 - [ ] **Sales lead:** bank account open, bookkeeping set up, invoice template with every required field, insurance bought
 - [ ] **Both:** follow up every pilot contact who showed interest (first working week of January)
@@ -128,14 +137,14 @@ Every week:
 
 Milestones:
 
-- [ ] **By 22 Jan:** the first 100 approaches are done and the image-versus-no-image experiment is read (D-44); check the outcome of the telephone-sales inquiry
+- [ ] **By 5 Feb:** the first 100 approaches are done and read for direction — answer rate, conversations, the picture against no picture (D-44); check the outcome of the telephone-sales inquiry
+- [ ] **Every week:** one afternoon of visits to sole traders with premises in Tyresö, measured like calls (D-23, if the founders agree)
 - [ ] **By 7 Feb (month 1):** 125 approaches made; first paying customer; first site live within 5 working days of the written yes (M3)
-- [ ] **By 7 Feb:** walk-in experiment done for four weeks and compared with calls (D-23)
 - [ ] **By 7 Feb:** assumptions in the finance model replaced with real numbers for the first time
 - [ ] **By 7 Mar (month 2):** 3 paying customers; change-request flow and uptime monitoring in use (M4)
 - [ ] **By 7 Mar:** first Google reviews from founding customers; first real example on the WSM site
-- [ ] **By 15 Feb:** start building the Haninge list; open Haninge when fewer than about 125 uncontacted Tyresö prospects remain (D-51)
-- [ ] **By 9 Apr (month 3):** 6 paying customers; 400 approaches made in total
+- [ ] **By 7 Mar:** open Haninge if fewer than about 125 uncontacted Tyresö prospects remain (D-51)
+- [ ] **By 9 Apr (month 3):** 6 paying customers; 400 approaches made in total; the picture-versus-no-picture experiment decided on 300 approaches (D-44)
 
 ### Checkpoint — Friday 9 April 2027 (D-06)
 
@@ -145,7 +154,7 @@ Look at: paying customers, close rate, hours per customer won, plan mix, cancell
 |---|---|
 | 5 or more paying customers and close rate at or above 2 % | Continue; go to Phase 3 |
 | 2–4 paying customers | Change one of offer, price or target for the next 6 weeks, then check again |
-| 0–1 paying customers after 300+ approaches | Stop the current model; decide together whether to try a different one |
+| 0–1 paying customers after 300+ approaches | Stop the current model; decide together whether to try a different one — the prepared alternative is the smaller "found and correct" product for firms that already have a site ([offer](docs/business/offer-and-pricing.md)) |
 
 ## Phase 3 — Make it repeatable (April – June 2027)
 
@@ -171,23 +180,28 @@ Target by end of December: 42 customers signed, about 36 live sites, about 35,00
 
 ## Start budget
 
-The founders have 5,000–25,000 kr (D-33). Figures from R10 and R13; all are indications read from
-search extracts, and the registration e-service shows the exact fee before payment.
+The founders have 5,000–25,000 kr (D-33). Added up from the reports' own figures (R04, R06, R10,
+R13), the money needed before the first customer pays is roughly **8,000–26,000 kr**. Most figures
+were read from comparison sites; the registration e-service, the bank and the insurers give the
+real ones.
 
-| Item | Estimate (kr) | When |
-|---|---|---|
-| Handelsbolag registration, e-service | about 1,800 | December |
-| Beneficial-owner filing | 250 | Within four weeks of registration |
-| Partnership agreement: free Almi guide, or an online document | 0–1,500 | December |
-| Domain for WSM | 100–300 a year (unverified) | December |
-| Professional-indemnity insurance | 2,000–8,000 a year (weak sources — get quotes) | Before the first site goes live |
-| Bookkeeping and invoicing software | about 200–360 a month | From January |
-| AI tools, phones and other running costs | to about 3,000 a month in total with the row above (finance-model assumption) | From January |
-| Reserve for three months of running costs with no revenue | 9,000 | — |
-| **Needed to start safely** | **about 13,000–21,000** | |
+| Item | Estimate (kr) | When | Can it wait? |
+|---|---|---|---|
+| Handelsbolag registration, e-service | about 1,800 | December | No |
+| Beneficial-owner filing | 250 | Within four weeks of registration | No |
+| Partnership agreement: free Almi guide, or an online document | 0–1,500 | December | No |
+| Domain for WSM | about 220–330 a year | December | No |
+| Business bank account: possible start fee | 0–2,500 (unconfirmed) | January | Choose the bank on this |
+| Bookkeeping and invoicing program | about 350–370 a month | From the first invoice | Until the first invoice |
+| Mail on WSM's own domain and one company mobile subscription | about 200–450 a month | December | No |
+| AI coding subscription(s) | about 220–2,200 a month | December | Start on the cheapest plan whose terms allow business use |
+| Paid hosting plan for the form handler | about 55 a month | First live site | Until the first live site |
+| Företagarna membership (legal phone line, templates) | about 1,850 a year | When the company exists | Yes, a month or two |
+| Professional-indemnity insurance | not published — get quotes | Before the first site goes live | Decide on the quotes (D-46) |
+| Reserve: three months of running costs with no revenue | 3,000–9,000 | — | — |
 
-For comparison, starting as an aktiebolag would need about 2,650 kr in fees and 25,000 kr paid in as
-share capital, which stays in the company (R13 Q5).
+If money is short, decide the order of cuts now (Q-40). For comparison, starting as an aktiebolag
+would need about 2,650 kr in fees and 25,000 kr paid in as share capital (R13 Q5).
 
 ## How this plan is kept alive
 

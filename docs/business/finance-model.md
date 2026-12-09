@@ -1,6 +1,6 @@
 # Finance model — first 12 months
 
-_Version 1, 9 December 2026. SEK excluding moms. "Profit" means what is left for the two founders
+_Version 1.1, 9 December 2026 (after research runs 1 and 2). SEK excluding moms. "Profit" means what is left for the two founders
 **before** their own social fees and income tax._
 
 The tables below are printed by [`tools/finance_model.py`](../../tools/finance_model.py). To test a
@@ -26,6 +26,11 @@ paste the output over the generated section of this document.
    2,985 kr for about 32 hours of founder time — about 80 kr an hour.
 6. **The 3-month checkpoint (D-06) lines up with the scenarios:** Base has 6 signed customers after
    month 3, Low has 2. Fewer than 5 means the business is on the Low track.
+7. **Base is a target, not a forecast.** Its two key inputs are guesses that the research could not
+   support: nobody publishes a close rate for this way of selling (R12), and the benchmark for
+   subscriptions without a binding period is 5–7 % cancellations a month, not 4 % (R02). The
+   sensitivity table below shows what that costs. **Plan personal money on the Low scenario:** about
+   20 customers and about 15,000 kr a month in month 12.
 
 ## Assumptions
 
@@ -33,17 +38,17 @@ None of these are measured yet. Each one is replaced by WSM's own number as soon
 
 | Assumption | Value | Where it comes from | Replace with real data after |
 |---|---|---|---|
-| Close rate (paying customers per personalised approach) | 3 % | Guess. R09 uses 2–4 % and found no Swedish benchmark | 100 approaches |
+| Close rate (paying customers per personalised approach) | 3 % | Guess. No benchmark exists for this method; the nearest is 2.3 % of cold calls ending in a booked meeting (R12) | 300 approaches |
 | Time per approach (qualify, personalised design, first contact, follow-ups) | 40 minutes | Target, see D-20 | 50 approaches |
 | Delivery time per customer (meeting, content, build, Google profile, launch) | 10 hours | Target | 5 customers |
 | Support time per live site | 20 minutes/month | R02 planning figure; the included allowance is 60 minutes (D-13) | 10 live sites, 2 months |
 | Plan mix of new customers | A 60 % · B 25 % · C 15 % | Guess; A is the lead offer | 10 customers |
-| Monthly cancellations, plans A and B | 4 % (Low 6 %, High 2.5 %) | R02: 3 % is a reasonable plan after a minimum term, 5–7 % for no-commitment plans, 1.5 % a floor. WSM has no minimum term | 6 months |
-| Variable cost per live site | 40 kr/month | Estimate: share of domain fee, form and monitoring tools, invoicing fees (unverified) | First invoices from suppliers |
+| Monthly cancellations, plans A and B | 4 % (Low 6 %, High 2.5 %) | Optimistic. R02: 3 % is a reasonable plan after a minimum term, 5–7 % for no-commitment plans, 1.5 % a floor. WSM has no minimum term; the start fee on plan A is the only commitment. See the sensitivity table | 6 months |
+| Variable cost per live site | 40 kr/month | R04 puts hosting and domain at 19–33 kr a month, nearly all of it the .se fee (223–329 kr a year); the rest is invoicing and payment fees | First invoices from suppliers |
 | One-off cost per new customer | 300 kr | Estimate: domain registration, travel (unverified) | 5 customers |
-| Fixed costs | 3,000 kr/month | Estimate: AI tools, bookkeeping software, phones, insurance, own site (unverified) | First 2 months of real costs |
+| Fixed costs | 3,000 kr/month | R06 prices the tools without AI at about 620–1,710 kr a month in month 1; AI subscriptions add about 440–2,200 kr (R04). The two fit inside 3,000 kr only with the cheaper AI plans | First 2 months of real costs |
 | Founder time available | 2 × 140 productive hours/month | 75 % of it counted as available for winning and delivering customers | — |
-| Start-up costs before the first sale | Not in the tables | Company registration, domain, agreement: see [company set-up](../company/company-setup-sweden.md) | — |
+| Start-up costs before the first sale | Not in the tables | Registration, agreement, insurance, a possible bank start fee and three months of tools: roughly 8,000–26,000 kr according to the reports' own figures, against a budget of 5,000–25,000 kr. See the start budget in [`plan.md`](../../plan.md) | — |
 
 What is **not** in the model: moms (it passes through), the founders' own tax and social fees, unpaid
 invoices, income from paid extras (D-15), and care-plan income from plan C customers after their
@@ -140,6 +145,16 @@ first year.
 | Base | 6 | 42 | 35.9 | 21 075 | 34 940 | 277 606 | 2 141 |
 | High | 9 | 62 | 56.1 | 33 386 | 55 590 | 434 483 | 7 282 |
 
+## Sensitivity: what cancellations do to the Base scenario
+
+| Monthly cancellations (plans A and B) | Live sites, month 12 | Recurring revenue, month 12 | Profit, month 12 | Cumulative profit, 12 months |
+|---|---|---|---|---|
+| 2.5% | 38.0 | 22 595 | 36 375 | 283 488 |
+| 4.0% | 35.9 | 21 075 | 34 940 | 277 606 |
+| 5.0% | 34.6 | 20 133 | 34 051 | 273 893 |
+| 7.0% | 32.1 | 18 405 | 32 420 | 266 933 |
+| 10.0% | 29.0 | 16 159 | 30 300 | 257 550 |
+
 ## Subscription base needed for a profit target (recurring income only)
 
 | Monthly profit target | Live subscription sites needed | Average monthly fee used |
@@ -160,6 +175,9 @@ first year.
   plan A customer who stays a year pays about 350 kr per hour of the work it took to win and
   deliver them; one who stays two years, about 560 kr. Raising the close rate or cutting minutes per
   approach lifts every figure in that table.
+- **Sensitivity.** In the first year cancellations move the month-12 profit by a few thousand
+  kronor, because start fees from new sales carry most of it; the close rate moves everything.
+  Cancellations decide year two, when income is supposed to come from the base.
 - **Scenarios.** Month 1 is the first full month of outreach (11 January – 7 February 2027). "Live
   sites" is fractional because cancellations are applied as a percentage.
 
@@ -177,7 +195,7 @@ figure, not on the profit line.
 | If, after… | …the real number is | Then |
 |---|---|---|
 | 100 approaches | Reply rate under 5 % | The first message or the design is not landing: change the opener and the mock-up before making more |
-| 300 approaches | Close rate under 1.5 % | The model does not work as designed: change target, offer or channel at the checkpoint (D-06) |
+| 300 approaches | Close rate under 1.5 % | The model does not work as designed: change target, offer or channel at the checkpoint (D-06). Note that five customers from about 390 approaches is 1.3 % — the count in D-06 and this rate can disagree (Q-36) |
 | 300 approaches | Close rate above 5 % | Raise prices for new customers (see the price-change table in [offer and pricing](offer-and-pricing.md)) |
 | 10 customers | More than 4 chose plan B | Add a start fee to plan B |
 | 10 live sites, 2 months | Support above 40 minutes per site per month | Tighten the change allowance or raise the monthly fee |
