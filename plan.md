@@ -45,8 +45,8 @@ customers and about 15,000 kr a month in month 12 (D-05).
 
 | Date | What | Source |
 |---|---|---|
-| About 30 December 2026 | Organisation number, if the handelsbolag is filed and paid by 11 December (about 12 working days at Bolagsverket) | R13 Q4 |
-| Mid-January to mid-February 2027 | F-skatt and moms number (2–6 weeks after that). **No invoice can be sent before this.** | R13 Q4, Q8 |
+| Around the turn of the year | Organisation number, if the handelsbolag is filed and paid by 11 December. Bolagsverket took about 12 working days in late November and warns that times rise around year-end: filed on 10 December that is about 30 December, a day later the first week of January | R13 Q4 |
+| Mid-January to late February 2027 | F-skatt and moms number (2–6 weeks after that). **No invoice can be sent before this.** | R13 Q4, Q8 |
 | 5–15 banking days after registration | Business bank account at a large bank (comparison-site figure) | R06 §3 |
 | 15 January 2027 | A government inquiry on telephone sales reports. It is framed around consumers; check whether it touches calls to businesses | R13 Q2 |
 
@@ -83,12 +83,12 @@ Goal: be able to contact the first businesses honestly and show them something g
 - [ ] **Both:** write and sign the partnership agreement from [the outline](docs/company/founder-agreement-outline.md) — by 11 Dec, before filing (D-30)
 - [ ] **Sales lead:** file the handelsbolag in the verksamt.se e-service and, in the same flow, apply for F-skatt and moms registration (D-29, D-49) — **by 11 Dec**
 - [ ] **Sales lead:** file the beneficial-owner registration within four weeks of the company being registered
-- [ ] **Sales lead:** book a free advice session with NyföretagarCentrum / Start-Up Stockholm; email Företagarna Tyresö to ask about the fee and the next meeting (R14)
+- [ ] **Sales lead:** book a free advice session with NyföretagarCentrum — the nearest offices are Nynäshamn-Haninge and Botkyrka-Huddinge; none was found in Tyresö (R14); email Företagarna Tyresö to ask about the fee and the next meeting
 - [ ] **Sales lead:** start the business bank account application the day the organisation number arrives
 - [ ] **Sales lead:** try two invoicing programs and choose the one that does recurring invoices in advance for a handelsbolag (D-45)
 - [ ] **Sales lead:** ask for three insurance quotes with the four written questions in D-46; ask two banks about opening time and start fee
 - [ ] **Tech lead:** read the terms of the AI coding subscription for business use, and Cloudflare's agency terms, before the company is registered (D-34, D-35)
-- [ ] **Both:** customer terms v1 from [the outline](docs/company/customer-terms-outline.md), including the three clauses in D-47; have them read by a lawyer or a start-up adviser before the first customer signs
+- [ ] **Both:** customer terms v1 from [the outline](docs/company/customer-terms-outline.md), including the four clauses in D-47; have them read by Företagarna's legal phone line, a lawyer or a start-up adviser before the first customer signs
 
 ### Product and tech (milestone M0)
 
@@ -120,13 +120,13 @@ Goal: turn what the pilot taught into better tools before full-pace outreach.
 - [ ] **Tech lead + Claude:** WSM website v1: all pages in Swedish and English, three concept designs labelled as concepts, organisation number added when it arrives
 - [ ] **Sales lead:** 150 qualified, tagged leads ready for January; start the Haninge list (D-51)
 - [ ] **Both:** intake questionnaire, launch checklist and handover message ready ([delivery SOP](docs/operations/delivery-sop.md))
-- [ ] **Sales lead:** bank account open, bookkeeping set up, invoice template with every required field, insurance bought
+- [ ] **Sales lead:** bank account open, bookkeeping set up, invoice template with every required field, insurance decided on the three quotes (D-46)
 - [ ] **Both:** follow up every pilot contact who showed interest (first working week of January)
 - [ ] **Sales lead:** if F-skatt has not arrived when the first customer is ready to pay, decide between waiting and one invoice through an invoicing company (about 4–6 % of the amount, R13 Q8)
 
 ## Phase 2 — Full-pace outreach (11 January – 9 April 2027)
 
-Goal: 6 paying customers (Base scenario); 5 is the pass mark at the checkpoint.
+Goal: 6 customers signed (Base scenario); 5 is the pass mark at the checkpoint. "Signed" means a written yes and an invoice sent as soon as WSM can invoice — the working default until the founders answer Q-36.
 
 Every week:
 
@@ -139,22 +139,22 @@ Milestones:
 
 - [ ] **By 5 Feb:** the first 100 approaches are done and read for direction — answer rate, conversations, the picture against no picture (D-44); check the outcome of the telephone-sales inquiry
 - [ ] **Every week:** one afternoon of visits to sole traders with premises in Tyresö, measured like calls (D-23, if the founders agree)
-- [ ] **By 7 Feb (month 1):** 125 approaches made; first paying customer; first site live within 5 working days of the written yes (M3)
+- [ ] **By 7 Feb (month 1):** 125 approaches made; first written yes; that site ready within 5 working days of the yes, and live as soon as the first invoice can be sent and is paid (D-09, M3)
 - [ ] **By 7 Feb:** assumptions in the finance model replaced with real numbers for the first time
-- [ ] **By 7 Mar (month 2):** 3 paying customers; change-request flow and uptime monitoring in use (M4)
+- [ ] **By 7 Mar (month 2):** 3 customers signed; change-request flow and uptime monitoring in use (M4)
 - [ ] **By 7 Mar:** first Google reviews from founding customers; first real example on the WSM site
 - [ ] **By 7 Mar:** open Haninge if fewer than about 125 uncontacted Tyresö prospects remain (D-51)
-- [ ] **By 9 Apr (month 3):** 6 paying customers; 400 approaches made in total; the picture-versus-no-picture experiment decided on 300 approaches (D-44)
+- [ ] **By 9 Apr (month 3):** 6 customers signed; 400 approaches made in total; the picture-versus-no-picture experiment decided on 300 approaches (D-44)
 
 ### Checkpoint — Friday 9 April 2027 (D-06)
 
-Look at: paying customers, close rate, hours per customer won, plan mix, cancellations, cash.
+Look at: customers signed, close rate, hours per customer won, plan mix, cancellations, cash.
 
 | Result | Decision |
 |---|---|
-| 5 or more paying customers and close rate at or above 2 % | Continue; go to Phase 3 |
-| 2–4 paying customers | Change one of offer, price or target for the next 6 weeks, then check again |
-| 0–1 paying customers after 300+ approaches | Stop the current model; decide together whether to try a different one — the prepared alternative is the smaller "found and correct" product for firms that already have a site ([offer](docs/business/offer-and-pricing.md)) |
+| 5 or more customers | Continue; go to Phase 3. If the close rate is under 1.5 % or a customer costs more than about 45 founder hours, also decide what changes |
+| 2–4 customers | Change one of offer, price or target for the next 6 weeks, then check again |
+| 0–1 customers after 300+ approaches | Stop the current model; decide together whether to try a different one — the prepared alternative is the smaller "found and correct" product for firms that already have a site ([offer](docs/business/offer-and-pricing.md)) |
 
 ## Phase 3 — Make it repeatable (April – June 2027)
 
@@ -192,7 +192,7 @@ real ones.
 | Partnership agreement: free Almi guide, or an online document | 0–1,500 | December | No |
 | Domain for WSM | about 220–330 a year | December | No |
 | Business bank account: possible start fee | 0–2,500 (unconfirmed) | January | Choose the bank on this |
-| Bookkeeping and invoicing program | about 350–370 a month | From the first invoice | Until the first invoice |
+| Bookkeeping and invoicing program | about 350–400 a month | From the first invoice | Until the first invoice |
 | Mail on WSM's own domain and one company mobile subscription | about 200–450 a month | December | No |
 | AI coding subscription(s) | about 220–2,200 a month | December | Start on the cheapest plan whose terms allow business use |
 | Paid hosting plan for the form handler | about 55 a month | First live site | Until the first live site |

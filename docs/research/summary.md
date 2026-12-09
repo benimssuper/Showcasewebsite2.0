@@ -78,7 +78,7 @@ before relying on it in a contract. Nothing here is legal or tax advice._
 | Moms registration is voluntary up to 120,000 kr of turnover a year; without it, moms on purchases cannot be deducted. WSM passes the limit within months. | R13 Q6 |
 | At WSM's size tax is not a reason to become an aktiebolag; liability is. There is no conversion: a new company is formed and every contract is moved. | R10 §3 |
 | Arbetsförmedlingen's start-up support must be approved before a company is started; a-kassa, CSN and being under 18 each change the picture. | R10 §6 |
-| No insurer publishes a premium for professional-indemnity cover; the usual excess is about 59,000 kr per claim, so it is disaster cover only. | R06 §4 |
+| No insurer publishes a premium for professional-indemnity cover; the usual excess is one price base amount per claim (57,300 kr in 2024; current amount unverified), so it is disaster cover only. | R06 §4, not fact-checked |
 | A welding firm is registered as WSM AB, and Bolagsverket has refused a bare three-letter name before. | [name check](../company/name-check-wsm.md) |
 
 ## Contacting businesses (Sweden)
@@ -141,7 +141,7 @@ before relying on it in a contract. Nothing here is legal or tax advice._
 | No statute governs suspending a service for non-payment between businesses; it has to be in the terms. | R13 Q10 |
 | One Swedish company in four is paid late; 17 % of small firms' invoices were late or unpaid in one large data set. | R11 §5.4 |
 | A direct-debit payment costs about 2 kr; a card payment on plan A about 18 kr. | R11 §5.1, R06 §2 |
-| The three main accounting programs cost about 350–370 kr a month at 40 invoices. Tools without AI come to about 620–1,710 kr a month in the first month. | R06 |
+| The three main accounting programs cost about 350–400 kr a month at 40 invoices. Tools without AI come to about 620–1,710 kr a month in the first month. | R06 |
 | An emailed yes plus an order confirmation is sufficient evidence of an agreement; no signing tool is needed for plans A and B. | R06 §6, R13 Q9 |
 
 ## Sites WSM delivers
