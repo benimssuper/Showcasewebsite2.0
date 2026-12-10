@@ -211,7 +211,7 @@ hours of work. That is the accepted cost of D-08. Two rules keep it under contro
 
 ## The fallback offer, if the checkpoint is missed
 
-If fewer than five customers have signed by 9 April 2027 (D-06), the prepared alternative is a
+If fewer than five customers are paying by 9 April 2027 (D-06), the prepared alternative is a
 smaller product for firms that already have a site: **"found and correct"** — the Google Business
 Profile, the facts on the site and the structured data put right and kept right, at roughly
 295–595 kr/month ([R07](../research/07-ai-builders-and-differentiation.md)). It is a proposal to
