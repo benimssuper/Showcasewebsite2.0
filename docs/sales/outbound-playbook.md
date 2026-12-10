@@ -1,52 +1,58 @@
 # Outbound sales playbook
 
-_Status: v3, 9 December 2026, after research runs 1 and 2. Items marked (unverified) are on the verification backlog._
+_Status: v4, 10 December 2026, after research runs 1 and 2 and the red-team review. Items marked (unverified) are on the [verification backlog](../research/verification-backlog.md)._
 
 ## Purpose
 
-Who WSM contacts, how, how often, and which numbers decide what changes. Words to say: [scripts-sv.md](scripts-sv.md) (S1–S16). Prices and terms: [offer and pricing](../business/offer-and-pricing.md). Dates: [plan.md](../../plan.md). Every decision cited is proposed (Q-01) except D-01, D-02 and D-05, and parts of D-06, D-21 and D-26 ([decisions.md](../decisions.md)).
+Who WSM contacts, how, how often, and which numbers decide what changes. Words to say: [scripts-sv.md](scripts-sv.md) (S1–S19). Prices and terms: [offer and pricing](../business/offer-and-pricing.md). The checkpoint table and every dated task: [plan.md](../../plan.md). Approach, call attempt, level 0, paying customer: [glossary](../glossary.md). Every decision cited is proposed (Q-01) except D-01, D-02 and D-05, and parts of D-06, D-21 and D-26 ([decisions.md](../decisions.md)).
 
 ## Start here
 
 1. Tag every lead with its company form and the source of each detail (section 2). No tag, no contact.
-2. Learn section 3: a sole trader is called or visited first; only a company may get a cold e-mail.
-3. Rehearse S1 and S3 aloud, ten calls each, by 16 December.
-4. Make the 30 pilot calls by 23 December, to businesses WSM can afford to lose (section 10).
-5. Log every contact the same day. One no ends everything (section 6).
-6. From Monday 11 January 2027: 31 approaches a week and a review every Friday (section 9).
+2. Learn section 3: a sole trader is called, visited or sent a letter first; only a company may get a cold e-mail.
+3. Rehearse the call cards (S1) and the answers (S3) aloud on each other.
+4. Run the pilot (section 10): companies only; no offer, order or invoice.
+5. Log every call attempt the same day with its outcome code (section 8). One no ends everything (section 6).
+6. Then full pace: two call blocks every working day and a Friday review (section 9).
+
+When each step happens: [plan.md](../../plan.md).
 
 ## 1. What we lead with and what we never say
 
-From "What sets WSM apart" in [offer and pricing](../business/offer-and-pricing.md):
+The evidence is in "What sets WSM apart" in [offer and pricing](../business/offer-and-pricing.md). For the caller:
 
 | Claim | How to use it |
 |---|---|
-| Two named people in Tyresö who can come by | **Lead with it.** A call centre cannot copy it (R11, R07, R14) |
-| The design is already made when we get in touch | **Lead with it.** Nobody was found doing this in Sweden (R12, R07) |
-| Written terms that answer every official scam warning | **Lead with it**, as a package (R11 §1) |
-| "Vi sköter allt" (_we do all of it_): text, Google profile, domain, changes | The answer to "ingen tid" (_no time_) |
-| Price | **Never lead with it.** Others publish 595 kr/month, 995 kr/month with no start fee and no binding, 12,900 kr one-off, and an AI-built site at 5,000 kr + 500 kr/month (R08; R07, not fact-checked) |
-| No binding, free sketch, built with AI | **Never lead with them.** All three are standard claims (R08, R07, R12) |
+| Two named people in Tyresö who can come by | **Lead with it.** A call centre cannot copy it |
+| The design is already made when we get in touch | **Lead with it when it is true.** Probably rare, and easy to copy: it rests on one search, so never say that nobody else does it (R07; V-024). A sole trader sees the design before a yes only at a visit or in a letter |
+| Written terms that answer every official scam warning | **Lead with it**, as a package |
+| We do all of it: text, Google profile, domain, changes | The answer to "no time" |
+| Price, no binding, free sketch, built with AI | **Never lead with them.** Competitors match all four |
 
 Why owners have no site (2019 survey): 62 % doubt it brings sales, 46 % say nobody has time, 18 % say it is too expensive (R09 §4). So show the finished design. Do not argue that websites are useful.
 
 **Never:**
 
-- Say "referenskund", "utvald", "gratis" or "kampanjen slutar i dag" (_reference customer, selected, free, the campaign ends today_): the words of the website phone scam (R11 §1.4, D-18).
+- Say "referenskund", "utvald", "gratis" or "kampanj" (_reference customer, selected, free, campaign_): the words of the website phone scam (R11 §1.4, D-18).
 - Promise a position on Google or a number of new customers (D-14).
 - Say "lagen kräver" (_the law requires_). Firms with fewer than ten employees are exempt from the 2025 accessibility law (R13 Q13).
 - Sound like an existing supplier, or like Google (R11 §1.4).
 - Refer to an industry code, or record a call (D-24).
-- Accept a yes on the phone as an order, or give a discount on the phone.
-- Push when an owner wants to think. Offer to send it in writing (R11 §1.4).
-- Make a review a condition of the founding-customer discount (proposed, D-18).
-- Sell "AI". If asked, say yes (objection 11).
+- Accept a yes on the phone as an order, or give a discount on the phone or "in return for" anything (D-18).
+- Push when an owner wants to think (R11 §1.4).
+- Tie the review request, or the question about showing a site, to a price (D-18).
+- Mention that a proposal link was opened (D-41).
+- Sell "AI". If asked, say yes (S3s).
 
 ## 2. Who to contact
 
-Businesses with 0–9 employees in Tyresö (D-01, D-02). Estimated pool: about 630 reachable prospects (310–1,100), about 20 weeks at 31 a week (R14 §8).
+Businesses with 0–9 employees in Tyresö (D-01, D-02). Estimated pool: about 630 reachable prospects (310–1,100), about 20 weeks at 31 a week (R14 §8); nearer 200 on the one measured rate found (D-01, V-016).
 
-**Tag first** (proposed, D-42): company form (unknown counts as sole trader); where each detail came from, with the date; for a sole trader, that the firm is active; not on the do-not-contact list.
+**Tag first** (proposed, D-42): company form (unknown counts as sole trader); where each detail came from, the phone number included, with the date; that the firm is active; not on the do-not-contact list. **No tag, no contact.** How to check:
+
+1. Look the business up in the free Bolagsverket and SCB company data (D-42; R11 §3). Note the company form, where it was checked and the date.
+2. Note the source and date of the phone number. In the pilot the source is the business's own page, re-read the day before the call (D-21).
+3. Not found, or not shown as active: do not call. Many sole traders are registered only with Skatteverket (R09 §1), and where their status can be checked was not researched (unverified, V-003). In one NIX-nämnden case an active registration found on allabolag.se was accepted as proof (R13 Q2); its terms of use were not researched (R11 §3).
 
 **Score** (R12 §2.1; a proposal, not measured):
 
@@ -61,18 +67,9 @@ Businesses with 0–9 employees in Tyresö (D-01, D-02). Estimated pool: about 6
 | Chain, franchise, or a decent site already | Skip |
 | Bound to a directory or agency contract | Park with a date (open, Q-45) |
 
-Work from the top score down. The company form decides the channel, never the score (D-25).
+Work from the top score down. The company form decides the channel, never the score (D-25). The best-scored Tyresö leads are kept out of the pilot and the experiment (D-21, D-44).
 
-**Skip:**
-
-| Who | Why |
-|---|---|
-| Anyone on the do-not-contact list, or with no company form or source | D-42 |
-| A sole trader whose firm is no longer active | That person is a consumer, covered by NIX (R13 Q2) |
-| Chains and franchise outlets | Default (open, Q-35) |
-| Firms with ten or more employees | D-02 |
-| Chair-renters and dormant firms | Default (open, Q-41) |
-| A business that needs a real webshop | No unrequested design; a separate quote (D-17) |
+**Skip:** anyone on the do-not-contact list or without a tag (D-42); a sole trader whose firm is no longer active, who is a consumer covered by NIX (R13 Q2); chains and franchise outlets (default; open, Q-35); firms with ten or more employees (D-02); chair-renters and dormant firms (default; open, Q-41); a business that needs a real webshop, which gets a separate quote and no unrequested design (D-17).
 
 **Call order inside Tyresö** (R14):
 
@@ -81,93 +78,88 @@ Work from the top score down. The company form decides the channel, never the sc
 3. Only the independents in Tyresö Centrum. Most tenants are chains.
 4. Home-based trades firms, by phone.
 
-Add newly registered Tyresö firms monthly from the free Bolagsverket data (R14). Start the Haninge list in January 2027; open Haninge when fewer than about 125 uncontacted Tyresö prospects remain (proposed, D-51).
+Add newly registered Tyresö firms monthly from the free Bolagsverket data (R14). Haninge is the second area (proposed, D-51); when its list is built and used is in [plan.md](../../plan.md).
 
 ## 3. Channel by company form
 
-Proposed (D-25, D-20, D-09). At least a third of Tyresö's firms are sole traders (R14 §6).
+Proposed (D-25, D-20). At least a third of Tyresö's firms are sole traders (R14 §6).
 
 | Step | Sole trader (*enskild firma*), or unknown form | AB or HB |
 |---|---|---|
-| First touch | Phone call, visit or addressed letter. Never a cold e-mail, SMS or direct message (R13 Q1) | Phone call, or e-mail to the company's general address. A named person's address is unsettled law: phone first (R13 Q1) |
-| Permission, and how the yes is logged | Ask on the call (the one ask, section 5). Log date, time and the words used. Better: the owner sends the first message | None needed. Every e-mail says that it is marketing, who sends it, where the address was found and how to opt out (S6) |
-| Picture (level 1) | Only after the yes, or on paper at a visit or in a letter | In the first e-mail |
-| Live demo (level 2) | After the yes, when the owner asks for more | After a reply. Unprompted only for the best-scored tenth |
-| Follow-up | By phone, unless the owner agreed to written messages | By phone, or to the same general address |
-| Offer | Written offer by e-mail after every interested call or meeting (S11), prices excl. and incl. moms (D-49) | Same |
-| Contract | Only the owner's written yes to the offer. Order confirmation (S12). 14 days to change their mind (proposed, D-40) | Same |
-| Invoice | At design approval, 10 days to pay; the site goes live when it is paid. None before WSM has organisation number, F-skatt and moms number: late January or February 2027 (R13 Q4). A bank account takes a further 5–15 banking days (R06 §3, not fact-checked) | Same |
+| First touch | Phone call (S1 card 3), visit (S9), or an addressed letter with the printed picture and a call two days later (S17). Never a cold e-mail, SMS or direct message (R13 Q1) | Phone call (S1 card 1 or 2), or e-mail to the company's general address (S6). A named person's address is unsettled law: phone first (R13 Q1) |
+| Permission | The ask covers what is sent. Default: the owner sends the first message, which is its own proof; whether a spoken yes is valid consent was not answered (R13 Q19, V-001). Log every yes: date, time, the words used | None needed. Every e-mail says that it is marketing, who sends it, where the address was found and how to opt out |
+| Picture (level 1) | In answer to the owner's message (S5), or on paper at a visit or in a letter. By SMS: the picture and what to search for; a link only on request (D-41) | In the first e-mail, or after a yes on a call (S5) |
+| Follow-up | By phone, unless the owner has replied in writing | By phone, or to the same general address |
+| Offer | The written offer (S11) after a call or meeting where the owner asked for one or agreed to receive it (D-24). **Not before the organisation number exists and an adviser has read the Swedish terms** (D-47); until then the holding message (S18) | Same |
+| Order, invoice, launch | Only the owner's written yes to the offer is an order (S12). The steps after it: [delivery SOP](../operations/delivery-sop.md) | Same |
 
-- Whether a yes on a call is enough consent for the message that follows was not researched (unverified). Log it carefully, or let the owner text first.
 - A direct message to a company's business account asks before anything is sent. The law is untested (R11 §2.1).
-- A customer who says yes before WSM can invoice gets S13: build, show the site on a private link, launch when the invoice is paid (default; open, Q-38).
+- A letter is allowed unless the person has objected (R11 §2.1). It counts as contact 1 and is measured like a call.
+
+**Cold e-mail from a new domain** (reviewer's experience, unverified):
+
+1. Before the first S6, set SPF, DKIM and DMARC on WSM's own sending domain.
+2. Send the first twenty e-mails by hand, a few a day.
+3. First send a test to mailboxes at the common providers.
+4. Check where they land. A new domain that sends an attachment tends to land in junk.
+5. Judge the reply rate only after that check.
 
 **The meeting** (15 minutes, at their premises or on video):
 
 1. Let the owner scroll the live demo on their own phone. Ask what is wrong in the draft.
-2. Say the price as in section 5, lead with plan A, and go through the seven terms.
-3. Present the founding-customer offer here, never on a cold call (D-18).
-4. Take no yes in the room: "Ni får allt på mejl i dag." (_You get everything by e-mail today._) Send S11 the same day.
+2. Say the price as rule 6 in the scripts has it, lead with plan A, and go through the seven terms ([offer and pricing](../business/offer-and-pricing.md)).
+3. Present the founding-customer price here, never on a cold call: a plain price, nothing asked in return (D-18).
+4. Take no yes in the room. Agree the next call, with a day and a time; it is written into the offer (D-43).
 
 ## 4. The demo ladder
 
-Proposed (D-20).
+Proposed (D-20). What a proposal may contain is D-41; the checks per proposal are in the [compliance checklist](../company/compliance-checklist.md).
 
 | Level | What the owner gets | Target time | When |
 |---|---|---|---|
-| 0 | A link to prices and terms; nothing personal | 0 | The no-picture half of the experiment (section 11) |
+| 0 | A call that only asks to send the link to prices and terms | 0 | The experiment (section 11); never the best-scored Tyresö leads |
 | 1 | A phone-width picture of a one-page draft: their name, trade and facts | 10 minutes | As in section 3 |
 | 2 | The same draft live on a private link, facts checked | 45 minutes | Owners who reply; the best-scored tenth |
 | 3 | The full site | About 10 hours ([finance model](../business/finance-model.md)) | Only after a written yes |
 
 - A live demo for everyone pays only if it lifts the close rate from 3 % to above about 5.3 % (R12 §3).
-- For a sole trader, make the picture before the call only for the best-scored leads; otherwise within the hour after the yes (default; open, Q-09). Then say "jag gör" (_I will make_), not "jag har gjort" (_I have made_).
-- A proposal follows D-41 (proposed): the name in type and published facts only; no photos, logo or review texts from their profiles; authorisations as text after a register check; no AI-generated people, premises, finished work or food; banner, WSM's own no-index header, forms off; deleted after 21 days ([compliance checklist](../company/compliance-checklist.md)).
+- For a sole trader, make the picture before the call only for the best-scored leads; otherwise within the hour after the yes (default; open, Q-09). The call card has both wordings.
+- Opens of a proposal link are not counted until WSM has customers (D-41). A proposal is deleted after 21 days without a reply.
 
 ## 5. The call
 
-A first call has one goal: **permission to send the picture.** Full wording: S1 (no website) and S2 (outdated website).
+A first call has one goal: **permission to send the picture** (level 0: the link). The words are the three call cards in S1 and, for an outdated site, S2. Read them straight off.
 
-| Seconds | Step | What is said |
-|---|---|---|
-| 0–5 | Who and where | Full name, WSM, Tyresö. "Är det du som driver [Företag]?" (_Do you run [Company]?_) |
-| 5–10 | Honest frame | "Det här är ett säljsamtal, så säg till direkt om det passar dåligt." (_This is a sales call, so say at once if the time is bad._) |
-| 10–20 | Reason | Two people who build websites for local businesses; where we found the business (D-42); the proposal is already made |
-| 20–25 | The one ask | "Får jag mejla eller sms:a bilden?" (_May I e-mail or text the picture?_) |
-| 25–30 | Promises | Nothing is decided on the phone; everything comes in writing; a no takes you off the list |
+- The same day, before the call: check that what the card says about the business is still true.
+- First who is calling, from where, and that it is a sales call (D-24). Then one sentence and the ask.
+- "Nothing is decided on the phone" comes after the yes. The web address is said in every call that does not end with a no.
+- Until the organisation number exists: the "we are new" line and the true status line (S1).
+- Price only when asked, the real figures: rule 6 in the scripts. Never a monthly average.
+- If the owner wants to talk: one neutral question, then the bridge back to the picture (S3a). Never ask what they pay others.
+- If staff answer: ask when the owner is in. Do not pitch.
 
-- Price, when asked: "ungefär en tusenlapp i månaden första året, exklusive moms" (_about a thousand kronor a month in the first year, excl. moms_).
-- If staff answer: ask who runs the business and when to call. Do not pitch.
-
-If the owner wants to talk, open with a question, not a number: no lead-site price could be confirmed (R03 §4). More trades: S3a.
-
-| Trade | Question | Gloss |
-|---|---|---|
-| Trades | Vad betalar ni per förfrågan hos Offerta eller Servicefinder i dag? | _What do you pay per request at Offerta or Servicefinder today?_ |
-| Hair, beauty | När någon googlar er, var hamnar de: hos er eller på Bokadirekts lista med alla andra? | _When someone googles you, where do they land: with you, or on Bokadirekt's list with everyone else?_ |
-| Restaurant, café | Hur stor del av era beställningar går via Foodora och Wolt? | _What share of your orders goes through Foodora and Wolt?_ |
-
-When to call is a guess (R03 §4): trades 11–12 and after 15; salons before opening; restaurants 14–16. Log the hour of every call and whether anyone answered.
+When to call is a guess (R03 §4, not fact-checked): trades 11–12 and after 15; salons before opening; restaurants 14–16. Log the hour of every call attempt and whether anyone answered.
 
 ## 6. Follow-up rhythm and the do-not-contact list
 
-Proposed (D-43): at most four contacts in 14 days, then stop.
+Proposed (D-43). The cap per business in 14 days: at most **four contacts** (a conversation or a delivered message), **six call attempts**, **one unanswered attempt a day** and **one voicemail** (S4; a contact in this playbook's reading, V-042). Then stop. An owner who has asked for an offer or booked a meeting is outside the cap: the next call is agreed with them, with a day and a time.
 
 | Contact | Day | What | Text |
 |---|---|---|---|
-| 1 | 0 | The call, a visit, or (company) the first e-mail | S1, S2, S9, S6 |
+| 1 | 0 | The call, a visit, a letter, or (company) the first e-mail | S1, S2, S9, S17, S6 |
 | 2 | 2 | Did the picture arrive? | S7, S8 |
 | 3 | 5–7 | The live demo to owners who showed interest; a short reminder to the rest | S7, S8 |
 | 4 | 14 | The last message: the proposal is removed on day 21 (D-41) | S10 |
-| — | +6 months | One new attempt, only if nothing was refused | S1 |
 
-- A contact is a conversation or a delivered message; a voicemail (S4) counts, in this playbook's reading. A call nobody answers does not count.
-- Dial a business at most three times in one round.
-- One no ends everything, in every channel.
+What counts as what (D-43):
+
+- **A no:** the owner says they are not interested, asks not to be contacted, or hangs up after hearing who is calling. It ends everything, in every channel.
+- **"Bad moment, call later":** a call-back at the agreed time. Not a no.
+- **"Not now":** ends the round; one new attempt after six months.
 
 **The do-not-contact list** (proposed, D-42):
 
-- Any no, in any words, in any channel, puts the business on it. The right to object to direct marketing is absolute (R13 Q3).
+- A no in any channel puts the business on it. The right to object to direct marketing is absolute (R13 Q3).
 - The founder who got the no adds it the same day: business name, organisation number or phone number, date, channel.
 - It covers every channel, both founders, and every number and address of that business.
 - Check it when a lead is tagged, and again before the first contact.
@@ -177,140 +169,150 @@ A lead that never answered is deleted after 12 months without contact (default; 
 
 ## 7. Objections
 
-Agree with what is true, give one fact, return to the one ask. Never argue. Write down which objection ended the call.
+Agree with what is true, give one fact, return to the one ask. Never argue. Write down the owner's own words. The replies live in the scripts; change them there.
 
-| # | The owner says | Reply | Gloss |
-|---|---|---|---|
-| 1 | Vi behöver ingen hemsida. / Jag har jobb så det räcker. | Det kan stämma, många klarar sig bra utan. Får jag skicka bilden ändå? Ger den dig inget släpper vi det. | _That may be true; many do fine without. May I send the picture anyway? If it gives you nothing, we drop it._ |
-| 2 | Jag har inte tid. | Det förstår jag. Därför sköter vi allt: text, Google-profil, domän och ändringar. Får jag skicka bilden, så tittar du när det passar? | _I understand. That is why we do it all. May I send the picture, for when it suits you?_ |
-| 3 | För dyrt. | Jag förstår. Det blir ungefär en tusenlapp i månaden första året, exklusive moms, och då ingår allt. Känns startavgiften tung finns ett alternativ utan. | _I understand. About a thousand kronor a month in year one, excl. moms, all included. If the start fee feels heavy, one plan has none._ |
-| 4 | Jag hittade samma sak för 500 kr i månaden. | Det finns billigare, det stämmer. Skillnaden är att vi finns här i Tyresö, att förslaget redan är klart, och att det är oss två du ringer när något ska ändras. | _Cheaper exists, true. We are here in Tyresö, the proposal is made, and you call the two of us for changes._ |
-| 5 | Jag gör det själv med AI. | Det går, och verktygen är bra. Det som tar tid är resten: texter, Google-profil, domän och att hålla allt uppdaterat. Det gör vi åt er. Får jag skicka bilden, så har du något att jämföra med? | _You can; the tools are good. The rest takes the time: texts, Google profile, domain, upkeep. We do that for you. May I send the picture, so you have something to compare with?_ |
-| 6 | Vi har Instagram och Bokadirekt. | Bra, behåll det. Bokningsknappen på hemsidan går till Bokadirekt. Skillnaden är en egen adress där allt står samlat. | _Good, keep it. The site's booking button goes to Bokadirekt. The difference is your own address with everything in one place._ |
-| 7 | Är det här en bluff? | Rimlig fråga, många oseriösa ringer. Du bestämmer ingenting i telefon, får allt skriftligt, och vi spelar aldrig in samtal. Kolla gärna upp oss först. | _Fair question; many dishonest sellers call. You decide nothing on the phone, get everything in writing, and we never record calls. Look us up first._ |
-| 8 | Var har ni fått mitt nummer ifrån? | Vi hittade [Företag] på [källa], där numret står som företagets. Vill du att jag stryker er från listan gör jag det direkt. | _Found on [source], listed as the business's number. Shall I take you off the list?_ |
-| 9 | Vi är bundna hos en annan leverantör. | Då ska ni inte betala dubbelt. När går avtalet ut? Jag antecknar datumet och hör av mig då, inte tidigare. | _Then you shouldn't pay twice. When does the contract end? I'll note the date and call then, not before._ |
-| 10 | Skicka information. | Gärna. Du får bilden, priserna och villkoren i ett mejl. Vilken adress? Får jag ringa på [dag] och höra vad du tyckte? | _Gladly. You get the picture, prices and terms in one e-mail. Which address? May I call on [day] to hear what you thought?_ |
-| 11 | Är sidan gjord med AI? | Ja, vi använder AI som verktyg. Men vi två går igenom varje text och varje uppgift, och det är oss du pratar med. | _Yes, we use AI as a tool. But the two of us check every text and every fact, and we are the ones you talk to._ |
+| The owner says | Script | The rule to remember |
+|---|---|---|
+| We need no website | S3n | Ask once for the picture, then drop it |
+| No time | S3g | "We do all of it" is the answer |
+| Too expensive | S3o | The real prices. Plan B only when the start fee is the stated objection. No discount |
+| The same for 500 kr a month | S3e | Never run a competitor down, or quote its price without re-reading its page |
+| I'll do it myself with AI | S3f | Agree that it works; the rest takes the time |
+| We have Instagram and Bokadirekt | S3p | They keep it; the site links to it |
+| Is this a scam? | S3b | Every promise, the web address, the true status line |
+| Where did you get my number? | S3c | Name the source; offer to stop |
+| Do you record the call? | S3d | Never |
+| We are bound to another supplier | S3q | Park the lead with the date (default; open, Q-45) |
+| Send information | S3r | Log it as yes-to-send; judge it on the second conversation |
+| Is the site made with AI? | S3s | Say yes |
+| Do you have references? | S3h | Say no, truthfully. Never invent one |
+| Do you have F-skatt? | S3i | The true status. No invoice before it exists |
+| What happens to my site if you close down? | S3j | The customer gets the site and its files (proposed, D-11; open, Q-53) |
+| Bad moment, call later | S3k | Offer two concrete times. A call-back, not a no |
+| I must talk to my partner | S3l | Agree a day and a time |
+| A friend does that kind of thing | S3m | Agree; ask to send the picture to compare |
+| We already have a website | S2 | Then they should not change; offer the comparison |
 
-- 3: offer plan B only when the start fee is the stated objection ([offer and pricing](../business/offer-and-pricing.md)).
-- 4: never quote a competitor's price without re-reading its page.
-- 2, 5 and 8 are word for word S3g, S3f and S3c in the scripts; 4 is S3e without its last sentence; 7 is the short form of S3b. Change a reply there first. "Vi har redan en hemsida" (_we already have a website_) is in S2.
-- 9: park the lead with the date (default; open, Q-45).
-- 10: for a sole trader this is the yes. Log it.
+## 8. Pipeline, outcome codes and the funnel
 
-## 8. Pipeline stages and fields
+The sheet's columns are in [`tools/pipeline-template.csv`](../../tools/pipeline-template.csv), header row only. The sheet with data lives outside the repository, open to the two founders only (D-26).
 
-Stage names adapted from R12 §2.5.
+**Stages** (adapted from R12 §2.5):
 
 | Stage | A lead enters when |
 |---|---|
-| *Ny*, then *Kvalificerad* | Company form, source and score are recorded; not on the do-not-contact list |
-| *Kontakt* | The first conversation or delivered message. It now counts as one approach |
-| *Bild skickad* | The level-1 picture has gone out; to a sole trader only after the logged yes |
-| *Demo visad* | The level-2 link has been sent. Note whether it was opened |
-| *Möte*, *Offert* | A meeting is booked; the written offer is sent |
+| *Ny*, then *Kvalificerad* | Tagged and scored; not on the do-not-contact list |
+| *Kontakt* | The owner was reached or a message was delivered: one approach |
+| *Bild skickad* | The level-1 picture is sent; to a sole trader only in answer to their own message |
+| *Demo visad* | The level-2 link is sent |
+| *Möte*, *Offert* | A meeting is booked; an offer is requested (D-44's measure) |
 | *Skriftligt ja* | The owner has answered yes in writing |
 | *Betald*, *Live* | The first invoice is paid; the site is on the customer's domain |
-| *Förlorad* | Four contacts without a reply, or no answer to the offer. Note the reason |
-| *Parkerad* | The owner named a later date, or is bound elsewhere |
+| *Förlorad* | The cap is used up, or the offer got no answer. Note the reason |
+| *Parkerad* | "Not now", or bound elsewhere: a date for the next attempt |
 | *Kontakta ej* | The business has said no |
 
-| When | Fields |
-|---|---|
-| Once per lead | Business name · trade · area · **company form** · organisation number · firm active, checked on (date) · score · **source and date of each detail** (phone, address, e-mail) · experiment half (picture or no picture) |
-| After every call | Date and hour · who called · outcome (no answer, voicemail, conversation, no) · **the logged yes**: date, time, the words used, and to what · objection heard · next action and date · **minutes spent** · anyone upset about their details |
-| After a written yes | Plan chosen · written-yes date · last day of the 14 days · design approved · invoice sent · paid · live |
+**Outcome codes.** One per call attempt, with the date, the hour and the owner's own words.
 
-- The list lives in a shared spreadsheet outside the repository, open to the two founders only (D-26).
-- No call is recorded, so sit in on five of each other's calls a week (default; open, Q-46).
+| Code | Outcome | Next action |
+|---|---|---|
+| NA | No answer | Next attempt on another day and at another time of day |
+| VM | Voicemail left (S4) | Next attempt by phone; no second voicemail |
+| ST | Staff answered | Call when the owner is in. Not an approach |
+| CB | Call back at a set time | Call at that time (S3k). Not a no |
+| YS | Yes to send, "send information" included | Send within the hour (S5); to a sole trader in answer to their message. Follow-up call on day 2 (S7) |
+| NO | Explicit no (section 6) | Do-not-contact list the same day. Nothing more, in any channel |
+| NN | Not now, or bound elsewhere | Park with a date |
+| MB | Meeting booked | Confirm the day and time. Outside the cap |
+| OR | Offer requested | S11 when it may be sent, otherwise S18. Agree the next call. Outside the cap |
+
+A yes to send is often a polite way to end the call (reviewer's experience, unverified): count the second conversation, not the permission.
+
+**The funnel.** Planning guesses, to be replaced by WSM's own numbers. R12 §3 calls its rates "our assumptions".
+
+| Stage | Per 100 approaches (a guess) | Source |
+|---|---|---|
+| Call attempts | About 300 | About three attempts to reach a person (R12 §1.2, vendor data) |
+| Approaches: owner reached or message delivered | 100 | Definition |
+| Yes to send | No figure – fill in from the pilot. R12's "replies": 15 (8–25) | R12 §3, base (low–high) |
+| Second conversation | R12's "conversations": 8 (4–14) | R12 §3 |
+| Meeting booked or offer requested | No figure – fill in from the pilot | D-44's measure |
+| Written yes | 3 (1–5) | R12 §3. Three orders from eight conversations is high (reviewer's judgement, unverified) |
+| First invoice paid, 14 days not used | No figure – fill in from the pilot | The checkpoint counts this (D-06) |
+
+Level 0 is modelled at 6 replies, 4 conversations and 1.5 orders per 100 (R12 §3; a guess). At 31 approaches a week the guesses give about 93 call attempts, 5 replies, 2 or 3 conversations and about one order (our arithmetic).
+
+No call is recorded, so sit in on five of each other's calls a week (default; open, Q-46).
 
 ## 9. The week
 
 | Target | Number |
 |---|---|
 | Approaches a week, together | 31, about 6 a day. That is four customers a month at a 3 % close rate ([finance model](../business/finance-model.md)); the 3 % is a guess (R12) |
+| Call blocks | Two every working day for both founders, for example late morning and mid-afternoon. Call attempts are counted |
 | Time per approach | 40 minutes in all, about 21 hours a week. Above that the model breaks (R12) |
 | Visits | One afternoon a week to sole traders with premises, counted like calls (proposed, D-23; open, Q-10) |
-| Replies and offers | A reply is answered the same day; the written offer goes out within 24 hours of a meeting |
+| Replies and offers | A reply is answered the same day; every meeting ends with a day and a time for the next call |
 
-At a 2 % close rate the same four customers need 46 approaches a week; at 1 %, 92 (finance model).
+- Raising the number above 31 is open (Q-52; default yes, towards 45–60 a week when delivery hours allow): from February, Haninge leads serve the experiment and the extra volume (D-51).
+- Second and third attempts are put in the calendar on another day and at another time of day than the first (D-43).
+- No build work inside a call block.
 
-Who holds which role is open (Q-02). Working split of the 31: Sales lead 19, Tech lead 12 (this playbook's default).
+Who holds which role is open (Q-02). Working split of the 31: Sales lead 19, Tech lead 12 (this playbook's default). The Tech lead sends the invoices and checks payments (D-32).
 
-| Day | Sales lead | Tech lead |
-|---|---|---|
-| Monday | Pick the week's leads; check tags and the do-not-contact list; make pictures | Build; pictures for own leads |
-| Tuesday | Call blocks by trade; promised pictures out within the hour | Call block; build |
-| Wednesday | Day-2 follow-ups; live demos for owners who replied; offers; meetings | Build; meetings when needed |
-| Thursday | Visit afternoon; day 5–7 follow-ups | Build and launches; call-backs |
-| Friday | Last messages; next week's batch; invoices | Customer changes; kits |
-
-No build work inside a call block.
+Monday: pick the week's leads, check tags and the do-not-contact list, make pictures. Thursday: the visit afternoon. Friday: invoices and payment checks, next week's batch, the review.
 
 **Friday review, 30 minutes:**
 
-1. The week's numbers: approaches, conversations, offers, orders, minutes per approach, both experiment halves.
-2. Every lead in *Demo visad*, *Möte* and *Offert*: next action and owner.
+1. The week's numbers, stage by stage as in the funnel, with minutes per approach and both arms of the experiment.
+2. Every lead in *Demo visad*, *Möte* and *Offert*: next action, owner, day and time.
 3. The three most common objections, and one thing to change next week.
 4. New do-not-contact entries; anyone upset.
 5. Numbers into [progress.md](../../progress.md).
 
-## 10. The pilot: 30 calls by 23 December
+## 10. The pilot
 
-Proposed (D-21). Whether to run it before the organisation number arrives is open (Q-24; default: run it).
+Proposed (D-21). Whether to run it before the organisation number arrives is open (Q-24; default: run it). Its tasks and dates are in [plan.md](../../plan.md), Phase 0.
 
 | | |
 |---|---|
-| How | 30 phone calls, 15 each. No cold e-mail, also not to companies. No invoices |
-| Who to call | Businesses WSM can afford to lose, from the lower-scored part of the list. The local pool is small (D-21, R14) |
-| Picture | Every second call offers the picture; every second does not (D-44). It is sent only to an owner who says yes on the call |
-| Newly started | Say it openly: "Vi är två personer som precis har startat eget, och vi bygger hemsidor åt lokala företag." (_We are two people who have just started our own business, and we build websites for local businesses._) It replaces the "Vi är två personer" sentence in S1. Asked for the organisation number: S3b |
-| A yes to buying | Written offer (S11), then S13: no invoice can be sent yet (R13 Q8) |
+| When | The dates in D-21, then a pause with no outreach contact |
+| Follow-up | The day-2 call only if it falls before the pause. Otherwise agree the next call in the first one: `[dag]` in the card is a day after the pause. Then one call to every owner who showed interest. The pause does not reset the cap (D-43) |
+| How many | 30 reached owners, 15 each: about 90 call attempts |
+| Who | Companies only (AB, HB), from the lower-scored part of the list. Each number is re-read on the business's own page the day before the call, and that is recorded as its source |
+| Before the first call | The minimal one-page site is live; 60 leads are tagged; the call cards are rehearsed |
+| What is said | Phone only: no cold e-mail, also not to companies. S1 card 1 and card 2 in turn (D-44), with the "we are new" line and the true status line |
+| No offer, order or invoice | An owner who wants to buy gets the holding message (S18) and a meeting after the pause. An order taken before registration would probably bind the founders personally (R13 Q18) |
 
-Before the first call: scripts rehearsed (16 December); the launch path tested once with a real .se domain (18 December, D-48); WSM's one-page site live (22 December), because owners will look WSM up.
+What to learn (30 reached owners say nothing about orders):
 
-What to learn (30 calls say nothing about orders):
-
-- How many answer, by trade and hour.
-- How many of those reached let us send something.
-- The three objections heard most.
+- Call attempts per reached owner, by trade and hour.
+- How many of those reached let us send something, and how many of them talk on the second call.
+- The three objections heard most, in the owners' words.
 - Minutes per approach and per picture.
-- Which sentence in the opener loses people, and whether "nystartat" (_newly started_) does.
-
-Afterwards: rewrite the opener. Follow up interested pilot contacts in the first working week of January.
+- Which sentence in the card loses people.
 
 ## 11. The experiment and the numbers that decide
 
-**The experiment** (proposed, D-44):
+**The experiment** (proposed, D-44). The first 300 approaches are an experiment, but not with the best leads: the best-scored Tyresö leads always get the level-1 picture.
 
-- The first 300 approaches alternate between offering the level-1 picture and not offering it: every second lead in score order, written in the row before the call.
-- Visits always carry a printed picture, so they stay out of the comparison.
-- Compare conversations and orders. Read the first 100 for direction only (by 5 February); decide at 300 (by 9 April).
+- **Comparison 1:** the picture offered (S1 card 1) against level 0 (card 2). In the pilot, on lower-scored leads and on Haninge leads.
+- **Comparison 2, sole traders:** the picture made before the call against the picture made within the hour after a yes (Q-09). After the pilot, on lower-scored and Haninge leads.
+- **Measure:** the share of approaches that reach a booked meeting or a requested offer.
+- The arm is written in the lead's row before the call. Visits and letters carry a printed picture and stay out of comparison 1.
+- Read the first 100 for direction only; decide at 300.
 
 Triggers from R12 §2.7. Rows marked FM are also in the [finance model](../business/finance-model.md), which has more.
 
 | After | If | Then |
 |---|---|---|
-| 100 approaches (FM) | Reply or conversation rate under 5 % | Change the opener and the picture before making more |
-| 300 approaches (D-44) | The picture gives fewer than 1.5 times the conversations | Drop it for cold approaches; keep demos for owners who show interest |
+| 100 approaches (FM) | Reply or conversation rate under 5 % | Change the card and the picture before making more |
+| 300 approaches (D-44) | The picture gives fewer than 1.5 times the meetings and offers of level 0 (R12's line, put on D-44's measure) | Drop it for cold approaches; keep demos for owners who show interest |
 | 20 live demos built | Average above 60 minutes | Fix the kit before building more |
-| 20 live demos sent | Fewer than half opened | Send pictures and video instead of links |
-| 20 live demos opened | Fewer than 3 orders | The qualification is wrong, not the demo |
 | Any 100 approaches | 2 or more owners upset about how their details were used | Stop using that kind of material |
 | 300 approaches (FM) | Close rate under 1.5 % | Change target, offer or channel at the checkpoint |
 
-**Checkpoint, Friday 9 April 2027** (D-06; date proposed; table from [plan.md](../../plan.md)):
-
-| Customers | Decision |
-|---|---|
-| 5 or more | Continue. If the close rate is under 1.5 %, or a customer costs more than about 45 founder hours, also decide what changes |
-| 2–4 | Change one of offer, price or target for six weeks, then check again |
-| 0–1 after 300 or more approaches | Stop the current model and decide together. The prepared alternative is "found and correct" ([offer and pricing](../business/offer-and-pricing.md)) |
-
-- What "paying customer" means is open (Q-36). Default: a written yes plus an invoice sent as soon as invoicing is possible; founding customers count; the count wins over the 1.5 % line.
-- Who decides if the founders disagree is open (Q-20).
-- The Base scenario is a target, not a forecast (D-05). An order costs about 32 founder hours at a 3 % close rate and about 77 at 1 % (finance model).
+**The checkpoint** (D-06): the table, the date and what "paying customer" means are in [plan.md](../../plan.md) and the [glossary](../glossary.md).
 
 ## 12. Legal limits
 
@@ -319,8 +321,7 @@ This is preparation material, not legal or tax advice.
 1. E-mail to a sole trader needs consent first, also at an info@ address (R13 Q1). SMS counts as e-mail; treat direct messages the same (R11 §2.1).
 2. E-mail to an AB or HB needs no consent at the general address. It must show that it is marketing, who sends it and a working opt-out address (R13 Q1).
 3. Phone calls are allowed, also to a sole trader's mobile, until that person says no. NIX does not apply to a call aimed at an active firm (R13 Q2).
-4. One objection to direct marketing ends all use of the details for it (R13 Q3).
-5. A sole trader's name, number and organisation number are personal data. WSM needs a written balancing test, and says who is calling and where the details came from at first contact (R13 Q3).
-6. An oral yes binds a business, and a business buyer has no right of withdrawal. So WSM never closes on the phone and gives 14 days by choice (R13 Q9).
-7. A proposal uses no photos, logo file or review texts from the business. Names, addresses and opening hours are facts (R13 Q15).
-8. The handelsbolag cannot invoice before it is registered (R13 Q8). A government inquiry on telephone sales reports on 15 January 2027; check whether it touches calls to businesses (R13 Q2).
+4. A sole trader's name, number and organisation number are personal data: WSM needs a written balancing test, says who is calling and the source at first contact, and stops all marketing use after one objection (R13 Q3).
+5. An oral yes binds a business, and a business buyer has no right of withdrawal. So WSM never closes on the phone and gives 14 days by choice (R13 Q9).
+6. A proposal uses no photos, logo file or review texts from the business. Names, addresses and opening hours are facts (R13 Q15).
+7. No invoice before the company is registered (R13 Q8). Whether the telephone-sales inquiry touches calls to businesses is checked when it reports ([plan.md](../../plan.md); R13 Q2).

@@ -274,7 +274,7 @@ if __name__ == "__main__":
                         last["profit"], last["cumulative"],
                         min(r["cumulative"] for r in rows)))
     print("## Summary\n")
-    print("| Scenario | Signed by end of month 3 | Signed in 12 months | Live sites, month 12 | Recurring revenue, month 12 | Profit, month 12 | Cumulative profit, 12 months | Lowest cumulative point |")
+    print("| Scenario | Signed by end of month 3 | Signed in 12 months | Live sites, month 12 | Recurring revenue, month 12 | Profit, month 12 | Cumulative profit, 12 months | Lowest cumulative profit (not cash: see the cash table) |")
     print("|---|---|---|---|---|---|---|---|")
     for s in summary:
         print(f"| {s[0]} | {s[1]} | {s[2]} | {s[3]:.1f} | {kr(s[4])} | {kr(s[5])} | {kr(s[6])} | {kr(s[7])} |")

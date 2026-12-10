@@ -150,7 +150,7 @@ first year.
 
 ## Summary
 
-| Scenario | Signed by end of month 3 | Signed in 12 months | Live sites, month 12 | Recurring revenue, month 12 | Profit, month 12 | Cumulative profit, 12 months | Lowest cumulative point |
+| Scenario | Signed by end of month 3 | Signed in 12 months | Live sites, month 12 | Recurring revenue, month 12 | Profit, month 12 | Cumulative profit, 12 months | Lowest cumulative profit (not cash: see the cash table) |
 |---|---|---|---|---|---|---|---|
 | Low | 2 | 20 | 16.0 | 9 295 | 14 804 | 107 965 | -3 000 |
 | Base | 6 | 42 | 35.9 | 21 075 | 34 940 | 277 606 | 2 141 |

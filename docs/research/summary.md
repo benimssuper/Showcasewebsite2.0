@@ -10,9 +10,9 @@ before relying on it in a contract. Nothing here is legal or tax advice._
 1. The business is lawful, cheap to run and technically sound. Nothing in the research shows that it
    will sell.
 2. Every price WSM chose is already occupied by someone, and "no binding", "free sketch" and "built
-   with AI" are standard claims. What nobody was found doing in Sweden is arriving with the design
-   already made, as two named people from the same town, on written terms that answer the official
-   scam warnings point by point.
+   with AI" are standard claims. What was not found in Sweden, in one search, is arriving with the
+   design already made, as two named people from the same town, on written terms that answer the
+   official scam warnings point by point. Treat it as probably rare and easy to copy (D-20).
 3. A phone call is the lawful first touch. Sole traders — at least a third of Tyresö's firms — may
    not be emailed or texted before they have said yes.
 4. A live site costs about 20–30 kr a month (R04 §11, not fact-checked). The scarce resource is founder hours: about 33 per
@@ -165,18 +165,18 @@ before relying on it in a contract. Nothing here is legal or tax advice._
 | Long binding and auto-renewal are the source of distrust | No binding period (D-08); terms published (D-19) |
 | "Needs reference customers" is the scam opener | Founding-customer offer is never pitched that way; no review condition (D-18) |
 | Owners doubt a site will pay off, and have no time for one | The design is shown first and WSM does all of it (D-03, D-14) |
-| The Google profile is the best-evidenced lever for being found | It leads the list of what is included (D-14) |
+| The Google profile is the best-evidenced lever for being found | It is in the list of what is included, worded as "we help you create or review it"; it moves to the top once WSM has done one from start to finish (D-14) |
 | Platforms already own booking and ordering | Link and embed, never build (D-37) |
 | Restaurants fail most often | Paid before launch, no exceptions (D-09, D-17) |
 | Tyresö is a trades town | Trades kit first, with the ROT/RUT switch (D-39) |
 | Email to sole traders needs consent; calls do not | Channel by company form; visits as a planned route (D-25, D-20, D-23) |
 | The law gives a business buyer nothing | Written yes only, 14 days to change your mind, no recording (D-24, D-40) |
 | Photos and logos need permission; AI images can mislead | Strict rules for unsolicited designs (D-41) |
-| A design for everyone does not pay | The demo ladder, and the first 300 approaches as an experiment (D-20, D-44) |
+| A design for everyone does not pay | The demo ladder, and the first 300 approaches as an experiment, but not with the best leads (D-20, D-44) |
 | An HB makes both founders liable without limit; insurance has a high excess | Liability cap in the terms, the launch rule, quotes before buying cover (D-46, D-47, D-48) |
 | No conversion from HB to AB | Assignment clause in the customer terms from day one (D-47) |
-| A bare domain cannot be pointed at Cloudflare from outside | www as the main address; the path tested before the pilot (D-48) |
-| Tyresö lasts about 20 weeks, less in the low case | Haninge list started in January (D-51) |
+| A bare domain cannot be pointed at Cloudflare from outside | www as the main address; the path tested before the first launch (D-48) |
+| Tyresö lasts about 20 weeks, less in the low case | Haninge list built before 11 January (D-51) |
 | "WSM AB" already exists; three-letter names have been refused | Register a longer name, keep WSM as the brand (D-50) |
 | The close rate is a guess | Base scenario is the target; personal money planned on the Low scenario (D-05) |
 
