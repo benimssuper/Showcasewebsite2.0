@@ -1,23 +1,31 @@
 /*
  * WSM's one-page site.
  *
- * One idea, spent in one place: the header is lettered like the side of a
- * tradesperson's van. "WSM" and the phone number are set in heavy, wide,
- * slanted type on a pine-green panel with a pinstripe, and every phone number
- * on the page wears the same lettering so an owner can match it to their call
- * log. The footer repeats the panel like the van's back doors. Everything
- * between is plain: one reading column, no cards, no shadows.
+ * One idea, spent in one place: the first screen is the side of a
+ * tradesperson's van. "WSM", the phone number, the headline and both founders
+ * sit on one pine-green panel, lettered the way a sign-maker letters a van:
+ * heavy, wide, slanted type, and "WSM" with a yellow offset shadow like vinyl
+ * on a door. The panel ends in a yellow and green pinstripe that sweeps up at
+ * the right edge. Every phone number on the page wears the same lettering, so
+ * an owner can match it to their call log. The footer repeats the panel like
+ * the van's back doors.
+ *
+ * Everything between is plain and quiet: a heading column and one reading
+ * column, no cards, no shadows. The two short answers are the largest text
+ * after the headline, because they are what an owner came to check.
  *
  * One typeface: Archivo (weight and width axes), self-hosted.
  */
 
 :root {
   /* Colour */
-  --white: #ffffff; /* lackvit, the page */
-  --pine: #1d4f37; /* tallgrön (Tyresta pine): the panel, links, numerals, the button */
+  --white: #ffffff; /* lackvit: the page */
+  --pine: #1d4f37; /* tallgrön (Tyresta pine): the van, links, numerals, the button */
+  --pine-dark: #153b29; /* the button under a finger or pointer */
+  --mist: #dce8e1; /* secondary text on the van (7.4:1 on pine) */
   --asphalt: #22272b; /* asfalt: all text */
   --rock: #edeeea; /* häll: the one quiet panel */
-  --signal: #f2b81f; /* signalgul: the pinstripe, the stop line, focus on green */
+  --signal: #f2b81f; /* signalgul: the pinstripe, the lettering's shadow, the stop line, focus on green */
   --frame: #6b7176; /* the frame of a missing photo */
   --todo: #fff0b3; /* a missing fact */
   --todo-line: #7a5a00;
@@ -27,7 +35,7 @@
   --measure: 32em;
   --max: 1160px;
 
-  /* Type */
+  /* Type: a scale of fourths from the body size, rounded to whole pixels */
   --font: 'Archivo Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
@@ -56,7 +64,7 @@ body {
   font-size: 18px;
   font-weight: 420;
   font-stretch: 100%;
-  line-height: 1.5;
+  line-height: 1.55;
   font-kerning: normal;
 }
 
@@ -112,25 +120,42 @@ a:focus-visible {
   outline-offset: -2px;
   border-radius: 3px;
   padding: 0 0.18em;
+  font-style: normal;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
 
 /* ---------- Van lettering ---------- */
 
-/* The name: wide, heavy and slanted the way a sign-maker's plotter slants a grotesque. */
+/* The name: wide, heavy and slanted the way a sign-maker's plotter slants a
+   grotesque, with a drop shade in signal yellow cut from a second sheet of
+   vinyl. The shade is a copy of the letters behind them, not a text-shadow,
+   so that contrast checkers still measure the white letters on pine. The
+   empty alternative text keeps screen readers from reading "WSM" twice; a
+   browser that does not know that syntax shows no shade. */
 .livery {
+  position: relative;
   display: inline-block;
-  font-weight: 850;
+  font-weight: 880;
   font-stretch: 125%;
-  letter-spacing: 0.005em;
+  letter-spacing: 0.01em;
   line-height: 1;
   transform: skewX(-10deg);
   white-space: nowrap;
 }
 
+.livery::before {
+  content: attr(data-shade) / '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  color: var(--signal);
+  transform: translate(0.055em, 0.055em);
+}
+
 /* Every phone number: the same lettering, a little less slanted, with
-   tabular figures so it can be checked digit by digit. */
+   tabular figures so it can be checked digit by digit. No shade: it is read,
+   not looked at. */
 .tel {
   display: inline-block;
   font-weight: 850;
@@ -150,7 +175,7 @@ a.tel {
   white-space: nowrap;
 }
 
-/* ---------- The van panel ---------- */
+/* ---------- The van ---------- */
 
 .panel {
   background: var(--pine);
@@ -160,7 +185,7 @@ a.tel {
 .panel__inner {
   max-width: var(--max);
   margin-inline: auto;
-  padding: 6px var(--gutter) 12px;
+  padding-inline: var(--gutter);
 }
 
 .panel a {
@@ -171,6 +196,10 @@ a.tel {
   outline-color: var(--signal);
 }
 
+.site-header__inner {
+  padding-block: 14px 0;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -179,7 +208,11 @@ a.tel {
 }
 
 .brand .livery {
-  font-size: 34px;
+  font-size: 44px;
+}
+
+.header-phone {
+  margin-top: 10px;
 }
 
 .header-phone__label {
@@ -187,13 +220,13 @@ a.tel {
   font-size: 17px;
   font-weight: 560;
   line-height: 1.3;
+  color: var(--mist);
 }
 
 .header-phone .tel {
-  /* Nearly fills a phone's width (a mobile number is about 9.4em wide) and
-     stays clear of the sweep at the right edge. */
+  /* Nearly fills a phone's width (a mobile number is about 9.4em wide). */
   font-size: clamp(24px, 8.1vw, 38px);
-  padding-block: 5px 3px;
+  padding-block: 4px 2px;
 }
 
 /* A missing number is longer than a real one: let it shrink and wrap. */
@@ -206,9 +239,74 @@ a.tel {
   font-size: 0.8em;
 }
 
+/* Who we are, painted on the same panel. */
+.hero__inner {
+  padding-block: 30px 22px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  line-height: 1.1;
+  font-weight: 800;
+  font-stretch: 108%;
+  letter-spacing: -0.012em;
+  max-width: 17em;
+}
+
+.hero__sentence {
+  display: block;
+  text-wrap: balance;
+}
+
+.hero__sub {
+  margin-top: 12px;
+  max-width: var(--measure);
+  color: var(--mist);
+}
+
+.founders {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+  /* Photos stay small enough that both answers are reached in one scroll. */
+  max-width: 400px;
+}
+
+/* A photo on the van: a printed decal with a white keyline. */
+.founder-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  /* A phone portrait cropped to the frame keeps the face. */
+  object-position: 50% 30%;
+  border: 3px solid var(--white);
+  border-radius: 3px;
+  background: var(--rock);
+}
+
+.founder-photo--missing {
+  display: grid;
+  place-items: center;
+  border: 2px dashed var(--mist);
+  background: rgb(255 255 255 / 0.07);
+  font-size: 17px;
+}
+
+.founder__name {
+  margin-top: 8px;
+  font-size: 18px;
+  font-weight: 720;
+  line-height: 1.3;
+}
+
 /* The pinstripe. One SVG draws the straight stripes and the sweep at the
-   right edge. --s scales it. */
-.site-header,
+   right edge; .pinstripe holds the white band they sit in. --s scales it. */
+.hero,
 .site-footer {
   position: relative;
   --s: 0.8;
@@ -248,86 +346,40 @@ a.tel {
   transform: scaleY(-1);
 }
 
-/* ---------- Who we are ---------- */
-
-.hero {
-  padding-top: 16px;
-}
-
-.hero h1 {
-  font-size: 30px;
-  line-height: 1.13;
-  font-weight: 780;
-  font-stretch: 106%;
-  letter-spacing: -0.012em;
-  max-width: 17em;
-}
-
-.hero__sub {
-  margin-top: 10px;
-  max-width: var(--measure);
-}
-
-.founders {
-  list-style: none;
-  padding: 0;
-  margin-top: 16px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 12px;
-  /* Photos stay small enough that both answers are reached in one scroll. */
-  max-width: 440px;
-}
-
-.founder-photo {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1;
-  object-fit: cover;
-  /* A phone portrait cropped to the frame keeps the face. */
-  object-position: 50% 30%;
-  border-radius: 4px;
-  background: var(--rock);
-}
-
-.founder-photo--missing {
-  display: grid;
-  place-items: center;
-  border: 2px dashed var(--frame);
-  font-size: 17px;
-}
-
-.founder__name {
-  margin-top: 6px;
-  font-size: 18px;
-  font-weight: 720;
-  line-height: 1.3;
+/* The sweep rises at the right edge: keep the panel's last line clear of it. */
+.hero .panel {
+  padding-bottom: calc(40px * var(--s));
 }
 
 /* ---------- The two short answers ---------- */
 
 .answers {
-  margin-top: 20px;
-  background: var(--rock);
-  padding-block: 16px 14px;
+  padding-block: 22px 8px;
 }
 
 .answers__grid {
   display: grid;
-  gap: 18px;
+  gap: 26px;
 }
 
 .answer h2 {
-  font-size: 24px;
-  line-height: 1.2;
-  font-weight: 800;
-  font-stretch: 108%;
-  margin-bottom: 6px;
+  font-size: 25px;
+  line-height: 1.15;
+  font-weight: 820;
+  font-stretch: 110%;
+  margin-bottom: 8px;
+  text-wrap: balance;
 }
 
 .answer p {
   max-width: var(--measure);
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.answer .excl {
+  color: var(--pine);
+  font-weight: 800;
 }
 
 .answer__more a {
@@ -339,15 +391,17 @@ a.tel {
 /* ---------- Sections ---------- */
 
 .section {
-  padding-top: 44px;
+  padding-top: 48px;
 }
 
 .section__title {
-  font-size: 28px;
-  line-height: 1.15;
-  font-weight: 800;
-  font-stretch: 108%;
-  margin-bottom: 14px;
+  font-size: 30px;
+  line-height: 1.1;
+  font-weight: 820;
+  font-stretch: 110%;
+  letter-spacing: -0.005em;
+  margin-bottom: 16px;
+  text-wrap: balance;
 }
 
 .section__body > * + * {
@@ -356,6 +410,10 @@ a.tel {
 
 .section__body p {
   max-width: var(--measure);
+}
+
+.section-sub {
+  color: #4a5258;
 }
 
 /* An amount: excl. moms in bold, then incl. moms in brackets at the same size
@@ -376,9 +434,9 @@ a.tel {
 /* ---------- Har vi ringt er? ---------- */
 
 .called__lead {
-  font-size: 20px;
+  font-size: 21px;
   line-height: 1.45;
-  font-weight: 500;
+  font-weight: 520;
 }
 
 .called .tel {
@@ -402,22 +460,22 @@ a.tel {
 }
 
 .section__body > .picture-note {
-  margin-top: 24px;
+  margin-top: 28px;
 }
 
 .picture-note {
   background: var(--rock);
   border-radius: 4px;
-  padding: 16px 18px 18px;
-  max-width: calc(var(--measure) + 36px);
+  padding: 18px 20px 20px;
+  max-width: calc(var(--measure) + 40px);
 }
 
 .picture-note h3 {
-  font-size: 20px;
+  font-size: 21px;
   line-height: 1.25;
   font-weight: 780;
   font-stretch: 106%;
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
 /* ---------- Priser ---------- */
@@ -430,7 +488,7 @@ a.tel {
 
 .plan {
   border-top: 2px solid var(--asphalt);
-  padding: 14px 0 18px;
+  padding: 16px 0 20px;
 }
 
 .plan:last-child {
@@ -441,7 +499,7 @@ a.tel {
    and heavier. Nothing else marks it. */
 .plan--suggested {
   border-top: 5px solid var(--pine);
-  padding-top: 11px;
+  padding-top: 13px;
 }
 
 .plan__name {
@@ -453,6 +511,17 @@ a.tel {
 
 .plan__title {
   white-space: nowrap;
+}
+
+/* The plans are cited by letter ("alternativ A"), like the terms by number:
+   the letter wears the van lettering. */
+.plan__letter {
+  display: inline-block;
+  min-width: 1.35em;
+  color: var(--pine);
+  font-weight: 880;
+  font-stretch: 125%;
+  transform: skewX(-6deg);
 }
 
 .plan__note {
@@ -485,12 +554,12 @@ a.tel {
 }
 
 .terms__list > li + li {
-  margin-top: 18px;
+  margin-top: 20px;
 }
 
 .terms__list > li::marker {
   color: var(--pine);
-  font-weight: 850;
+  font-weight: 880;
   font-stretch: 125%;
   font-size: 1.3em;
   font-variant-numeric: tabular-nums;
@@ -508,6 +577,7 @@ a.tel {
 
 .terms__changed {
   font-size: 17px;
+  color: #4a5258;
 }
 
 /* ---------- Kontakt ---------- */
@@ -517,8 +587,8 @@ a.tel {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.4em;
-  min-height: 56px;
-  padding: 10px 20px;
+  min-height: 60px;
+  padding: 12px 24px;
   /* Invisible on pine; in forced-colours mode it draws the button's edge. */
   border: 2px solid transparent;
   background: var(--pine);
@@ -531,6 +601,7 @@ a.tel {
 }
 
 a.cta:hover {
+  background: var(--pine-dark);
   text-decoration: underline;
 }
 
@@ -539,17 +610,18 @@ a.cta:focus-visible {
 }
 
 .section__body > .contact__ways {
-  margin-top: 24px;
+  margin-top: 32px;
 }
 
 .contact__ways {
   display: grid;
-  gap: 14px;
+  gap: 16px;
 }
 
 .contact__ways dt {
   font-size: 17px;
   font-weight: 600;
+  color: #4a5258;
 }
 
 .contact__ways dd {
@@ -557,7 +629,7 @@ a.cta:focus-visible {
 }
 
 .contact__ways .tel {
-  font-size: clamp(22px, 8vw, 28px);
+  font-size: clamp(22px, 8vw, 30px);
   color: var(--pine);
   padding-block: 6px 4px;
 }
@@ -573,7 +645,7 @@ a.cta:focus-visible {
 /* ---------- Footer: the back doors of the same van ---------- */
 
 .site-footer {
-  margin-top: 56px;
+  margin-top: 64px;
 }
 
 .site-footer__inner {
@@ -593,8 +665,8 @@ a.cta:focus-visible {
 }
 
 .site-footer__who .livery {
-  font-size: 34px;
-  margin-bottom: 4px;
+  font-size: 40px;
+  margin-bottom: 8px;
 }
 
 .site-footer .tel {
@@ -602,10 +674,15 @@ a.cta:focus-visible {
   padding-block: 6px 4px;
 }
 
+.site-footer__address,
+.site-footer__status {
+  color: var(--mist);
+}
+
 .site-footer__status {
   max-width: var(--measure);
   padding-top: 16px;
-  border-top: 2px solid rgb(255 255 255 / 0.35);
+  border-top: 2px solid rgb(255 255 255 / 0.3);
 }
 
 /* ---------- Wider screens ---------- */
@@ -619,28 +696,28 @@ a.cta:focus-visible {
     font-size: 19px;
   }
 
-  .site-header,
+  .hero,
   .site-footer {
     --s: 1.2;
   }
 
-  .site-header .panel__inner {
+  .site-header__inner {
     display: flex;
     /* With larger text spacing the number moves under WSM instead of off the panel. */
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: flex-end;
     gap: 24px;
-    padding-block: 18px 20px;
+    /* The letters' text box reaches past the line: keep it inside the header. */
+    padding-block: 26px 16px;
   }
 
   .brand .livery {
-    font-size: 64px;
+    font-size: 84px;
   }
 
   .header-phone {
-    /* Clear of the sweep at the right edge. */
-    margin-right: 28px;
+    margin-top: 0;
     text-align: right;
   }
 
@@ -649,71 +726,129 @@ a.cta:focus-visible {
   }
 
   .header-phone .tel {
-    font-size: 46px;
+    font-size: 44px;
+  }
+
+  .hero__inner {
+    padding-block: 28px 28px;
   }
 
   .hero h1 {
-    font-size: 40px;
+    font-size: 44px;
   }
 
   .hero__sub {
-    font-size: 20px;
-  }
-
-  .founder-photo {
-    aspect-ratio: 4 / 5;
-  }
-}
-
-@media (min-width: 980px) {
-  .hero {
-    padding-top: 40px;
-    display: grid;
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    gap: 56px;
-    align-items: start;
-  }
-
-  .hero h1 {
-    font-size: clamp(42px, 4.25vw, 54px);
-    line-height: 1.08;
-    text-wrap: balance;
-  }
-
-  .hero__sub {
-    margin-top: 22px;
+    margin-top: 18px;
     font-size: 21px;
   }
 
   .founders {
-    margin-top: 6px;
+    max-width: 440px;
     gap: 18px;
   }
 
+  .founder-photo {
+    aspect-ratio: 4 / 5;
+    border-width: 4px;
+  }
+
   .answers {
-    margin-top: 48px;
-    padding-block: 36px 28px;
+    padding-block: 36px 0;
   }
 
   .answers__grid {
     grid-template-columns: 1fr 1fr;
-    gap: 56px;
+    gap: 48px;
   }
 
   .answer h2 {
     font-size: 30px;
   }
 
-  /* A heading column and a reading column. */
-  .section {
-    display: grid;
-    grid-template-columns: 280px minmax(0, 1fr);
-    column-gap: 48px;
-    padding-top: 72px;
+  .answer p {
+    font-size: 20px;
   }
 
   .section__title {
     font-size: 36px;
+  }
+
+  .called__lead {
+    font-size: 23px;
+  }
+
+  .site-footer__who .livery {
+    font-size: 52px;
+  }
+}
+
+@media (min-width: 980px) {
+  .site-header__inner {
+    padding-block: 30px 20px;
+  }
+
+  .brand .livery {
+    font-size: 104px;
+  }
+
+  .header-phone .tel {
+    font-size: 50px;
+  }
+
+  .hero__inner {
+    display: grid;
+    /* The photos keep a fixed width; the headline gets the rest, enough for
+       "Vi bygger hemsidor åt" on one line at full width. */
+    grid-template-columns: minmax(0, 1fr) minmax(0, 400px);
+    gap: 56px;
+    align-items: end;
+    padding-block: 44px 36px;
+  }
+
+  .hero h1 {
+    font-size: clamp(44px, 4.25vw, 54px);
+    line-height: 1.04;
+  }
+
+  .hero__sub {
+    margin-top: 24px;
+    font-size: 22px;
+    line-height: 1.5;
+  }
+
+  .founders {
+    margin-top: 0;
+    justify-self: end;
+    width: 100%;
+  }
+
+  .answers {
+    padding-top: 48px;
+  }
+
+  .answers__grid {
+    gap: 72px;
+  }
+
+  .answer h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+  }
+
+  .answer p {
+    font-size: 21px;
+  }
+
+  /* A heading column and a reading column, one third and two thirds. */
+  .section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    column-gap: 48px;
+    padding-top: 88px;
+  }
+
+  .section__title {
+    font-size: 44px;
     margin: 0;
     align-self: start;
   }
@@ -725,7 +860,7 @@ a.cta:focus-visible {
   }
 
   .called__lead {
-    font-size: 23px;
+    font-size: 24px;
   }
 
   /* Plans as rows: the name on the left, the price beside it, so the three
@@ -736,13 +871,23 @@ a.cta:focus-visible {
 
   .plan {
     display: grid;
-    grid-template-columns: 11.5em minmax(0, 1fr);
+    grid-template-columns: 12em minmax(0, 1fr);
     column-gap: 32px;
     align-items: baseline;
+    padding-block: 20px 24px;
+  }
+
+  .plan--suggested {
+    padding-top: 17px;
+  }
+
+  .plan__name {
+    font-size: 24px;
   }
 
   .plan__price {
     margin-top: 0;
+    font-size: 20px;
     max-width: 30em;
   }
 
@@ -750,14 +895,24 @@ a.cta:focus-visible {
     font-size: 20px;
   }
 
+  .terms__list > li + li {
+    margin-top: 22px;
+  }
+
+  .contact__ways {
+    grid-template-columns: auto auto;
+    justify-content: start;
+    column-gap: 56px;
+  }
+
   .site-footer {
-    margin-top: 96px;
+    margin-top: 112px;
   }
 
   .site-footer__inner {
     grid-template-columns: minmax(0, 3fr) minmax(0, 3fr) minmax(0, 6fr);
     gap: 40px;
-    padding-block: 32px 48px;
+    padding-block: 36px 52px;
   }
 
   .site-footer__status {
@@ -786,8 +941,24 @@ a.cta:focus-visible {
     color: var(--asphalt);
   }
 
-  .panel a {
+  .panel a,
+  .hero__sub,
+  .header-phone__label,
+  .site-footer__address,
+  .site-footer__status {
     color: var(--asphalt);
+  }
+
+  .livery::before {
+    display: none;
+  }
+
+  .founder-photo {
+    border-color: var(--asphalt);
+  }
+
+  .hero .panel {
+    padding-bottom: 0;
   }
 
   .answers,

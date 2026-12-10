@@ -5,8 +5,9 @@
  * "Har vi ringt er?" with the picture block; prices; the seven terms;
  * contact; footer with identity and the status line. Nothing else.
  *
- * Design: the header is lettered like a tradesperson's van (WSM and the
- * number on a pine-green panel with a pinstripe); the rest is plain.
+ * Design: the first screen is the side of a tradesperson's van. WSM, the
+ * number, the headline and both founders sit on one pine-green panel that
+ * ends in a pinstripe; the rest is plain. The footer is the back doors.
  */
 import Base from '../layouts/Base.astro';
 import Fill from '../components/Fill.astro';
@@ -29,44 +30,58 @@ const email = filled(facts.email);
 // The subject keeps ordinary spaces: keepTogether is for the page only.
 const ctaHref = email ? `mailto:${email}?subject=${encodeURIComponent(copy.contact.cta)}` : null;
 const { company } = facts;
+// Each sentence of the headline starts on its own line, so the names stand
+// alone on the first and the line breaks fall between sentences.
+const headlineSentences = copy.hero.headline.split(/(?<=\.) (?=\p{Lu})/u);
 const address = facts.postalAddress?.map((line) => filled(line)).filter((line) => line !== null) ?? [];
 ---
 <Base>
   <header class="site-header">
     <div class="panel">
-      <div class="panel__inner">
-        <a class="brand" href="/" aria-label={copy.header.brandLabel}><span class="livery">WSM</span></a>
+      <div class="panel__inner site-header__inner">
+        <a class="brand" href="/" aria-label={copy.header.brandLabel}><span class="livery" data-shade="WSM">WSM</span></a>
         <p class="header-phone">
           <span class="header-phone__label">{copy.header.phoneLabel}</span>{' '}
           <Fill text="[telefonnummer]" />
         </p>
       </div>
     </div>
-    <Stripe side="below" />
   </header>
 
   <main id="innehall">
-    <section class="hero wrap" aria-labelledby="vilka">
-      <div class="hero__text">
-        <h1 id="vilka"><Fill text={copy.hero.headline} /></h1>
-        <p class="hero__sub">{copy.hero.sub}</p>
+    <section class="hero" aria-labelledby="vilka">
+      <div class="panel">
+        <div class="panel__inner hero__inner">
+          <div class="hero__text">
+            <h1 id="vilka">
+              {headlineSentences.map((sentence, i) => (
+                <>
+                  {i > 0 && ' '}
+                  <span class="hero__sentence"><Fill text={sentence} /></span>
+                </>
+              ))}
+            </h1>
+            <p class="hero__sub">{copy.hero.sub}</p>
+          </div>
+          <ul class="founders" role="list">
+            {
+              facts.founders.map((f, i) => (
+                <li class="founder">
+                  <FounderPhoto founder={f} index={i} width={300} />
+                  <p class="founder__name">
+                    {fullName(f) ?? (
+                      <span class="placeholder" data-placeholder>
+                        {nameToken(i)}
+                      </span>
+                    )}
+                  </p>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
       </div>
-      <ul class="founders" role="list">
-        {
-          facts.founders.map((f, i) => (
-            <li class="founder">
-              <FounderPhoto founder={f} index={i} width={300} />
-              <p class="founder__name">
-                {fullName(f) ?? (
-                  <span class="placeholder" data-placeholder>
-                    {nameToken(i)}
-                  </span>
-                )}
-              </p>
-            </li>
-          ))
-        }
-      </ul>
+      <Stripe side="below" />
     </section>
 
     <section class="answers" aria-label={copy.answers.label}>
@@ -108,7 +123,7 @@ const address = facts.postalAddress?.map((line) => filled(line)).filter((line) =
             plans.map((plan) => (
               <li class:list={['plan', { 'plan--suggested': plan.note }]} id={`alternativ-${plan.letter.toLowerCase()}`}>
                 <h3 class="plan__name">
-                  <span class="plan__title">{plan.letter}. {plan.name}</span>
+                  <span class="plan__title"><span class="plan__letter">{plan.letter}.</span> {plan.name}</span>
                   {plan.note && (
                     <>
                       {' '}
@@ -176,7 +191,7 @@ const address = facts.postalAddress?.map((line) => filled(line)).filter((line) =
     <div class="panel">
       <div class="panel__inner site-footer__inner">
         <p class="site-footer__who">
-          <span class="livery">WSM</span>
+          <span class="livery" data-shade="WSM">WSM</span>
           {
             facts.founders.map((f, i) => (
               <span>
