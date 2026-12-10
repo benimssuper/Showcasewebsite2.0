@@ -57,6 +57,7 @@ _Updated 10 December 2026 after research runs 1 and 2 and the red-team review. U
 |V-050|Do the first five builds take 20–30 hours each, against 10 in the model (reviewer's estimate)? Is ready within 10 working days of the yes realistic?|Finance model; SOP §2; risks RK-31|Hours and the delivery target|WSM's own time log|Open|
 |V-051|With a first financial year that runs to 31 December 2027, what do the partners' 2026 and 2027 tax returns contain?|Company set-up §5|Each partner's tax|Research (Skatteverket); accountant|Open|
 |V-052|How must the promise to hand over the site if WSM stops be worded to hold if WSM is wound up or goes bankrupt?|D-11; terms outline clause 18; scripts S3j, S11|Said on the phone, printed in every offer|Lawyer|Open|
+|V-053|Is Cloudflare's Email Address Obfuscation on by default for a new zone, does it rewrite `mailto:` links on a Pages site served on a custom domain, and does switching it off on the zone stop it? Search extracts of Cloudflare's own documentation say yes to the first two|Architecture §9 (by hand, before launch); `apps/web/scripts/release-check.mjs --url`|With the sites' CSP the rewrite cannot be undone: every e-mail address on the page, including the call to action and the e-mail opt-out, would read "[email protected]"|Supplier documentation (developers.cloudflare.com, Scrape Shield); WSM's own check after the first deploy (`release-check --url`)|Open. The live check fails if the rewrite is there, so a wrong answer is caught, not shipped|
 
 ## Low
 

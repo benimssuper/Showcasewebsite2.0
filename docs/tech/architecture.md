@@ -219,7 +219,7 @@ The CI gates are built from the first written yes (D-35). Until then the checks 
 | Accessibility | No serious automated violation. A quality point, never a sales argument: small firms are exempt from the 2025 law (R13 Q13) |
 | WSM's rules | The indexing rule; banner on every draft; no `demo` data in git; no placeholder or `[[KOLLA]]` marker in a live build; identity footer complete; no cookie before a click; no broken link; no ROT or RUT percentage or amount without a dated Skatteverket entry (section 4) |
 | Secrets and personal data | Secret scan; nothing shaped like a personal identity number; no spreadsheet or CSV |
-| By hand, before launch | [Compliance checklist](../company/compliance-checklist.md), part A |
+| By hand, before launch | [Compliance checklist](../company/compliance-checklist.md), part A. On the Cloudflare zone, turn **Email Address Obfuscation** off: it is said to be on by default and to rewrite every e-mail address and `mailto:` link into a Cloudflare script, which the sites' Content-Security-Policy blocks, so visitors would see "[email protected]" (unverified, V-053). It applies to WSM's own zone and every customer zone with an e-mail address on the page. After the first deploy, and after any change to zone settings, run `pnpm release-check --url https://<domain>/`: it fails if the live page carries Cloudflare's rewrite or lacks the CSP |
 
 ## 10. Change requests (D-13, D-36)
 

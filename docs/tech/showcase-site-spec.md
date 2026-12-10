@@ -147,13 +147,27 @@ Never, and why:
 
 1. Header: WSM and the number WSM calls from, as text.
 2. Who we are: the headline and sub-line of Hem, both founders' full names and real photos.
-3. "Har vi ringt er?" in full, with the picture block (section 3).
-4. Prices: the three plans, each excl. and incl. moms, and the price sentence from section 1.
-5. The seven terms, word for word from S11.
-6. Contact: the number and the e-mail address.
-7. Footer: the two names, postal address, e-mail address and the status line that is true today (section 4).
+3. The two answers of section 1, what it costs (with the price sentence) and what it ties you to, directly under the photos, so that all three answers fit in one scroll on a phone.
+4. "Har vi ringt er?" in full, with the picture block (section 3).
+5. Prices: the Priser sub-line and the three plans, each excl. and incl. moms.
+6. The seven terms, word for word from S11, with the Villkor sub-line and "Senast ändrade" and the date the terms last changed (recorded under S11).
+7. Contact: the Kontakt sub-line, the call to action (a mail link until the form exists), the number and the e-mail address.
+8. Footer: the two names, postal address, e-mail address, phone number and the status line that is true today (section 4).
 
-Nothing else: no FAQ, examples, form, included list or English.
+Nothing else: no FAQ, examples, form, included list or English. The page is built in `apps/web`; its texts are stored once in `apps/web/src/content/copy.ts` and tested word for word against this document and S11.
+
+**Texts of the minimal page that no other document holds.** Change them here first, then in `copy.ts`.
+
+| Where | Swedish | Gloss |
+|---|---|---|
+| Page title | WSM – hemsidor åt företag i Tyresö | _WSM – websites for businesses in Tyresö_ |
+| Description in search results | Vi är två personer i Tyresö som bygger hemsidor åt lokala företag. Här står vilka vi är, vad det kostar och vad ni binder er till. | _We are two people in Tyresö who build websites for local businesses. Here is who we are, what it costs and what you are tied to._ |
+| Before the number in the header | Vi ringer från | _We call from_ |
+| Headings of the two answers | Vad kostar det? · Vad binder jag mig till? | _What does it cost? · What am I tied to?_ |
+| Links under them | Alla tre sätten att betala · Villkoren i klartext | _All three ways to pay · The terms in plain language_ |
+| Under the terms | Senast ändrade [datum] | _Last changed [date]_ |
+| Contact labels | Telefon · E-post | _Phone · E-mail_ |
+| Read by screen readers only | WSM, till början av sidan · Pris och villkor i korthet · Foto saknas | _WSM, to the top of the page · Price and terms in brief · Photo missing_ |
 
 **Version 1, after the pilot.** Every page in section 2, in Swedish. The plan has no dated task for it yet. Three parts have their own conditions:
 
@@ -176,7 +190,9 @@ Nothing else: no FAQ, examples, form, included list or English.
 - [ ] Prices and the seven terms match [offer and pricing](../business/offer-and-pricing.md) and S11; every amount has both moms figures.
 - [ ] The status line is true today.
 - [ ] Nothing from section 7 is on the page.
-- [ ] Both founders have read every Swedish sentence aloud.
+- [ ] Both founders have read every Swedish sentence aloud, including the page title and the description shown in search results.
+- [ ] The founders have answered Q-14, Q-25, Q-53 and Q-54, or knowingly publish the defaults: the page prints them.
+- [ ] `pnpm release-check` passes on the build; after the deploy, `pnpm release-check --url` passes on the live page ([architecture](architecture.md), section 9).
 
 **Version 1**
 

@@ -8,8 +8,8 @@ template catalogue), then build, host and maintain the site. Sites are coded wit
 founder is a developer. The company is not registered yet.
 
 This repository will hold WSM's own website ("the showcase site"), the shared building blocks for
-customer sites, and the documentation. **Today it contains documentation and one script — no
-application code yet.**
+customer sites, and the documentation. **Today it contains the documentation, the finance script and
+the first code: WSM's one-page site in `apps/web`, built but not yet published.**
 
 ## Read these first
 
@@ -66,6 +66,7 @@ application code yet.**
 | `tools/finance_model.py` | Finance model; `python3 tools/finance_model.py` prints the tables |
 | `tools/pipeline-template.csv` | Empty pipeline sheet (header row only); real lead data never goes in git |
 | `tools/research/` | Workflow scripts and their briefs; the red-team findings of 10 December with a ruling on each |
+| `apps/web/` | WSM's one-page site (Astro). Texts in `src/content/copy.ts`, prices in `src/content/prices.ts`, the founders' facts in `src/config/facts.ts`, photos in `src/assets/founders/` |
 
 ## Writing conventions
 
@@ -87,7 +88,25 @@ application code yet.**
   per prospect or customer), `tools/`, `docs/`.
 - Customers get no CMS: content is in files and WSM makes the changes (D-36).
 - Booking, ordering and payments are linked or embedded, never built (D-37).
-- When code exists, add the install, dev, build, test and deploy commands to this file.
+
+## Commands (run from the repository root; Node 22.23.4 or later, pnpm 10)
+
+| Command | What it does |
+|---|---|
+| `pnpm install` | Install the dependencies |
+| `pnpm dev` | WSM's site on a local server, reloading on change |
+| `pnpm build` | Build the site into `apps/web/dist/` |
+| `pnpm test` | Unit tests, including the word-for-word check of the site's texts against the spec and S11 |
+| `pnpm test:e2e` | Build, then browser tests on a phone and a desktop. The first time on a new machine: `pnpm --filter @wsm/web exec playwright install chromium` |
+| `pnpm check` | Type-check |
+| `pnpm release-check` | After `pnpm build`: fails while any fact is missing or anything breaks the site's rules. `pnpm release-check --url https://<domain>/` checks the live page |
+
+- **The site's words:** change the spec or S11 first, then `apps/web/src/content/copy.ts`; the tests
+  fail if the two differ. The founders' names, number, e-mail, address and domain go only in
+  `apps/web/src/config/facts.ts`; never guess one. Until all are filled in, the page is a draft
+  marked noindex and `release-check` fails.
+- **Deploy:** by a founder, by hand, after `pnpm release-check` passes: upload `apps/web/dist` to
+  Cloudflare Pages, then run `pnpm release-check --url`. Never from a Claude Code session (rule 7).
 
 ## Research in this environment
 

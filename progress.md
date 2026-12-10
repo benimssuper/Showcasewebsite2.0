@@ -8,13 +8,13 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 |---|---|
 | Founder interview | **Done** — 32 questions in eight rounds, recorded as 27 answers ([record](docs/founder-interview.md)) |
 | Decisions | **v1.3** — 51 decisions: 15 decided by the founders, 32 proposed, 4 partly proposed ([log](docs/decisions.md)). 18 proposals were revised on 10 December after the red-team review; no founder decision changed |
-| Open questions | 53, of which **thirteen block the filing, the one-page site and the pilot** — listed first in [open questions](docs/open-questions.md) |
+| Open questions | 54, of which **fifteen block the filing, the one-page site and the pilot** — listed first in [open questions](docs/open-questions.md) |
 | Research | **13 reports done.** Fact-checked: R08–R14. Not yet fact-checked: R01–R04, R06, R07, and the four follow-up answers R13 Q16–Q19. One-page [summary](docs/research/summary.md); [index](docs/research/README.md); [what is still unverified](docs/research/verification-backlog.md) |
 | Offer and price list | **v1.3** — same prices. New: the 14 days count from launch, a plain founding price, the buy-out formula fixed, the phone wording gives the real prices ([offer](docs/business/offer-and-pricing.md)) |
 | Finance model | **v1.2** — now with a cash table from December to June and hours spent ([model](docs/business/finance-model.md)) |
 | Working documents (playbook, scripts, company set-up, agreement outline, terms outline, compliance, architecture, site spec, delivery procedure, risks) | **v4** — cut to their word budgets, reviewed four ways, then corrected after the red-team review |
 | Company | Not registered. First name screen done: a welding firm is already registered as WSM AB ([name check](docs/company/name-check-wsm.md)) |
-| Code | None yet |
+| Code | **The one-page site is built, not published.** `apps/web`: Astro, no JavaScript, no cookies, nothing loaded from another domain. Its texts are tested word for word against the spec and S11. It is a draft (noindex, placeholders shown) until the founders' details are filled in |
 | Customers | 0 approaches · 0 meetings · 0 customers |
 
 ## Blocked
@@ -25,6 +25,7 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 | Written offers and orders | The company does not exist; the Swedish customer terms are not written or read by an adviser (D-21, D-47) | Organisation number (about 12 working days after filing, longer around year-end) and the terms read |
 | First invoice | F-skatt and the moms number, 2–6 weeks after the organisation number (R13 Q4) | Realistically February 2027 |
 | Written messages to sole traders | Whether a spoken yes counts as consent was not found (V-001) | A lawyer or Konsumentverket's guidance; until then the owner writes first (D-25) |
+| Publishing the one-page site | Both full names and a real photo of each; the phone number and e-mail address (Q-11); the postal address (Q-43); the domain | The details are in `apps/web/src/config/facts.ts` and `pnpm release-check` passes; then a founder deploys by hand, with Cloudflare's Email Address Obfuscation off (V-053) |
 
 ## Next actions
 
@@ -37,11 +38,13 @@ Dates are in [`plan.md`](plan.md).
 3. Finish the name check by hand and choose the name to register.
 4. Sign the five clauses of the partnership agreement that cannot wait; file the handelsbolag with F-skatt and moms registration.
 5. Document the lead list; pick and tag 60 companies for the pilot; rehearse the call cards.
-6. Pilot calls: 30 reached owners, companies only, no offer or order.
+6. For the site, by Sunday 13 December: both full names, one real photo each (not stock, not AI), the number WSM calls from, the shared e-mail address, the postal address and the domain. Answer Q-54: keep or drop the one extra call six months after "not now", which the site now states.
+7. Before publishing: read every sentence of the site aloud, turn off Email Address Obfuscation on the Cloudflare zone, deploy `apps/web/dist` by hand, run `pnpm release-check --url` (spec section 10).
+8. Pilot calls: 30 reached owners, companies only, no offer or order.
 
 **Claude (next sessions)**
 
-1. With the Tech lead: the minimal one-page site that must be live before the first pilot call.
+1. When the founders send their details: fill in `facts.ts`, add the photos, run every check, and hand the build to a founder to publish. Change the status line the day the company is filed (plan.md).
 2. Draft the working papers that only exist as outlines: Swedish customer terms and data-processing appendix, the legitimate-interest assessment, the privacy notice.
 3. Research run 3: the four High rows the backlog marks for the pilot, an independent check of R13 Q16–Q19, then the fact-check of R01–R04, R06 and R07.
 4. Turn the pilot calls into numbers with the founders.
@@ -75,6 +78,19 @@ Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 5 F
 | Fixed costs per month | 3,000 kr | | |
 
 ## Log
+
+### 10 December 2026 — session 2: the one-page site
+
+- **Built WSM's one-page site** in `apps/web` (Astro 7, TypeScript, pnpm workspace), following spec section 9 and the proposed stack in D-35 to D-39. Swedish only; no JavaScript, cookies or third-party requests; a Content-Security-Policy in `public/_headers`.
+- **One source for every text.** The Swedish texts are in `src/content/copy.ts`, the prices in `src/content/prices.ts`; amounts incl. moms are computed. Unit tests compare them block by block with the spec, S11 and the offer, and the browser tests compare the built page with S11.
+- **Nothing invented.** Names, photos, number, e-mail, address and domain are empty in `src/config/facts.ts`. The page shows the documents' placeholders, is marked noindex, and `pnpm release-check` refuses it until all are filled in. A fact of the wrong shape stops the build.
+- **Design:** three directions were made and judged by three judges (owner, director, compliance); the winner letters the header like a tradesperson's van: WSM and the number on a pine-green panel with a yellow pinstripe, the rest plain.
+- **Review:** five reviewers (content, Swedish, accessibility, visual, technical) with an adversarial check on each finding: 39 confirmed, 16 rejected, all 39 dealt with. After the fixes, Lighthouse on a sample build with stand-in photos and the production headers: 100 in performance, accessibility, best practices and SEO; 112 KB in all, largest paint 0.8 s on simulated mobile.
+- **"Har vi ringt er?" now matches D-43.** It promised "Sedan slutar vi" (then we stop), but D-43 allows one more attempt six months after "not now" and excepts booked meetings. Decisions win: the spec and the site now say both. New Q-54 asks whether to keep that second attempt.
+- **Cloudflare:** Email Address Obfuscation would turn every e-mail address on the page into "[email protected]", because the CSP blocks Cloudflare's script (unverified, V-053). Added to the launch checks in architecture section 9; `pnpm release-check --url` detects it on the live page.
+- **Documents:** spec section 9 records the page's order, extra items and site-only texts, and section 10 adds two checks; S11 records the date the terms last changed; plan.md has tasks to change the status line on filing and registration; CLAUDE.md and the README list the commands.
+- **Deferred to version 1:** a 404 page (Cloudflare Pages serves the home page for an unknown path), English, the FAQ, `/forslag/` and the privacy page.
+- Not ticked in plan.md: the site task in Block 2 is done only when the site is live.
 
 ### 10 December 2026 — session 1, final part: budgets, reviews, red team
 

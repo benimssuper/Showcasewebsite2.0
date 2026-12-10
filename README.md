@@ -4,8 +4,9 @@ Websites for local small businesses in Tyresö and Stockholm — designed for on
 the owner before they decide, then built, hosted and looked after by WSM. Fixed price, no binding
 period.
 
-This repository holds WSM's plan and documentation and will hold WSM's own website and the shared
-code for customer sites. There is no application code yet.
+This repository holds WSM's plan and documentation, and WSM's own website in `apps/web` (one page,
+built and waiting for the founders' details before it is published). The shared code for customer
+sites comes later.
 
 ## Start here
 
@@ -38,6 +39,19 @@ code for customer sites. There is no application code yet.
   [`docs/research/verification-backlog.md`](docs/research/verification-backlog.md). Do not act on a
   legal or tax statement from these documents without checking it first.
 - Nothing here is legal or tax advice.
+
+## WSM's website
+
+```
+pnpm install
+pnpm dev             # local server
+pnpm test            # texts word for word against the documents
+pnpm build && pnpm release-check
+```
+
+The page's facts (names, photos, number, e-mail, address, domain) go in
+`apps/web/src/config/facts.ts`. The other commands and the rules for changing the texts are in
+[`CLAUDE.md`](CLAUDE.md).
 
 ## Finance model
 
