@@ -79,6 +79,14 @@ Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 5 F
 
 ## Log
 
+### 10 December 2026 — session 3: the one-page site restyled
+
+- **The van now covers the first screen.** WSM, the number, the headline and both founders' photos sit on one pine-green panel that ends in the yellow pinstripe; before, the panel was a thin strip above a white page. The photos carry a white keyline, like decals on the van. The footer is unchanged in idea (the back doors).
+- **Lettering:** "WSM" gets a signal-yellow drop shade, as a sign-maker letters a van door. It is drawn as a hidden copy of the letters, not a text-shadow, so the contrast test can still measure the white letters. The plan letters A, B and C wear the same lettering as the term numbers, because both are cited by letter or number.
+- **Type and layout:** a clearer type scale; the two short answers (price, what you are tied to) are now the largest text after the headline; each headline sentence starts on its own line; section headings take one third of the width, the text two thirds.
+- **No word changed.** Unit tests (50), type check and browser tests (29 on phone and desktop, including axe and the ten-second test) pass on the draft. Also checked by screenshot with temporary sample names, number and grey stand-in photos (not committed), and at 320, 820, 1024 and 1440 px: no sideways scroll.
+- Taken from the branch of session 2 (`claude/tender-bohr-8gklbe`), which held the site; this branch was fast-forwarded to it first.
+
 ### 10 December 2026 — session 2: the one-page site
 
 - **Built WSM's one-page site** in `apps/web` (Astro 7, TypeScript, pnpm workspace), following spec section 9 and the proposed stack in D-35 to D-39. Swedish only; no JavaScript, cookies or third-party requests; a Content-Security-Policy in `public/_headers`.
