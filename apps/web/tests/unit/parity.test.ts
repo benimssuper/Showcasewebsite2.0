@@ -145,6 +145,24 @@ describe('website copy in the spec', () => {
   });
 });
 
+describe('the texts only the site has (spec section 9 table)', () => {
+  /** The Swedish column of the row whose first cell is `where`. */
+  const row = (where: string) => capture(specRaw, new RegExp(`^\\| ${where} \\| (.+?) \\| _`, 'm'));
+
+  it('are the ones in the table', () => {
+    expect(row('Page title')).toBe(copy.meta.title);
+    expect(row('Description in search results')).toBe(copy.meta.description);
+    expect(row('Before the number in the header')).toBe(copy.header.phoneLabel);
+    expect(row('Headings of the two answers')).toBe(`${copy.answers.cost.question} · ${copy.answers.tied.question}`);
+    expect(row('Links under them')).toBe(`${copy.answers.cost.link} · ${copy.answers.tied.link}`);
+    expect(row('Under the terms')).toBe(`${copy.terms.changed} [datum]`);
+    expect(row('Contact labels')).toBe(`${copy.contact.phoneLabel} · ${copy.contact.emailLabel}`);
+    expect(row('Read by screen readers only')).toBe(
+      `${copy.header.brandLabel} · ${copy.answers.label} · ${copy.photo.missing}`,
+    );
+  });
+});
+
 describe('the status lines are the scripts\' [status] and [signatur] sentences', () => {
   const status = scripts.split('\n').find((l) => l.startsWith('- `[status]`'))!;
   const signatur = scripts.split('\n').find((l) => l.startsWith('- `[signatur]`'))!;

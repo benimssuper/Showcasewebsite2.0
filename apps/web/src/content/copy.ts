@@ -3,7 +3,8 @@
  *
  * Where the words come from, and where to change them first:
  * - docs/tech/showcase-site-spec.md: headline, "Har vi ringt er?", the
- *   picture block, the section headings and sub-lines, the status lines.
+ *   picture block, the section headings and sub-lines, the status lines, and
+ *   (section 9, in a table) the texts that only the site has.
  * - docs/sales/scripts-sv.md, S11: the three price lines and the seven terms.
  * - docs/business/offer-and-pricing.md: the price sentence.
  *
