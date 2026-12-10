@@ -57,11 +57,11 @@ Per page: Swedish headline and sub-line, gloss, blocks in order. The headline is
 
 > **Har vi ringt er?** Vi ringer från [telefonnummer]. Det var ett säljsamtal, och det sa vi direkt. Du bestämmer ingenting i telefon. Allt får du skriftligt. Vi spelar aldrig in samtal.
 >
-> Under 14 dagar hör vi av oss högst fyra gånger, med samtal eller meddelanden. Vi ringer högst sex gånger, aldrig mer än ett obesvarat samtal om dagen, och lämnar högst ett röstmeddelande. Sedan slutar vi. Har ni bett om en offert bestämmer vi tillsammans när vi hörs. Ett nej räcker: då hör vi inte av oss igen, i någon kanal.
+> Under 14 dagar hör vi av oss högst fyra gånger, med samtal eller meddelanden. Vi ringer högst sex gånger, aldrig mer än ett obesvarat samtal om dagen, och lämnar högst ett röstmeddelande. Sedan slutar vi. Säger ni ”inte nu” hör vi av oss en gång till efter sex månader. Har ni bett om en offert eller bokat ett möte bestämmer vi tillsammans när vi hörs. Ett nej räcker: då hör vi inte av oss igen, i någon kanal.
 >
 > Vill ni inte att vi hör av oss? Ring eller sms:a [telefonnummer] eller mejla [e-postadress], så slutar vi samma dag.
 
-_We call from [number]; a sales call, as we said. Nothing is decided on the phone; all comes in writing; no recording. In 14 days: at most four contacts, six call attempts, one unanswered a day, one voicemail; then we stop. After a request for an offer we agree when to talk. One no ends it, in every channel. To make us stop: call, text or e-mail; the same day._
+_We call from [number]; a sales call, as we said. Nothing is decided on the phone; all comes in writing; no recording. In 14 days: at most four contacts, six call attempts, one unanswered a day, one voicemail; then we stop. After "not now", one more attempt after six months. After a request for an offer or a booked meeting we agree when to talk. One no ends it, in every channel. To make us stop: call, text or e-mail; the same day._
 
 - Until `/forslag/` exists, the block carries what D-41 asks of that page: "Har du fått en bild från oss? Den är vårt förslag på hur er hemsida kan se ut. Vi har gjort den för att vi vill sälja en hemsida till er. Var uppgifterna kommer ifrån står i meddelandet du fick. Säg till, så tar vi bort bilden samma dag." (_Received a picture from us? It is our proposal for your website; we made it because we want to sell you one. The message says where the details come from. Tell us and we delete it the same day._)
 - Version 1 replaces that with: "Har du fått ett förslag från oss? Läs mer här." (_Received a proposal from us? Read more here._)

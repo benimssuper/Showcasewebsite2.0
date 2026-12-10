@@ -327,7 +327,7 @@ Vänliga hälsningar
 
 _Included; three plans; the seven terms; how to say yes; full terms attached; valid 30 days._
 
-The seven terms match the English terms in [offer and pricing](../business/offer-and-pricing.md) and go on WSM's website word for word; proposed, unchecked in law (V-005).
+The seven terms match the English terms in [offer and pricing](../business/offer-and-pricing.md) and go on WSM's website word for word; proposed, unchecked in law (V-005). The seven terms were last changed on 10 December 2026; the website prints that date, so change it here and in `apps/web/src/content/copy.ts` together.
 
 ## S12. Order confirmation
 

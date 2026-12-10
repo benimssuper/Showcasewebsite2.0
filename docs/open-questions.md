@@ -13,7 +13,7 @@ Nothing else needs an answer before January. The rest of this file can wait.
 |---|---|
 | Filing the company | **Q-08** your own situations (student aid, unemployment support, other job, age) · **Q-26** aktiebolag after all? The facts changed: the 25,000 kr is not locked · **Q-05 and Q-28** what WSM stands for and the name to file |
 | The five clauses signed before filing | **Q-06** money in · **Q-20** who decides when you disagree |
-| The one-page site (it prints these) | **Q-11** the phone number and whose name it is in · **Q-43** whose address is shown · **Q-25** 14 days counted from launch · **Q-53** customers get the site if WSM stops |
+| The one-page site (it prints these) | **Q-11** the phone number and whose name it is in · **Q-43** whose address is shown · **Q-25** 14 days counted from launch · **Q-53** customers get the site if WSM stops · **Q-14** the falling buy-out · **Q-54** one more call after "not now" |
 | The pilot calls | **Q-02** who is Sales lead · **Q-03** what the lead list is and where it came from · **Q-24** pilot before the company exists |
 
 ## Company, money and the lead list
@@ -103,4 +103,4 @@ Nothing else needs an answer before January. The rest of this file can wait.
 | Q-51 | D-38 says WSM's own site is in Swedish and English. Can the English version wait until after the checkpoint? | A 13-page site in two languages before the first sale is a large part of the build work (red-team review) | Yes: Swedish only until 9 April |
 | Q-52 | From February, do you raise the weekly number above 31 by adding Haninge leads (D-51), with two call blocks every working day for both of you? | About 400 approaches by 9 April is too few to read a close rate of 1.5–3 %, and the finance model shows unused hours in months 1–3 | Yes, towards 45–60 a week when delivery hours allow |
 | Q-53 | If WSM stops offering the service, do plan A and B customers get their site and its files at no cost (D-11)? | A new two-person firm will be asked what happens if it closes; today the honest answer for plans A and B is "you lose the site" | Yes |
-
+| Q-54 | D-43 lets you try once more, six months after an owner says "not now". The site now says so in "Har vi ringt er?". Keep that second attempt, or drop it and promise that you stop for good? | The site states the contact cap word for word. Before this change it said "Sedan slutar vi" (then we stop), which a reader takes as final, while D-43 allows a later call | Keep it, as D-43 says, and keep saying it on the site |
