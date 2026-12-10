@@ -153,7 +153,7 @@ _Checked December 2026 from search extracts of the sources named; direct page lo
 
 ## Addendum, 10 December 2026: four follow-up questions
 
-_Asked by the red-team review of the working documents. The main session ran 8 web searches on 10 December 2026; an independent check followed (see the verification log at the end). Read from search extracts, as everything else in this report. Research, not legal or tax advice._
+_Asked by the red-team review of the working documents. The main session ran 8 web searches on 10 December 2026. No independent fact-check has followed yet; it is the first item of research run 3. Read from search extracts, as everything else in this report. Research, not legal or tax advice._
 
 | # | Question | Short answer | Law and section | Source | Conf. | What it means for WSM |
 |---|---|---|---|---|---|---|

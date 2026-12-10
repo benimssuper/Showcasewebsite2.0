@@ -1,6 +1,6 @@
 # Verification backlog
 
-_Updated 9 December 2026 after research runs 1 and 2. Nothing on this list has been checked against a source._
+_Updated 10 December 2026 after research runs 1 and 2 and the red-team review. Unless a row's status says otherwise, nothing on this list has been checked against a source._
 
 - **What is here:** every statement marked "(unverified)" in the documents, every gap the reports name, and the points the editors reported, merged.
 - **Priority:** High = a wrong answer could cause legal trouble or a wrong company, price or technical decision in the first month. Medium = settle before the first customer or invoice. Low = small, or already designed around.
@@ -10,10 +10,10 @@ _Updated 9 December 2026 after research runs 1 and 2. Nothing on this list has b
 
 |ID|Open point|Where it appears|Why it matters|Who can answer|Status|
 |---|---|---|---|---|---|
-|V-001|Is a sole trader's spoken yes on a call valid prior consent (*marknadsföringslagen* 19 §) for the e-mail or SMS that follows, and a logged note enough proof?|D-25; playbook §3; scripts S5|Every picture sent|Lawyer; research|Open|
+|V-001|Is a sole trader's spoken yes on a call valid prior consent (*marknadsföringslagen* 19 §) for the e-mail or SMS that follows, and a logged note enough proof?|D-25; playbook §3; scripts S5|Every picture sent|Lawyer; research|Open. Searched 10 December, not found (R13 Q19). Until settled the owner sends the first message (D-25)|
 |V-002|Does the telephone-sales inquiry reporting on 15 January 2027 touch calls to businesses or sole traders?|Plan; playbook §12; R13|Calling is the lawful first touch|Research, after 15 January|Open|
 |V-003|Where does a lawful phone number for a sole trader come from? May the scraped list be kept if its sources cannot be documented? No IMY guidance or directory terms were found|D-26, D-42; Q-03; R11|Whether the list may be used|Research; the founders' record|Open|
-|V-004|Who is bound by a written yes given before the handelsbolag is registered? Does the order-confirmation wording stop anything binding before it?|Company set-up §5; SOP §3|Pilot sales precede registration|Lawyer|Open|
+|V-004|Who is bound by a written yes given before the handelsbolag is registered? Does the order-confirmation wording stop anything binding before it?|Company set-up §5; SOP §3|Pilot sales precede registration|Lawyer|Partly answered: probably the founders personally (R13 Q18, low to medium). No order is taken before registration (D-21). The wording question stays with the lawyer|
 |V-005|Do the seven terms hold as worded in Swedish (start fee owed from approval, no refund after the 14 days)? Does a signed transfer lapse on refund? How is moms on a refund reported?|Scripts S11; terms outline §2, §5|Printed in every offer|Lawyer; accountant|Open|
 |V-006|Is suspending a site for non-payment safe when it rests on the terms alone, and what notice is needed? No statute or case was found|D-10; terms outline clause 6; R13 Q10|A wrongly closed site|Lawyer|Open|
 |V-007|Does a liability cap of fees paid in the last 12 months hold under 36 § *avtalslagen*? Typical caps were not researched|D-47; terms outline clause 15; R10|Everyday protection in a handelsbolag|Lawyer; research|Open|
@@ -22,7 +22,7 @@ _Updated 9 December 2026 after research runs 1 and 2. Nothing on this list has b
 |V-010|Where do Cloudflare, the form e-mail sender and WSM's spreadsheet, CRM and mailbox tools process data? What does a transfer outside the EU/EEA require?|Compliance A7, B11; terms outline clause 14; architecture §7|Every data-processing agreement|Research (vendor terms)|Open|
 |V-011|What must a privacy notice contain (GDPR article 13)? Is saying the source on a call enough for article 14? Is WSM a processor for form data?|Compliance A6, B4; site spec §3|Before the first call and form|Research (IMY); lawyer|Open|
 |V-012|Terms R04 read only in part: Cloudflare's agency agreement ("white label" clause) and general agreement (card data on free services); whether Claude Pro or Max, under consumer terms, may be used for a company's paid work|D-34, D-35; architecture §12|Hosting and the largest fixed cost|Research: read each in full|Open|
-|V-013|May an aktiebolag's 25,000 kr share capital be spent on running costs? Does registering around 30 December create a first financial year of a few days in 2026?|D-29; Q-26; company set-up §5|Company form; extra accounts|Start-up adviser; the e-service|Open|
+|V-013|May an aktiebolag's 25,000 kr share capital be spent on running costs? Does registering around 30 December create a first financial year of a few days in 2026?|D-29; Q-26; company set-up §5|Company form; extra accounts|Start-up adviser; the e-service|Answered in part (R13 Q16, Q17, medium; no independent fact-check yet): the capital may be spent, with duties once equity is under half of it; the first financial year may run to 31 December 2027. Confirm in the e-service when filing|
 |V-014|CSN's 2027 income limit and its treatment of an HB partner's untaken profit; Arbetsförmedlingen and a-kassa rules (not re-checked); side-job limits for an employed founder|Company set-up §2; Q-08; R10 §6|Registering first can forfeit support|Each authority, in writing|Open|
 |V-015|The 3 % close rate and 4 % monthly cancellations have no source. Also unknown: how many owners answer an unknown mobile, whether caller-ID apps label it a seller, how owners react to an unrequested design|D-05; finance model; risks|The plan's income|Only WSM's own first approaches|Open|
 |V-016|Does Tyresö hold about 630 reachable prospects (four assumed rates) or nearer 200 (one vendor's check of 460 businesses)?|D-01, D-51; R14|When Haninge is needed|WSM's own list count|Open|

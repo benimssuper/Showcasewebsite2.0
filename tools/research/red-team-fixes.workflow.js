@@ -1,9 +1,9 @@
 export const meta = {
   name: 'wsm-red-team-fixes',
-  description: 'Apply the 10 December red-team rulings to the WSM working documents and the finance model, re-check four legal facts, then verify Swedish and that every finding is closed',
+  description: 'Apply the 10 December red-team rulings to the WSM working documents: three editors, then one checker',
   phases: [
-    { title: 'Edit', detail: '7 editors apply the rulings to their files; 1 sceptic re-checks R13 Q16-Q19 (hard cap 20 searches)' },
-    { title: 'Verify', detail: 'Swedish language review, then a closure and consistency audit of all 38 findings' },
+    { title: 'Edit', detail: '3 editors: sales texts; delivery and tech; company, terms and risks' },
+    { title: 'Verify', detail: '1 checker: Swedish, consistency with the decisions, every finding closed' },
   ],
 }
 
@@ -81,7 +81,7 @@ WHAT TO DO
 const PLAYBOOK = `
 YOUR FILES: ${ROOT}/docs/sales/outbound-playbook.md - at most 4,500 words; and CREATE ${ROOT}/tools/pipeline-template.csv (one header row only, comma-separated, no data rows: the columns of the pipeline sheet including company form, where and when it was checked, source of the phone number, lead score, experiment arm, date of each call attempt, outcome code, next action and date, the owner's own words, do-not-contact flag).
 YOUR FINDINGS: RT-01, RT-03, RT-08, RT-10, RT-11, RT-13, RT-14, RT-15, RT-20, RT-21, RT-27, RT-28, RT-29, RT-30, RT-33, RT-35, RT-37.
-READ ALSO: ${ROOT}/docs/sales/scripts-sv.md, which a colleague finished just before you started. It is the only home of Swedish texts: link to its script numbers, do not copy its texts. ${ROOT}/docs/glossary.md for the definitions of approach, call attempt, level 0, paying customer.
+READ ALSO: ${ROOT}/docs/sales/scripts-sv.md, which you have just finished. It is the only home of Swedish texts: link to its script numbers, do not copy its texts. ${ROOT}/docs/glossary.md for the definitions of approach, call attempt, level 0, paying customer.
 
 WHAT TO DO
 - Pilot (RT-01, RT-13, RT-27): 15-18 December; 30 reached owners, about 90 call attempts; companies only (AB, HB), each number re-read on the business's own page the day before and that recorded as the source; conditions before the first call = the minimal one-page site, 60 tagged leads, the call cards rehearsed; no offer, order or invoice; an owner who wants to buy gets the holding message and a meeting in the week of 11 January. No outreach contact 23 December - 8 January.
@@ -99,7 +99,7 @@ WHAT TO DO
 const SOP = `
 YOUR FILE: ${ROOT}/docs/operations/delivery-sop.md - at most 5,000 words.
 YOUR FINDINGS: RT-17, RT-22, RT-23, RT-24, RT-26, RT-33, RT-35, RT-36.
-READ ALSO: ${SP}/architecture-before.md, section 6 (a snapshot of the architecture document's launch checklist taken before a colleague edits it): your launch checklist must hold the UNION of that list and your own.
+READ ALSO, BEFORE YOU EDIT ANYTHING: section 6 of ${ROOT}/docs/tech/architecture.md (its launch checklist): the launch checklist in the delivery SOP must hold the UNION of that list and its own. Do the SOP first, then architecture.md.
 
 WHAT TO DO
 - Yes-to-money (RT-22): add each missing step as a row with an owner and a day-number relative to the yes (not a calendar date): buyer check before work starts (the firm exists and is active; the person may order - same look-up as the playbook's company-form check); the domain (choose, confirm with the customer, register in the customer's name; who pays, D-14; mark what is still open); a "ready to invoice" gate (organisation number, F-skatt, moms number, bank account, invoicing program, template with every required field); ONE first invoice on plan A carrying the start fee and the first month (D-09); the launch call booked when the invoice is sent (the customer or their login is needed at the DNS host); an approved but unpaid first invoice: private link removed and the order closed 30 days after the invoice date (D-09); a credit note when a 14-day refund is paid (the bookkeeping detail is unverified); the open offer: the next call is agreed in the meeting and written into the offer (D-43). Owners follow D-32 as revised: the Tech lead sends invoices and checks payments.
@@ -193,38 +193,7 @@ WHAT TO DO - risks.md
 - Clause references to the partnership outline: it is clause 6, not "6a".
 `
 
-const FACTCHECK = `
-You are an independent, sceptical fact-checker for WSM, a two-person start-up in Tyreso, Sweden, that is about to register a company. Today the main session answered four follow-up questions from search extracts and wrote them into ${ROOT}/docs/research/13-sweden-verified-facts.md under "Addendum, 10 December 2026" (Q16-Q19). Decisions now rest on them. Your job is to check them independently.
-
-METHOD
-1. Do NOT read the addendum first. For each question below, search for the authority's own page or the law text first (bolagsverket.se, verksamt.se, skatteverket.se, riksdagen.se, konsumentverket.se, imy.se, lagen.nu for law text), then reputable secondary sources. Write down your own answer with sources and a confidence (HIGH = authority page or law text read in an extract; MEDIUM = reputable secondary source; LOW = single or weak source).
-2. Only then read the addendum and compare. Where it is wrong or overstated, correct it in place (Edit tool). Where you confirm it, raise or keep the confidence and add your source.
-3. HARD CAP: at most 20 WebSearch calls in total, counted by you. Stop at 20 even if a question is open. Direct page fetching is blocked in this environment; work from search extracts and say so. Never write an answer from memory as if it were checked: if the searches do not answer a question, write "not found".
-
-QUESTIONS, in priority order
-Q16. May a Swedish aktiebolag's 25,000 kr share capital be spent on running costs after registration? What exactly happens when equity falls below half the registered share capital (aktiebolagslagen 25 kap. 13-18 §§): who must do what, and when does personal liability arise?
-Q17. May a handelsbolag with natural persons as partners, whose bookkeeping duty starts in December 2026 or January 2027, have a first financial year that ends on 31 December 2027 (bokforingslagen 3 kap. 1 and 3 §§)? Is anything different for tax (the partners' own returns)?
-Q19. Under marknadsforingslagen 19 §, is a sole trader's spoken yes on a phone call valid prior consent for an e-mail or SMS that follows, and who has to prove the consent? Look for Konsumentverket guidance, the preparatory works (prop. 2003/04:43) and court practice.
-Q18. Who is bound by an order taken in the name of a handelsbolag before it is registered?
-EXTRA, only if searches remain: how a Google Business Profile is claimed, verified and shared with an outside manager, and how long verification takes (Google's own help pages). This is row V-019 in the backlog.
-
-WRITE
-- In ${ROOT}/docs/research/13-sweden-verified-facts.md: correct the addendum rows in place where needed, and add directly under the addendum table a short "Verification log, 10 December 2026" - one line per question: confirmed / corrected / not found, your sources (full URLs exactly as the search results gave them - never construct a URL), the number of searches you ran.
-- In ${ROOT}/docs/research/verification-backlog.md: update the Status cell of rows V-001, V-004, V-013 and (if you reached it) V-019 to say what is now known and what is still open, citing R13 Q16-Q19. Keep the table format of that file exactly (pipes without spaces). Do not exceed 2,600 words in that file.
-- Edit no other file. No git commands.
-
-RETURN the structured result: one finding per question (file = the R13 path; severity high if the addendum was wrong on a point a decision rests on, medium if overstated, low if confirmed; fix_applied; detail with your answer, confidence and sources), and a summary that states plainly, for the founders, what is now safe to rely on and what is not.
-`
-
-const SWEDISH = `
-You are a native-level Swedish editor with experience of business-to-business sales texts for small local firms. Colleagues have just edited the Swedish scripts of WSM (two founders in Tyreso who sell done-for-you websites by phone, e-mail and visits) to apply a review. Check every Swedish text that was added or changed today, and fix it in place.
-
-READ
-- ${FINDINGS} - skim; the RULING lines say what was meant to change.
-- ${ROOT}/docs/decisions.md rows D-18, D-21, D-24, D-25, D-40, D-41, D-43 and ${ROOT}/docs/business/offer-and-pricing.md (the seven terms in English, the canonical phone wording of the price, the founding-customer price).
-- ${ROOT}/docs/sales/scripts-sv.md in full. Then the Swedish lines in: docs/sales/outbound-playbook.md, docs/tech/showcase-site-spec.md, docs/tech/architecture.md, docs/company/compliance-checklist.md, docs/company/company-setup-sweden.md, docs/company/customer-terms-outline.md, docs/operations/delivery-sop.md.
-
-CHECK AND FIX
+const SWEDISH_CHECKS = `
 1. Idiom: natural spoken Swedish for the call cards (read them aloud in your head: a 20-something founder calling a 50-year-old plumber), natural written Swedish for letters and e-mails. No anglicisms, no translated English word order, correct å, ä, ö. "Du" to the person, "ni/er" about the business.
 2. The three call cards: at most about 45 words before the owner can speak; the first two sentences contain full name, WSM, Tyresö and "det här är ett säljsamtal"; no invitation to hang up; no "listan".
 3. Honesty rules: no "referenskund", "utvald", "gratis", "kampanj", no deadline pressure, no promise about Google rankings, no claim that anything is required by law, no claim that a proposal exists when it has not been made, no statement about the company's registration that is not true on the day it is said (two variants: before and after the filing).
@@ -233,13 +202,10 @@ CHECK AND FIX
 6. Each Swedish text has a short English gloss in italics that matches it after your edits.
 7. The same Swedish text must not exist in two files: scripts-sv.md is the home. Where another file carries a copy, replace the copy with a link to the script number - unless it is a UI text of the website (those live in showcase-site-spec.md).
 8. Word budgets after your edits (wc -w): scripts-sv.md 5,500; outbound-playbook.md 4,500; showcase-site-spec.md 3,500; architecture.md 4,500; compliance-checklist.md 3,000; company-setup-sweden.md 3,500; customer-terms-outline.md 4,000; delivery-sop.md 5,000. If your edits push a file over, cut English explanation in that file, not Swedish scripts.
-
-Do not edit decisions.md, plan.md, offer-and-pricing.md, open-questions.md, progress.md, CLAUDE.md or the research reports. NO WEB SEARCH. No git commands.
-RETURN the structured result: one finding per problem (file, severity, issue, fix_applied, detail with the before and after wording for the important ones) and a summary of at most 250 words, including anything a founder must decide.
 `
 
 const CLOSURE = `
-You are the final auditor for WSM's documentation set (two founders in Tyreso, Sweden; done-for-you websites sold by outbound contact). A red-team review found 38 gaps; the main session ruled on each; editors have applied the rulings; a Swedish editor has gone over the Swedish. You check that the job is actually done, fix what is small, and report what is not.
+You are the final auditor for WSM's documentation set (two founders in Tyreso, Sweden; done-for-you websites sold by outbound contact). A red-team review found 38 gaps; the main session ruled on each; three editors have applied the rulings. You check that the job is actually done, fix what is small, and report what is not.
 
 READ
 - ${FINDINGS} - all 38 findings with their RULINGS.
@@ -277,32 +243,23 @@ RETURN the structured result: closure = one entry per finding RT-01 ... RT-38 (s
 `
 
 phase('Edit')
-const sales = async () => {
-  const a = await agent(`${COMMON}\n${SCRIPTS}`, { label: 'edit:scripts', phase: 'Edit', schema: EDIT_SCHEMA })
-  const b = await agent(`${COMMON}\n${PLAYBOOK}`, { label: 'edit:playbook', phase: 'Edit', schema: EDIT_SCHEMA })
-  return [a ? { ...a, key: 'scripts' } : null, b ? { ...b, key: 'playbook' } : null]
-}
 const edited = (await parallel([
-  sales,
-  () => agent(`${COMMON}\n${SOP}`, { label: 'edit:delivery-sop', phase: 'Edit', schema: EDIT_SCHEMA }).then(x => x ? [{ ...x, key: 'delivery-sop' }] : [null]),
-  () => agent(`${COMMON}\n${FINANCE}`, { label: 'edit:finance', phase: 'Edit', schema: EDIT_SCHEMA }).then(x => x ? [{ ...x, key: 'finance' }] : [null]),
-  () => agent(`${COMMON}\n${TECH}`, { label: 'edit:tech', phase: 'Edit', schema: EDIT_SCHEMA }).then(x => x ? [{ ...x, key: 'tech' }] : [null]),
-  () => agent(`${COMMON}\n${COMPANY}`, { label: 'edit:company', phase: 'Edit', schema: EDIT_SCHEMA }).then(x => x ? [{ ...x, key: 'company' }] : [null]),
-  () => agent(`${COMMON}\n${TERMS}`, { label: 'edit:terms-risks', phase: 'Edit', schema: EDIT_SCHEMA }).then(x => x ? [{ ...x, key: 'terms-risks' }] : [null]),
-  () => agent(FACTCHECK, { label: 'factcheck:r13-q16-q19', phase: 'Edit', schema: REVIEW_SCHEMA }).then(x => x ? [{ ...x, key: 'factcheck' }] : [null]),
-])).flat().filter(Boolean)
+  () => agent(`${COMMON}\nYOU HAVE TWO TASKS. Do them in this order.\n\nTASK 1\n${SCRIPTS}\n\nTASK 2 (after task 1 is finished)\n${PLAYBOOK}`, { label: 'edit:sales', phase: 'Edit', schema: EDIT_SCHEMA }).then(x => x ? { ...x, key: 'sales' } : null),
+  () => agent(`${COMMON}\nYOU HAVE TWO TASKS. Do them in this order.\n\nTASK 1\n${SOP}\n\nTASK 2 (after task 1 is finished)\n${TECH}`, { label: 'edit:delivery-tech', phase: 'Edit', schema: EDIT_SCHEMA }).then(x => x ? { ...x, key: 'delivery-tech' } : null),
+  () => agent(`${COMMON}\nYOU HAVE TWO TASKS. Do them in this order.\n\nTASK 1\n${COMPANY}\n\nTASK 2 (after task 1 is finished)\n${TERMS}`, { label: 'edit:company-terms-risks', phase: 'Edit', schema: EDIT_SCHEMA }).then(x => x ? { ...x, key: 'company-terms-risks' } : null),
+])).filter(Boolean)
 
-const editors = edited.filter(x => x.key !== 'factcheck')
-const factcheck = edited.find(x => x.key === 'factcheck') || null
-log(`Edited: ${editors.map(x => x.key).join(', ')}`)
-const over = editors.flatMap(x => x.files || []).filter(f => !f.within_budget)
+log(`Edited: ${edited.map(x => x.key).join(', ')}`)
+const over = edited.flatMap(x => x.files || []).filter(f => !f.within_budget)
 if (over.length) log(`OVER BUDGET after editing: ${over.map(f => `${f.path} (${f.words})`).join(', ')}`)
-const notClosed = editors.flatMap(x => (x.not_closed || []).map(n => `${x.key}: ${n.finding} - ${n.why}`))
-const conflicts = editors.flatMap(x => (x.conflicts_found || []).map(c => `${x.key}: ${c}`))
+const notClosed = edited.flatMap(x => (x.not_closed || []).map(n => `${x.key}: ${n.finding} - ${n.why}`))
+const conflicts = edited.flatMap(x => (x.conflicts_found || []).map(c => `${x.key}: ${c}`))
 
 phase('Verify')
-const swedish = await agent(SWEDISH, { label: 'verify:swedish', phase: 'Verify', schema: REVIEW_SCHEMA })
-const closure = await agent(`${CLOSURE}
+const check = await agent(`${CLOSURE}
+
+PART 4 - SWEDISH. You are also the Swedish editor for this pass (native-level, business-to-business sales texts for small local firms). Apply this to every Swedish text added or changed today, and fix in place:
+${SWEDISH_CHECKS}
 
 WHAT THE EDITORS REPORTED AS NOT CLOSED:
 ${notClosed.length ? notClosed.map(x => `- ${x}`).join('\n') : '- nothing'}
@@ -310,12 +267,9 @@ ${notClosed.length ? notClosed.map(x => `- ${x}`).join('\n') : '- nothing'}
 CONFLICTS THE EDITORS REPORTED IN THE CORE DOCUMENTS:
 ${conflicts.length ? conflicts.map(x => `- ${x}`).join('\n') : '- none'}
 
-WHAT THE FACT-CHECKER CONCLUDED ABOUT R13 Q16-Q19:
-${factcheck ? factcheck.summary : 'The fact-check agent did not return a result.'}`, { label: 'verify:closure', phase: 'Verify', schema: REVIEW_SCHEMA })
+NOTE: the finance model (tools/finance_model.py and docs/business/finance-model.md) was changed by the main session today, not by an editor: check it as Part 3 says. The four facts in R13 Q16-Q19 were searched by the main session and have had no independent fact-check; do not re-check them.`, { label: 'verify:closure-and-swedish', phase: 'Verify', schema: REVIEW_SCHEMA })
 
 return {
-  editors: editors.map(x => ({ key: x.key, files: x.files, closed: (x.closed || []).length, not_closed: x.not_closed, conflicts_found: x.conflicts_found })),
-  factcheck,
-  swedish,
-  closure,
+  editors: edited.map(x => ({ key: x.key, files: x.files, closed: (x.closed || []).length, not_closed: x.not_closed, conflicts_found: x.conflicts_found })),
+  check,
 }

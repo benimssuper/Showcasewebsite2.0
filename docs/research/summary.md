@@ -72,7 +72,10 @@ before relying on it in a contract. Nothing here is legal or tax advice._
 | Finding | Source |
 |---|---|
 | A handelsbolag costs about 1,800 kr to register plus 250 kr for the beneficial-owner filing. An aktiebolag costs about 2,400 kr plus 250 kr and needs 25,000 kr in share capital. | R13 Q4, Q5 |
-| Bolagsverket takes about 12 working days for a new enterprise; F-skatt takes another 2–6 weeks; a bank account at a large bank a further 5–15 banking days. Filed by 11 December, the first invoice is realistically late January or February 2027. | R13 Q4; R06 §3, not fact-checked |
+| An aktiebolag's share capital is not locked: it may be spent in the business. When equity falls below half of it (12,500 kr at the minimum) the board must at once draw up a control balance sheet and can become personally liable if it does not. Searched on 10 December; not yet independently fact-checked. | R13 Q16 |
+| A handelsbolag's first financial year may run up to 18 months, so one started in December 2026 or January 2027 can close its first accounts on 31 December 2027. | R13 Q17 |
+| An order taken before the handelsbolag is registered probably binds the founders personally (low to medium confidence). | R13 Q18 |
+| Bolagsverket takes about 12 working days for a new enterprise, longer around year-end; F-skatt takes another 2–6 weeks; a bank account comes after that (one comparison site says 5–15 banking days). Filed by 16 December, the organisation number arrives around 8 January or later and the first invoice is realistically February 2027. | R13 Q4; R06 §3 (not fact-checked) |
 | A handelsbolag does not exist until it is registered and cannot invoice before. An invoicing company can bridge the gap for about 4–6 % of the invoice. | R13 Q8 |
 | Both partners in a handelsbolag are liable for all its debts without limit; a creditor can claim everything from one of them. | R13 Q4 |
 | The handelsbolag pays no income tax. Each partner is taxed on half the profit, with 28.97 % social fees in 2026, whether or not the money is taken out. | R13 Q7 |

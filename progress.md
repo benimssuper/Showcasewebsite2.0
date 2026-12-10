@@ -2,20 +2,17 @@
 
 _Updated at the end of every working session and every Friday. Newest entries first in the log._
 
-## Where things stand (9 December 2026)
+## Where things stand (10 December 2026)
 
 | Area | Status |
 |---|---|
 | Founder interview | **Done** — 32 questions in eight rounds, recorded as 27 answers ([record](docs/founder-interview.md)) |
-| Decisions | **v1.2** — 51 decisions: 15 decided by the founders, 32 proposed, 4 partly proposed ([log](docs/decisions.md)) |
-| Research | **13 reports done.** Fact-checked: R08–R14. Not yet fact-checked: R01–R04, R06, R07. One-page [summary](docs/research/summary.md); [index](docs/research/README.md) |
-| Offer and price list | **v1.2** — same prices; the reasoning was corrected after the fact-check: the prices are mid-market and matched by competitors, not a gap ([offer](docs/business/offer-and-pricing.md)) |
-| Finance model | **v1.1** — all inputs are assumptions; Base is the target, Low is what to plan personal money on ([model](docs/business/finance-model.md)) |
-| Sales playbook and Swedish scripts | **Draft v3** — rebuilt on the checked outreach rules (R11, R13), with research run 2 applied |
-| Company set-up, partnership agreement outline | **Draft v3** — on checked fees, lead times and tax facts (R10, R13) |
-| Customer terms outline, compliance checklist | **Draft v3** — still needs a lawyer or adviser to read it |
-| Tech architecture, website spec | **Draft v3** — platform figures come from R04, which is not yet fact-checked |
-| Delivery procedure, risk register | **Draft v3** |
+| Decisions | **v1.3** — 51 decisions: 15 decided by the founders, 32 proposed, 4 partly proposed ([log](docs/decisions.md)). 18 proposals were revised on 10 December after the red-team review; no founder decision changed |
+| Open questions | 53, of which **ten block the filing and the pilot** — listed first in [open questions](docs/open-questions.md) |
+| Research | **13 reports done.** Fact-checked: R08–R14. Not yet fact-checked: R01–R04, R06, R07, and the four follow-up answers R13 Q16–Q19. One-page [summary](docs/research/summary.md); [index](docs/research/README.md); [what is still unverified](docs/research/verification-backlog.md) |
+| Offer and price list | **v1.3** — same prices. New: the 14 days count from launch, a plain founding price, the buy-out formula fixed, the phone wording gives the real prices ([offer](docs/business/offer-and-pricing.md)) |
+| Finance model | **v1.2** — now with a cash table from December to June and hours spent ([model](docs/business/finance-model.md)) |
+| Working documents (playbook, scripts, company set-up, agreement outline, terms outline, compliance, architecture, site spec, delivery procedure, risks) | **v4** — cut to their word budgets, reviewed four ways, then corrected after the red-team review |
 | Company | Not registered. First name screen done: a welding firm is already registered as WSM AB ([name check](docs/company/name-check-wsm.md)) |
 | Code | None yet |
 | Customers | 0 approaches · 0 meetings · 0 customers |
@@ -24,43 +21,46 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 
 | What | Blocked by | Unblocks when |
 |---|---|---|
-| First invoice | The company does not exist until registered: about 12 working days at Bolagsverket, then 2–6 weeks for F-skatt (R13 Q4) | Late January or February 2027, if the handelsbolag is filed by 11 December |
-| Company registration | The founders' answers to Q-08 (personal situations) and Q-26 to Q-28 | The founders answer; then file the same day |
+| Company registration | The founders' answers to Q-08 (personal situations), Q-26 (company form, on the new facts) and Q-28 (the name to register) | The founders answer; then file the same day |
+| Written offers and orders | The company does not exist; the Swedish customer terms are not written or read by an adviser (D-21, D-47) | Organisation number (about 12 working days after filing, longer around year-end) and the terms read |
+| First invoice | F-skatt and the moms number, 2–6 weeks after the organisation number (R13 Q4) | Realistically February 2027 |
+| Written messages to sole traders | Whether a spoken yes counts as consent was not found (V-001) | A lawyer or Konsumentverket's guidance; until then the owner writes first (D-25) |
 
 ## Next actions
 
+Dates are in [`plan.md`](plan.md).
+
 **Founders**
 
-1. Read [`docs/decisions.md`](docs/decisions.md); confirm or change the proposals — especially D-40 to D-49, which are new.
-2. Answer Q-01 to Q-08, Q-24 to Q-30 and Q-36 to Q-50 in [`docs/open-questions.md`](docs/open-questions.md).
-   The ones that block everything else: Q-08 (personal situations), Q-26 (company form, once more), Q-28 (the name to register), Q-36 (what the checkpoint counts).
-3. Each of you: check whether student aid, unemployment support, another job or your age affects starting a company (Q-08) — **before** filing anything.
-4. Check that "WSM" is free as a company name, a .se domain and a trademark, and is not close to a name on Svensk Handel's warning list.
-5. Sign the partnership agreement ([outline](docs/company/founder-agreement-outline.md)), then file the handelsbolag with F-skatt and moms registration — by 11 December if the first invoice is to go out in late January.
-6. Document the lead list, tag each lead with company form and source, and move it out of any git repository.
+1. Answer the ten questions at the top of [`docs/open-questions.md`](docs/open-questions.md).
+2. Each of you: check whether student aid, unemployment support, another job or your age affects starting a company (Q-08) — **before** filing anything.
+3. Finish the name check by hand and choose the name to register.
+4. Sign the five clauses of the partnership agreement that cannot wait; file the handelsbolag with F-skatt and moms registration.
+5. Document the lead list; pick and tag 60 companies for the pilot; rehearse the call cards.
+6. Pilot calls: 30 reached owners, companies only, no offer or order.
 
 **Claude (next sessions)**
 
-1. Research run 3: fact-check R03, R04, R06 and R07; the researchable gaps listed in the [research index](docs/research/README.md).
-2. Help the founders turn the first 30 pilot calls into numbers (answer rate, conversations, objections word for word).
-3. After 15 January 2027: check what the telephone-sales inquiry proposed and whether it touches calls to businesses.
-4. Start milestone M0 with the Tech lead: repository skeleton and WSM's one-page site.
+1. With the Tech lead: the minimal one-page site that must be live before the first pilot call.
+2. Draft the working papers that only exist as outlines: Swedish customer terms and data-processing appendix, the legitimate-interest assessment, the privacy notice.
+3. Research run 3: the four High rows the backlog marks for the pilot, an independent check of R13 Q16–Q19, then the fact-check of R01–R04, R06 and R07.
+4. Turn the pilot calls into numbers with the founders.
+5. After 15 January 2027: check what the telephone-sales inquiry proposed.
 
 ## Weekly numbers
 
-Fill in every Friday from the pipeline spreadsheet. Month 1 starts Monday 11 January 2027.
+Fill in every Friday from the pipeline sheet ([template](tools/pipeline-template.csv)). Month 1 starts Monday 11 January 2027.
 
-| Week starting | Approaches | Replies | Meetings | Offers sent | New customers | Live sites | Monthly recurring (kr) | Cancellations | Hours per customer won | Notes |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 14 Dec 2026 (pilot) | | | | | | | | | | |
-| 21 Dec 2026 (pilot) | | | | | | | | | | |
-| 11 Jan 2027 | | | | | | | | | | |
-| 18 Jan 2027 | | | | | | | | | | |
-| 25 Jan 2027 | | | | | | | | | | |
-| 1 Feb 2027 | | | | | | | | | | |
+| Week starting | Call attempts | Approaches | Yes to send | Meetings | Offers sent | Customers signed | Customers paid | Live sites | Monthly recurring (kr) | Cancellations | Hours per customer won | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 14 Dec 2026 (pilot) | | | | | | | | | | | | |
+| 11 Jan 2027 | | | | | | | | | | | | |
+| 18 Jan 2027 | | | | | | | | | | | | |
+| 25 Jan 2027 | | | | | | | | | | | | |
+| 1 Feb 2027 | | | | | | | | | | | | |
 
-Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 7 February / 7 March /
-9 April 2027.
+Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 5 February / 5 March /
+9 April 2027; at least 5 paid by 9 April.
 
 ## Assumptions still to be replaced by real numbers
 
@@ -75,6 +75,43 @@ Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 7 F
 | Fixed costs per month | 3,000 kr | | |
 
 ## Log
+
+### 10 December 2026 — session 1, final part: budgets, reviews, red team
+
+- The ten working documents were rewritten to hard word budgets (from about 150,000 words in total
+  to about 40,000) and reviewed four ways: consistency, Swedish language, unverified claims, red
+  team. The first three fixed what they found. The
+  [verification backlog](docs/research/verification-backlog.md) now exists: 47 open rows, 20 of
+  them High.
+- **The red-team review found 38 gaps, nine of them serious.** Its verdict: the documents are honest
+  about what is unknown, but did not yet make two first-time sellers able to call, and the plan was
+  tighter than it admitted. Every finding has a ruling in
+  [`tools/research/red-team-2026-12-10-findings.md`](tools/research/red-team-2026-12-10-findings.md).
+- What changed because of it (all proposals; no founder decision was changed):
+  - **No offer or order in the pilot.** An order taken before the company exists would probably
+    bind the founders personally, on terms nobody has checked (D-21, R13 Q18).
+  - **Phase 0 was cut from about 35 tasks to three blocks:** decide and file; the least that must
+    exist before a call; pilot calls on 15–18 December to companies only. No outreach contact from
+    23 December to 8 January.
+  - **The company form question was reopened with checked facts:** an aktiebolag's 25,000 kr is not
+    locked, but duties start once half of it is used up (R13 Q16); a handelsbolag's first financial
+    year may run to 31 December 2027 (R13 Q17). Filing target moved to 16 December at the latest.
+  - **The checkpoint counts paid invoices,** as the founders' own word "paying" says, and five by
+    9 April is far from certain even at the guessed 3 % (D-06).
+  - The 14 days now count from launch (D-40); the founding price is a plain price with nothing
+    asked in return (D-18); the buy-out formula no longer takes the founding discount back (D-12);
+    customers get their site if WSM stops (D-11); a hard cap on call attempts and a definition of a
+    "no" (D-43); the experiment stays off the best leads (D-44); nothing is built ahead of a sale
+    beyond one kit (D-35); written terms go out with the offer (D-47).
+  - The finance model no longer says cash is not a problem: the cash table shows a low point of
+    about 6,000–7,000 kr below zero on the cheapest tools and 17,000–20,000 kr on the full cost
+    level, before insurance.
+- The scripts gained three complete call cards, six missing objection replies, a holding message
+  for the pilot, a letter for sole traders and a separate review request; the playbook gained a
+  funnel table, outcome codes and a daily call rhythm; the delivery procedure gained the missing
+  steps between a yes and money in the bank and now holds the only launch checklist.
+- Not done, and next: the minimal one-page site; the Swedish customer terms, data-processing
+  appendix, legitimate-interest assessment and privacy notice; research run 3.
 
 ### 9 December 2026 — session 1, continued: research run 1 and reconciliation
 

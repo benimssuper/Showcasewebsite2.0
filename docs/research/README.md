@@ -22,7 +22,7 @@ questions that matter in the first weeks are answered in
 | R10 | [Sweden: company forms, tax, contracts, compliance](10-sweden-company-tax-and-legal.md) | Sweden | **Done and fact-checked** (see its Verification log) |
 | R11 | [Sweden: outreach rules, reputation, payments](11-sweden-outreach-rules-reputation-and-payments.md) | Sweden | **Done and fact-checked** |
 | R12 | [The demo-first outbound model](12-outbound-demo-first-model.md) | Sweden + general | **Done and fact-checked** |
-| R13 | [Sweden: fifteen legal and tax facts, checked](13-sweden-verified-facts.md) | Sweden | **Done** — written by the fact-checker from the authorities' own pages |
+| R13 | [Sweden: fifteen legal and tax facts, checked](13-sweden-verified-facts.md) | Sweden | **Done** — written by the fact-checker from the authorities' own pages. An addendum of 10 December adds four follow-up questions (Q16–Q19) searched by the main session; these have not been independently fact-checked |
 | R14 | [The local market: Tyresö and its neighbours](14-local-market-tyreso.md) | Local | **Done and fact-checked** |
 
 Everything in the other documents that is still marked "(unverified)" is collected in the

@@ -1,6 +1,6 @@
 # Finance model — first 12 months
 
-_Version 1.1, 9 December 2026 (after research runs 1 and 2). SEK excluding moms. "Profit" means what is left for the two founders
+_Version 1.2, 10 December 2026 (after research runs 1 and 2 and the red-team review). SEK excluding moms. "Profit" means what is left for the two founders
 **before** their own social fees and income tax._
 
 The tables below are printed by [`tools/finance_model.py`](../../tools/finance_model.py). To test a
@@ -19,13 +19,20 @@ paste the output over the generated section of this document.
 3. **The close rate decides everything.** At 3 % (one customer per 33 personalised approaches),
    4 customers a month needs about 31 approaches a week and uses roughly half of both founders'
    working time. At 1 % the same result is out of reach for two people.
-4. **Cash is not the problem; time is.** Because plan A and plan C bring money in at the start, even
-   the Low scenario stays near break-even on cash. What the Low scenario does not do is pay two
-   people.
+4. **Cash runs out before the first customer pays unless costs are kept lean.** The 12-month
+   tables start in January and book a start fee the month a customer signs. In reality money goes
+   out from December and no invoice can be sent before F-skatt arrives, so the first cash comes in
+   March. The cash table shows the lowest point: about 6,000–7,000 kr below zero in February on the
+   cheapest tools, and 17,000–20,000 kr below zero on the full cost level — before insurance and
+   any paid legal check. The founders have 5,000–25,000 kr (D-33). On the Low scenario with full
+   costs the account is still below zero at the end of June.
 5. **Plan B with no binding is the weak spot.** A plan B customer who leaves after 3 months has paid
    2,985 kr for about 32 hours of founder time — about 80 kr an hour after variable costs.
-6. **The 3-month checkpoint (D-06) lines up with the scenarios:** Base has 6 signed customers after
-   month 3, Low has 2. Fewer than 5 means the business is on the Low track.
+6. **The 3-month checkpoint (D-06) is harder than the scenarios make it look.** Base has 6 signed
+   customers after month 3, Low has 2. But the checkpoint counts paying customers — first invoice
+   paid by 9 April (working default, Q-36) — and only approaches made up to about 5 March can get
+   that far: about 250 of them. At the guessed 3 % that is seven or eight customers; at 2 % it is
+   five. Fewer than 5 means the business is on the Low track.
 7. **Base is a target, not a forecast.** Its two key inputs are guesses that the research could not
    support: nobody publishes a close rate for this way of selling (R12), and the benchmark for
    subscriptions without a binding period is 5–7 % cancellations a month, not 4 % (R02). The
@@ -39,8 +46,9 @@ None of these are measured yet. Each one is replaced by WSM's own number as soon
 | Assumption | Value | Where it comes from | Replace with real data after |
 |---|---|---|---|
 | Close rate (paying customers per personalised approach) | 3 % | Guess. No benchmark exists for this method; the nearest is 2.3 % of cold calls ending in a booked meeting (R12) | 300 approaches |
-| Time per approach (qualify, personalised design, first contact, follow-ups) | 40 minutes | Target, see D-20 | 50 approaches |
-| Delivery time per customer (meeting, content, build, Google profile, launch) | 10 hours | Target | 5 customers |
+| Time per approach (qualify, personalised design, call attempts, follow-ups) | 40 minutes | Target, see D-20. It includes the time spent on leads that were never reached (an approach is a business where the owner was reached or a message delivered) | 50 approaches |
+| Approaches per week | 31 | The weekly target in [`plan.md`](../../plan.md). The hours are spent whether or not anyone buys, so a month without a sale still shows about 90 hours | Every week |
+| Delivery time per customer (meeting, content, build, Google profile, launch) | 10 hours | Target. It will not hold for the first five customers: an untested kit, a first Google profile, a first DNS change (reviewer's estimate 20–30 hours each, unverified) | 5 customers |
 | Support time per live site | 20 minutes/month | R02 planning figure; the included allowance is 60 minutes (D-13) | 10 live sites, 2 months |
 | Plan mix of new customers | A 60 % · B 25 % · C 15 % | Guess; A is the lead offer | 10 customers |
 | Monthly cancellations, plans A and B | 4 % (Low 6 %, High 2.5 %) | Optimistic. R02: 3 % is a reasonable plan after a minimum term, 5–7 % for no-commitment plans, 1.5 % a floor. WSM has no minimum term; the start fee on plan A is the only commitment. See the sensitivity table | 6 months |
@@ -48,10 +56,13 @@ None of these are measured yet. Each one is replaced by WSM's own number as soon
 | One-off cost per new customer | 300 kr | Our own estimate for domain registration and travel; no report prices it | 5 customers |
 | Fixed costs | 3,000 kr/month | R06 (not fact-checked) prices the tools without AI at about 620–1,710 kr a month in month 1; AI subscriptions add about 440–2,200 kr (R04). The two fit inside 3,000 kr only with the cheaper AI plans | First 2 months of real costs |
 | Founder time available | 2 × 140 productive hours/month | 75 % of it counted as available for winning and delivering customers | — |
-| Start-up costs before the first sale | Not in the tables | Registration, agreement, insurance, a possible bank start fee and three months of tools: roughly 8,000–26,000 kr according to the reports' own figures, against a budget of 5,000–25,000 kr. See the start budget in [`plan.md`](../../plan.md) | — |
+| Start-up and running costs in the cash table | Lean: about 4,100 kr one-off, then 420–825 kr a month. Full: about 8,200 kr one-off, then 2,530–2,985 kr a month | The items in the start budget in [`plan.md`](../../plan.md) (R10, R13; R04 and R06, not fact-checked). Insurance is left out: no premium is published (D-46) | First supplier invoices |
+| When money first comes in | March 2027; after that one month from the written yes to the paid first invoice | No invoice before F-skatt and the moms number, late January to late February (R13 Q4); 10 working days to build and 10 days to pay (D-09) | The first invoice |
+| Monthly fees paid a month late | 20 % | D-45 says plan on 15–25 % (R11 §5.4) | 3 months of invoices |
+| Founding-customer price and refunds | First 5 customers at the founding price (D-18); one of them uses the 14 days and is paid back (D-40) | Our own assumption | 5 customers |
 
-What is **not** in the model: moms (it passes through), the founders' own tax and social fees, unpaid
-invoices, income from paid extras (D-15), and care-plan income from plan C customers after their
+What is **not** in the model: moms (it passes through), the founders' own tax and social fees, invoices
+that are never paid, insurance, income from paid extras (D-15), and care-plan income from plan C customers after their
 first year.
 
 ---
@@ -88,30 +99,30 @@ first year.
 
 ### Low scenario (monthly churn 6.0% on plans A and B)
 
-| Month | New | Signed total | Live sites | Start fees + one-off | Recurring | Costs | Profit | Cumulative | Founder hours used |
+| Month | New | Signed total | Live sites | Start fees + one-off | Recurring | Costs | Profit | Cumulative | Founder hours spent |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 0 | 0 | 0.0 | 0 | 0 | 3 000 | -3 000 | -3 000 | 0 of 280 |
-| 2 | 1 | 1 | 1.0 | 4 875 | 606 | 3 340 | 2 141 | -859 | 33 of 280 |
-| 3 | 1 | 2 | 1.9 | 4 875 | 1 175 | 3 378 | 2 672 | 1 813 | 33 of 280 |
-| 4 | 2 | 4 | 3.9 | 9 750 | 2 316 | 3 754 | 8 312 | 10 125 | 66 of 280 |
-| 5 | 2 | 6 | 5.7 | 9 750 | 3 389 | 3 826 | 9 312 | 19 438 | 66 of 280 |
-| 6 | 2 | 8 | 7.4 | 9 750 | 4 397 | 3 895 | 10 252 | 29 690 | 67 of 280 |
-| 7 | 2 | 10 | 9.0 | 9 750 | 5 345 | 3 960 | 11 135 | 40 824 | 67 of 280 |
-| 8 | 2 | 12 | 10.5 | 9 750 | 6 235 | 4 022 | 11 963 | 52 788 | 68 of 280 |
-| 9 | 2 | 14 | 12.0 | 9 750 | 7 073 | 4 081 | 12 742 | 65 529 | 68 of 280 |
-| 10 | 2 | 16 | 13.4 | 9 750 | 7 860 | 4 137 | 13 473 | 79 002 | 69 of 280 |
-| 11 | 2 | 18 | 14.8 | 9 750 | 8 600 | 4 191 | 14 159 | 93 161 | 69 of 280 |
-| 12 | 2 | 20 | 16.0 | 9 750 | 9 295 | 4 242 | 14 804 | 107 965 | 70 of 280 |
+| 1 | 0 | 0 | 0.0 | 0 | 0 | 3 000 | -3 000 | -3 000 | 89 of 280 |
+| 2 | 1 | 1 | 1.0 | 4 875 | 606 | 3 340 | 2 141 | -859 | 100 of 280 |
+| 3 | 1 | 2 | 1.9 | 4 875 | 1 175 | 3 378 | 2 672 | 1 813 | 100 of 280 |
+| 4 | 2 | 4 | 3.9 | 9 750 | 2 316 | 3 754 | 8 312 | 10 125 | 111 of 280 |
+| 5 | 2 | 6 | 5.7 | 9 750 | 3 389 | 3 826 | 9 312 | 19 438 | 111 of 280 |
+| 6 | 2 | 8 | 7.4 | 9 750 | 4 397 | 3 895 | 10 252 | 29 690 | 112 of 280 |
+| 7 | 2 | 10 | 9.0 | 9 750 | 5 345 | 3 960 | 11 135 | 40 824 | 112 of 280 |
+| 8 | 2 | 12 | 10.5 | 9 750 | 6 235 | 4 022 | 11 963 | 52 788 | 113 of 280 |
+| 9 | 2 | 14 | 12.0 | 9 750 | 7 073 | 4 081 | 12 742 | 65 529 | 113 of 280 |
+| 10 | 2 | 16 | 13.4 | 9 750 | 7 860 | 4 137 | 13 473 | 79 002 | 114 of 280 |
+| 11 | 2 | 18 | 14.8 | 9 750 | 8 600 | 4 191 | 14 159 | 93 161 | 114 of 280 |
+| 12 | 2 | 20 | 16.0 | 9 750 | 9 295 | 4 242 | 14 804 | 107 965 | 115 of 280 |
 
 ### Base scenario (monthly churn 4.0% on plans A and B)
 
-| Month | New | Signed total | Live sites | Start fees + one-off | Recurring | Costs | Profit | Cumulative | Founder hours used |
+| Month | New | Signed total | Live sites | Start fees + one-off | Recurring | Costs | Profit | Cumulative | Founder hours spent |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 1 | 1.0 | 4 875 | 606 | 3 340 | 2 141 | 2 141 | 33 of 280 |
-| 2 | 2 | 3 | 3.0 | 9 750 | 1 793 | 3 719 | 7 824 | 9 965 | 65 of 280 |
-| 3 | 3 | 6 | 5.9 | 14 625 | 3 539 | 4 135 | 14 029 | 23 994 | 99 of 280 |
-| 4 | 4 | 10 | 9.7 | 19 500 | 5 820 | 4 587 | 20 733 | 44 727 | 132 of 280 |
-| 5 | 4 | 14 | 13.3 | 19 500 | 8 010 | 4 734 | 22 777 | 67 504 | 133 of 280 |
+| 1 | 1 | 1 | 1.0 | 4 875 | 606 | 3 340 | 2 141 | 2 141 | 100 of 280 |
+| 2 | 2 | 3 | 3.0 | 9 750 | 1 793 | 3 719 | 7 824 | 9 965 | 110 of 280 |
+| 3 | 3 | 6 | 5.9 | 14 625 | 3 539 | 4 135 | 14 029 | 23 994 | 121 of 280 |
+| 4 | 4 | 10 | 9.7 | 19 500 | 5 820 | 4 587 | 20 733 | 44 727 | 133 of 280 |
+| 5 | 4 | 14 | 13.3 | 19 500 | 8 010 | 4 734 | 22 777 | 67 504 | 134 of 280 |
 | 6 | 4 | 18 | 16.9 | 19 500 | 10 113 | 4 876 | 24 737 | 92 241 | 135 of 280 |
 | 7 | 4 | 22 | 20.3 | 19 500 | 12 131 | 5 013 | 26 618 | 118 860 | 136 of 280 |
 | 8 | 4 | 26 | 23.6 | 19 500 | 14 069 | 5 146 | 28 423 | 147 283 | 137 of 280 |
@@ -122,10 +133,10 @@ first year.
 
 ### High scenario (monthly churn 2.5% on plans A and B)
 
-| Month | New | Signed total | Live sites | Start fees + one-off | Recurring | Costs | Profit | Cumulative | Founder hours used |
+| Month | New | Signed total | Live sites | Start fees + one-off | Recurring | Costs | Profit | Cumulative | Founder hours spent |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2 | 2 | 2.0 | 9 750 | 1 212 | 3 680 | 7 282 | 7 282 | 65 of 280 |
-| 2 | 3 | 5 | 5.0 | 14 625 | 2 998 | 4 098 | 13 525 | 20 807 | 98 of 280 |
+| 1 | 2 | 2 | 2.0 | 9 750 | 1 212 | 3 680 | 7 282 | 7 282 | 110 of 280 |
+| 2 | 3 | 5 | 5.0 | 14 625 | 2 998 | 4 098 | 13 525 | 20 807 | 121 of 280 |
 | 3 | 4 | 9 | 8.9 | 19 500 | 5 347 | 4 554 | 20 292 | 41 099 | 132 of 280 |
 | 4 | 5 | 14 | 13.7 | 24 375 | 8 242 | 5 047 | 27 570 | 68 669 | 166 of 280 |
 | 5 | 6 | 20 | 19.4 | 29 250 | 11 670 | 5 575 | 35 345 | 104 014 | 200 of 280 |
@@ -144,6 +155,39 @@ first year.
 | Low | 2 | 20 | 16.0 | 9 295 | 14 804 | 107 965 | -3 000 |
 | Base | 6 | 42 | 35.9 | 21 075 | 34 940 | 277 606 | 2 141 |
 | High | 9 | 62 | 56.1 | 33 386 | 55 590 | 434 483 | 7 282 |
+
+## Cash month by month, December 2026 to June 2027
+
+### Cash, Low scenario
+
+| Month | Customers signed | Cash in | Cash out, lean | Cash out, full | Cumulative, lean | Cumulative, full |
+|---|---|---|---|---|---|---|
+| Dec 2026 | 0 | 0 | 2 440 | 6 160 | -2 440 | -6 160 |
+| Jan 2027 | 0 | 0 | 2 520 | 7 130 | -4 960 | -13 290 |
+| Feb 2027 | 1 | 0 | 1 070 | 3 230 | -6 030 | -16 520 |
+| Mar 2027 | 1 | 3 522 | 1 165 | 3 325 | -3 673 | -16 323 |
+| Apr 2027 | 2 | 456 | 1 503 | 3 663 | -4 720 | -19 530 |
+| May 2027 | 2 | 8 163 | 1 579 | 3 739 | 1 864 | -15 106 |
+| Jun 2027 | 2 | 11 087 | 1 651 | 3 811 | 11 299 | -7 831 |
+
+### Cash, Base scenario
+
+| Month | Customers signed | Cash in | Cash out, lean | Cash out, full | Cumulative, lean | Cumulative, full |
+|---|---|---|---|---|---|---|
+| Dec 2026 | 0 | 0 | 2 440 | 6 160 | -2 440 | -6 160 |
+| Jan 2027 | 1 | 0 | 2 820 | 7 430 | -5 260 | -13 590 |
+| Feb 2027 | 2 | 0 | 1 370 | 3 530 | -6 630 | -17 120 |
+| Mar 2027 | 3 | 10 547 | 1 844 | 4 004 | 2 073 | -10 577 |
+| Apr 2027 | 4 | 10 496 | 2 260 | 4 420 | 10 310 | -4 500 |
+| May 2027 | 4 | 24 864 | 2 412 | 4 572 | 32 762 | 15 792 |
+| Jun 2027 | 4 | 27 072 | 2 559 | 4 719 | 57 275 | 38 145 |
+
+| Scenario | Lowest cash point, lean costs | Lowest cash point, full costs |
+|---|---|---|
+| Low | -6 030 kr in Feb 2027 | -19 530 kr in Apr 2027 |
+| Base | -6 630 kr in Feb 2027 | -17 120 kr in Feb 2027 |
+
+Founding-customer price: 9 188 kr less in start fees at the plan mix (at most 12 250 kr). One refund: 3 643 kr.
 
 ## Sensitivity: what cancellations do to the Base scenario
 
@@ -179,7 +223,12 @@ first year.
   kronor, because start fees from new sales carry most of it; the close rate moves everything.
   Cancellations decide year two, when income is supposed to come from the base.
 - **Scenarios.** Month 1 is the first full month of outreach (11 January – 7 February 2027). "Live
-  sites" is fractional because cancellations are applied as a percentage.
+  sites" is fractional because cancellations are applied as a percentage. "Founder hours spent" is
+  outreach at the weekly target, plus delivery and support.
+- **Cash.** The cash table treats model month 1 as January 2027 and moves every payment to when it
+  can really arrive. "Lean" is the cheapest tools in the start budget; "full" matches the 3,000 kr a
+  month that the scenarios use. The lowest cumulative figure is the money the founders must have
+  put in by then.
 
 ## From profit to money in the pocket
 
@@ -195,7 +244,7 @@ figure, not on the profit line.
 | If, after… | …the real number is | Then |
 |---|---|---|
 | 100 approaches | Reply rate under 5 % | The first message or the design is not landing: change the opener and the mock-up before making more |
-| 300 approaches | Close rate under 1.5 % | The model does not work as designed: change target, offer or channel at the checkpoint (D-06). Note that five customers from about 390 approaches is 1.3 % — the count in D-06 and this rate can disagree (Q-36) |
+| 300 approaches | Close rate under 1.5 % | The model does not work as designed: change target, offer or channel at the checkpoint (D-06). If five customers have paid all the same, the count wins, but the hours per customer are looked at too (Q-36) |
 | 300 approaches | Close rate above 5 % | Raise prices for new customers (see the price-change table in [offer and pricing](offer-and-pricing.md)) |
 | 10 customers | More than 4 chose plan B | Add a start fee to plan B |
 | 10 live sites, 2 months | Support above 40 minutes per site per month | Tighten the change allowance or raise the monthly fee |

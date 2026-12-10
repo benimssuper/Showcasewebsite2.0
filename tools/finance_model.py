@@ -9,7 +9,7 @@ docs/business/finance-model.md.  Standard library only.
 """
 
 # ----------------------------------------------------------------------------
-# Price list v1 (decided 2026-12-09, see docs/decisions.md D-05)
+# Price list v1 (decided 2026-12-09, see docs/decisions.md D-07)
 # ----------------------------------------------------------------------------
 PLANS = {
     "A": {"name": "Start + månad", "start": 4900, "monthly": 595},
@@ -31,6 +31,35 @@ ASSUMPTIONS = {
     "delivery_hours_per_customer": 10,  # meeting, content, build, Google profile, launch
     "support_minutes_per_site": 20,   # per live site per month ("they message us, we do it")
     "founder_hours_per_month": 2 * 140,  # two founders, productive hours
+    "approaches_per_week": 31,        # the weekly outreach target (plan.md); spent whether or not anyone buys
+}
+
+# ----------------------------------------------------------------------------
+# Cash assumptions, December 2026 - June 2027 (added after the red-team review)
+# Costs are the items in the "Start budget" table in plan.md. Insurance is left
+# out: no insurer publishes a premium (D-46).
+# ----------------------------------------------------------------------------
+CASH = {
+    "months": ["Dec 2026", "Jan 2027", "Feb 2027", "Mar 2027", "Apr 2027", "May 2027", "Jun 2027"],
+    # one-off costs by calendar month, lean and full case
+    "one_off": {
+        "lean": {0: 1800 + 220,           # handelsbolag registration, WSM's domain
+                 1: 250 + 1850},          # beneficial-owner filing, Företagarna (legal phone line)
+        "full": {0: 1800 + 1500 + 330,    # + partnership agreement document
+                 1: 250 + 2500 + 1850},   # + a bank start fee
+    },
+    # running costs per month: mail and mobile + AI coding subscription, from December
+    "running": {"lean": 200 + 220, "full": 330 + 2200},
+    "bookkeeping": {"lean": 350, "full": 400},   # from February, the first month an invoice can exist
+    "hosting_plan": 55,                          # paid form-handler plan, from the first live site
+    # No invoice before F-skatt and the moms number (late January to late February, R13 Q4):
+    "first_cash_month": 3,        # index into "months": March 2027
+    "payment_lag_months": 1,      # written yes -> build -> approval -> invoice -> 10 days to pay
+    "late_share": 0.20,           # share of monthly fees paid a month late (D-45: plan on 15-25 %)
+    "founding_customers": 5,      # D-18: half the start fee on plan A, 2 450 kr off plan C, nothing on B
+    "founding_discount": {"A": 2450, "B": 0, "C": 2450},
+    "refunds": 1,                 # one early customer uses the 14 days (D-40) and is paid back
+    "refund_month": 4,            # April 2027
 }
 
 SCENARIOS = {
@@ -67,7 +96,12 @@ def run(scenario):
                  + new * a["one_off_cost_per_customer"])
         profit = start_fees + recurring - costs
         cumulative += profit
-        hours = (new * hours_per_customer()
+        # Hours SPENT, sale or no sale: outreach at the weekly target (or what this month's
+        # sales need at the assumed close rate, if that is more), delivery, and support.
+        # Minutes per approach include the time spent on leads that were never reached.
+        approaches = max(a["approaches_per_week"] * 4.33, new / a["close_rate"])
+        hours = (approaches * a["minutes_per_approach"] / 60
+                 + new * a["delivery_hours_per_customer"]
                  + live_sites * a["support_minutes_per_site"] / 60)
         rows.append({
             "month": month, "new": new, "total_new": total_new, "live": live_sites,
@@ -84,7 +118,7 @@ def kr(x):
 def table(name, scenario):
     rows = run(scenario)
     out = [f"### {name} scenario (monthly churn {scenario['churn']:.1%} on plans A and B)", "",
-           "| Month | New | Signed total | Live sites | Start fees + one-off | Recurring | Costs | Profit | Cumulative | Founder hours used |",
+           "| Month | New | Signed total | Live sites | Start fees + one-off | Recurring | Costs | Profit | Cumulative | Founder hours spent |",
            "|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         out.append(f"| {r['month']} | {r['new']} | {r['total_new']} | {r['live']:.1f} | {kr(r['start_fees'])} | "
@@ -156,6 +190,72 @@ def funnel():
     return "\n".join(out)
 
 
+def founding_discount_total(scenario):
+    """Expected discount by model month for the first five customers (D-18), at the plan mix."""
+    a, c = ASSUMPTIONS, CASH
+    per_customer = sum(a["plan_mix"][p] * c["founding_discount"][p] for p in PLANS)
+    left, out = c["founding_customers"], []
+    for new in scenario["new"]:
+        n = min(left, new)
+        left -= n
+        out.append(n * per_customer)
+    return out
+
+
+def expected_first_invoice_founding():
+    """What one founding customer pays on the first invoice, at the plan mix (D-09, D-18)."""
+    a, c = ASSUMPTIONS, CASH
+    return sum(a["plan_mix"][p] * (PLANS[p]["start"] - c["founding_discount"][p] + PLANS[p]["monthly"])
+               for p in PLANS)
+
+
+def cash_table(name, scenario):
+    """Money in and out by calendar month. Model month 1 is treated as January 2027."""
+    a, c = ASSUMPTIONS, CASH
+    rows = run(scenario)
+    discount = founding_discount_total(scenario)
+    lag, first = c["payment_lag_months"], c["first_cash_month"]
+
+    def model(t):          # calendar index -> model-month row (None before January)
+        return rows[t - 1] if 1 <= t <= len(rows) else None
+
+    def recurring_due(t):  # monthly fees of the sites that are live in calendar month t
+        r = model(t - lag)
+        return r["recurring"] if (r and t >= first) else 0.0
+
+    out = [f"### Cash, {name} scenario", "",
+           "| Month | Customers signed | Cash in | Cash out, lean | Cash out, full | Cumulative, lean | Cumulative, full |",
+           "|---|---|---|---|---|---|---|"]
+    cum = {"lean": 0.0, "full": 0.0}
+    low = {"lean": (0.0, ""), "full": (0.0, "")}
+    for t, label in enumerate(c["months"]):
+        signed = model(t)["new"] if model(t) else 0
+        cash_in = 0.0
+        if t >= first:
+            # start fees: everyone signed before invoicing was possible pays in the first cash month
+            signed_months = range(1, t - lag + 1) if t == first else [t - lag]
+            for m in signed_months:
+                if 1 <= m <= len(rows):
+                    cash_in += rows[m - 1]["start_fees"] - discount[m - 1]
+            cash_in += (1 - c["late_share"]) * recurring_due(t) + c["late_share"] * recurring_due(t - 1)
+        if t == c["refund_month"] and sum(r["new"] for r in rows[:max(0, t - lag)]) >= c["refunds"]:
+            cash_in -= c["refunds"] * expected_first_invoice_founding()
+        live = model(t - lag)["live"] if (model(t - lag) and t >= first) else 0.0
+        per_customer = signed * a["one_off_cost_per_customer"] + live * a["variable_cost_per_site"]
+        cells = {}
+        for case in ("lean", "full"):
+            cost = (c["one_off"][case].get(t, 0) + c["running"][case]
+                    + (c["bookkeeping"][case] if t >= 2 else 0)
+                    + (c["hosting_plan"] if live > 0 else 0) + per_customer)
+            cum[case] += cash_in - cost
+            if cum[case] < low[case][0]:
+                low[case] = (cum[case], label)
+            cells[case] = cost
+        out.append(f"| {label} | {signed} | {kr(cash_in)} | {kr(cells['lean'])} | {kr(cells['full'])} | "
+                   f"{kr(cum['lean'])} | {kr(cum['full'])} |")
+    return "\n".join(out), low
+
+
 if __name__ == "__main__":
     print("## Funnel and capacity\n")
     print(funnel())
@@ -178,6 +278,19 @@ if __name__ == "__main__":
     print("|---|---|---|---|---|---|---|---|")
     for s in summary:
         print(f"| {s[0]} | {s[1]} | {s[2]} | {s[3]:.1f} | {kr(s[4])} | {kr(s[5])} | {kr(s[6])} | {kr(s[7])} |")
+    print("\n## Cash month by month, December 2026 to June 2027\n")
+    lows = []
+    for name in ("Low", "Base"):
+        text, low = cash_table(name, SCENARIOS[name])
+        print(text + "\n")
+        lows.append((name, low))
+    print("| Scenario | Lowest cash point, lean costs | Lowest cash point, full costs |")
+    print("|---|---|---|")
+    for name, low in lows:
+        print(f"| {name} | {kr(low['lean'][0])} kr in {low['lean'][1]} | {kr(low['full'][0])} kr in {low['full'][1]} |")
+    print(f"\nFounding-customer price: {kr(sum(founding_discount_total(SCENARIOS['Base'])))} kr less in start fees "
+          f"at the plan mix (at most {kr(CASH['founding_customers'] * 2450)} kr). "
+          f"One refund: {kr(expected_first_invoice_founding())} kr.")
     print("\n## Sensitivity: what cancellations do to the Base scenario\n")
     print(sensitivity())
     print("\n## Subscription base needed for a profit target (recurring income only)\n")
