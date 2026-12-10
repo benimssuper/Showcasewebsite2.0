@@ -14,7 +14,7 @@ tax advice.
 2. By 18 December: the offer and order-confirmation e-mails carry the wording in section 2 ([plan](../../plan.md)).
 3. By 22 December: the seven terms are on WSM's website, word for word as in section 2.
 4. Write the Swedish terms, about two pages, from section 1. Have them checked, with section 5, before the first customer signs.
-5. A written yes before the organisation number exists (about 30 December, R13 Q4) gets the holding e-mail S13 in the [scripts](../sales/scripts-sv.md); the order confirmation follows. No invoice before F-skatt and the moms number (late January or February 2027, R13 Q4); a bank account takes 5–15 banking days more (R06 §3).
+5. A written yes before the organisation number exists (around the turn of the year, R13 Q4) gets the holding e-mail S13 in the [scripts](../sales/scripts-sv.md); the order confirmation follows. No invoice before F-skatt and the moms number (late January or February 2027, R13 Q4); a bank account takes 5–15 banking days more (R06 §3, not fact-checked).
 6. Before the first invoice: the invoice template (section 3), the reminder and warning e-mails (clause 6), the transfer document (section 4).
 
 ## 1. The clauses
@@ -84,8 +84,8 @@ website in one sitting, or not at all.
 > 1. **Ingen bindningstid.** Ni säger upp när som helst med ett mejl. Tjänsten gäller den betalda
 >    månaden ut.
 > 2. **Ni ser designen innan ni betalar.** Den första fakturan skickas när ni har godkänt designen,
->    med 10 dagars betalningstid, och sidan läggs ut på er domän när den är betald. Månadsavgiften
->    faktureras i förskott.
+>    med 10 dagars betalningstid, och sidan läggs ut på er domän när fakturan är betald.
+>    Månadsavgiften faktureras i förskott.
 > 3. **Domänen är alltid er.** Den registreras i ert namn. Vi håller aldrig kvar en domän eller en
 >    mejladress.
 > 4. **Om fakturor inte betalas** skickar vi en påminnelse och sedan en skriftlig varning. 30 dagar
@@ -96,7 +96,7 @@ website in one sitting, or not at all.
 >    (625 kr) i alternativ B. Efter 24 betalda månader får ni den utan kostnad om ni ber om det.
 > 6. **Alltid skriftligt.** Inget som sägs i telefon gäller förrän ni har fått erbjudandet på mejl
 >    och svarat ja skriftligt.
-> 7. **14 dagar att ändra sig.** Som ny kund kan ni ångra er inom 14 dagar från ert skriftliga ja
+> 7. **14 dagar att ångra sig.** Som ny kund kan ni ångra er inom 14 dagar från ert skriftliga ja
 >    och få tillbaka allt ni har betalat.
 >
 > Beloppen är exklusive moms. Beloppet inklusive 25 % moms står inom parentes.
@@ -153,7 +153,7 @@ _On [date] you answered our offer in writing: "[the customer's answer]". That an
 order, and here we confirm it. Buyer and supplier with organisation numbers. You can change your
 mind up to and including [date] and get everything back._
 
-Two sentences to add to S12 once question 1 is answered:
+Three sentences to add to S12 once question 1 is answered:
 
 > Avtalet är det som står i offerten, i den här bekräftelsen och i våra villkor: [länk]. Sådant som
 > har sagts i telefon eller på ett möte men inte står där ingår inte. De 14 dagarna är vårt eget

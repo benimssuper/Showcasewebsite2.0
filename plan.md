@@ -41,16 +41,17 @@ of selling, and the one Swedish first-hand account found ended with two customer
 **Base is the target, not the forecast.** Plan personal money on the Low scenario: about 20
 customers and about 15,000 kr a month in month 12 (D-05).
 
-## Three dates that the research fixed
+## Dates and lead times that the research fixed
 
 | Date | What | Source |
 |---|---|---|
 | Around the turn of the year | Organisation number, if the handelsbolag is filed and paid by 11 December. Bolagsverket took about 12 working days in late November and warns that times rise around year-end: filed on 10 December that is about 30 December, a day later the first week of January | R13 Q4 |
 | Mid-January to late February 2027 | F-skatt and moms number (2–6 weeks after that). **No invoice can be sent before this.** | R13 Q4, Q8 |
-| 5–15 banking days after registration | Business bank account at a large bank (comparison-site figure) | R06 §3 |
+| 5–15 banking days after registration | Business bank account at a large bank (comparison-site figure) | R06 §3, not fact-checked |
 | 15 January 2027 | A government inquiry on telephone sales reports. It is framed around consumers; check whether it touches calls to businesses | R13 Q2 |
 
-So WSM can sell and sign in December and January, and invoices when the numbers exist.
+So WSM can sell and take a written yes in December and January. The order confirmation in the
+company's name waits for the organisation number, and the invoice for all three numbers (Q-38).
 
 ## Owners
 
@@ -69,7 +70,7 @@ Goal: be able to contact the first businesses honestly and show them something g
 ### Decisions and research
 
 - [ ] **Both:** read [`docs/decisions.md`](docs/decisions.md) and confirm or change every row marked *Proposed* — by 11 Dec
-- [ ] **Both:** answer [`docs/open-questions.md`](docs/open-questions.md) — Q-01 to Q-08 and Q-24 to Q-27 by 11 Dec
+- [ ] **Both:** answer [`docs/open-questions.md`](docs/open-questions.md) — Q-01 to Q-08 and Q-24 to Q-30 by 11 Dec
 - [ ] **Both:** decide who is Sales lead and who is Tech lead (D-32) — by 11 Dec
 - [x] **Claude:** research run 1 — Swedish company, tax and legal (R10), outreach rules and payments (R11), the demo-first model (R12), fifteen checked legal facts (R13) — done 9 Dec
 - [x] **Claude:** research run 2 — what each trade needs (R03), tech stack (R04), operations and tools (R06), AI builders (R07), the local market (R14), fact-check of R08, R09 and R14, completeness review — done 9 Dec
@@ -82,7 +83,7 @@ Goal: be able to contact the first businesses honestly and show them something g
 - [ ] **Sales lead:** finish the [name check](docs/company/name-check-wsm.md) by hand (a welding firm is already registered as WSM AB); agree what WSM stands for and the longer name to register, with alternatives (D-50) — by 10 Dec
 - [ ] **Both:** write and sign the partnership agreement from [the outline](docs/company/founder-agreement-outline.md) — by 11 Dec, before filing (D-30)
 - [ ] **Sales lead:** file the handelsbolag in the verksamt.se e-service and, in the same flow, apply for F-skatt and moms registration (D-29, D-49) — **by 11 Dec**
-- [ ] **Sales lead:** file the beneficial-owner registration within four weeks of the company being registered
+- [ ] **Sales lead:** file the beneficial-owner registration within four weeks of the company being registered (R10 §2; the deadline was not re-checked in R13)
 - [ ] **Sales lead:** book a free advice session with NyföretagarCentrum — the nearest offices are Nynäshamn-Haninge and Botkyrka-Huddinge; none was found in Tyresö (R14); email Företagarna Tyresö to ask about the fee and the next meeting
 - [ ] **Sales lead:** start the business bank account application the day the organisation number arrives
 - [ ] **Sales lead:** try two invoicing programs and choose the one that does recurring invoices in advance for a handelsbolag (D-45)
@@ -116,7 +117,7 @@ Goal: be able to contact the first businesses honestly and show them something g
 Goal: turn what the pilot taught into better tools before full-pace outreach.
 
 - [ ] **Both:** review the pilot: answers, objections heard, minutes per approach; rewrite the opener
-- [ ] **Tech lead + Claude:** starter kits two and three (D-39); contact form; quality checks in CI (milestones M1–M2)
+- [ ] **Tech lead + Claude:** starter kits two and three, as far as the lead count justifies (D-39); contact form; quality checks in CI (milestones M1–M2)
 - [ ] **Tech lead + Claude:** WSM website v1: all pages in Swedish and English, three concept designs labelled as concepts, organisation number added when it arrives
 - [ ] **Sales lead:** 150 qualified, tagged leads ready for January; start the Haninge list (D-51)
 - [ ] **Both:** intake questionnaire, launch checklist and handover message ready ([delivery SOP](docs/operations/delivery-sop.md))
@@ -180,8 +181,8 @@ Target by end of December: 42 customers signed, about 36 live sites, about 35,00
 
 ## Start budget
 
-The founders have 5,000–25,000 kr (D-33). Added up from the reports' own figures (R04, R06, R10,
-R13), the money needed before the first customer pays is roughly **8,000–26,000 kr**. Most figures
+The founders have 5,000–25,000 kr (D-33). Added up from the reports' own figures (R10 and R13;
+R04 and R06, which are not fact-checked), the money needed before the first customer pays is roughly **8,000–26,000 kr**. Most figures
 were read from comparison sites; the registration e-service, the bank and the insurers give the
 real ones.
 

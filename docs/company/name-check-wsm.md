@@ -1,7 +1,9 @@
 # Name check: "WSM"
 
 _9 December 2026. Twelve web searches, results read from search extracts. This is a first screen,
-not a clearance: the official registers must still be checked by hand. Not legal advice._
+not a clearance: the official registers must still be checked by hand. Its sources are outside the
+numbered research reports and have not been fact-checked; the open points are on the
+[verification backlog](../research/verification-backlog.md). Not legal advice._
 
 ## What was found
 

@@ -10,7 +10,7 @@ Swedish terms used in the documents, and WSM's own terms.
 | **Allmänna villkor** | General terms and conditions — the standing terms attached to every customer agreement. |
 | **Bindningstid** | Binding period: the minimum time a customer is locked into a subscription. WSM has none (D-08). |
 | **Bluffaktura** | A fake or misleading invoice sent to a business. Part of why owners distrust unknown sellers. |
-| **Bokadirekt** | The dominant Swedish booking platform for salons, barbers and clinics. |
+| **Bokadirekt** | A Swedish booking platform and marketplace for salons, barbers and clinics. It lists 15,000–20,000 businesses (R09 §5). |
 | **Egenavgifter** | Social fees that a sole trader or a partner in a handelsbolag pays on their own profit. |
 | **Enskild firma** | Sole trader: a business run by one person in their own name. The owner is a natural person in law, which matters for marketing rules (D-25). |
 | **Exkl. moms / inkl. moms** | Excluding / including VAT. Business prices are normally quoted excl. moms. |
@@ -18,7 +18,7 @@ Swedish terms used in the documents, and WSM's own terms.
 | **Faktura** | Invoice. |
 | **Handelsbolag (HB)** | General partnership of two or more people. Cheap to start; the partners are personally liable for its debts. |
 | **Kompanjonsavtal** | Partnership agreement between the owners of a handelsbolag. |
-| **Moms** | VAT. The standard rate is 25 %. |
+| **Moms** | VAT. The standard rate is 25 % (R13 Q6). |
 | **Offert** | A written quote or offer. Swedish owners expect one before agreeing to anything. |
 | **Organisationsnummer** | Company registration number. Lets a customer look the company up. |
 | **ROT / RUT** | Tax deductions for household repair work (ROT) and household services (RUT). Tradespeople and cleaning firms advertise prices "after ROT/RUT". |
@@ -35,10 +35,11 @@ Swedish terms used in the documents, and WSM's own terms.
 | **Demo ladder** | The three levels of design effort (D-20): level 1, a personalised mock-up image; level 2, a live one-page demo on a private link; level 3, the full site after a yes. |
 | **Founding-customer offer** | Half-price start fee for the first five customers (D-18). |
 | **Plan A / B / C** | The three ways to pay (D-07): A. Start + månad, B. Bara månad, C. Engångspris. |
-| **Starter kit** | An internal, reusable base for one type of business (salon, restaurant, trades). Not sold as a template (D-39). |
-| **Written yes** | The customer's written confirmation of the offer. Nothing agreed on the phone counts without it (D-09, D-24). |
+| **Starter kit** | An internal, reusable base for one type of business: trades and local services first, then salon, restaurant and a plain one-page kit. Not sold as a template (D-39). |
+| **Written yes** | The customer's written confirmation of the offer. Nothing agreed on the phone counts without it (D-24, D-40; term 6 in the offer). |
 | **Sales lead / Tech lead** | The founder who owns the outreach numbers / the founder who owns the technology (D-32). Both still sell and build. |
 | **Checkpoint** | The review on Friday 9 April 2027 (D-06). |
-| **R01 … R12** | Research reports; see [`research/README.md`](research/README.md). |
-| **D-01 … D-39** | Decisions; see [`decisions.md`](decisions.md). |
+| **R01 … R14** | Research reports (thirteen; there is no R05); see [`research/README.md`](research/README.md). |
+| **D-01 … D-51** | Decisions; see [`decisions.md`](decisions.md). |
+| **Q-01 … Q-50** | Open questions for the founders; see [`open-questions.md`](open-questions.md). |
 | **(unverified)** | A statement that has not been checked against a source; listed in the [verification backlog](research/verification-backlog.md). |

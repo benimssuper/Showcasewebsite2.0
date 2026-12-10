@@ -31,7 +31,8 @@ code for customer sites. There is no application code yet.
 
 ## Important limits of this version
 
-- Four of twelve research topics are finished; eight are still to run. See
+- Thirteen research reports are finished (R01–R04, R06–R14). R08–R14 have been independently
+  fact-checked; R01–R04, R06 and R07 have not. See
   [`docs/research/README.md`](docs/research/README.md).
 - Statements marked **(unverified)** have not been checked against a source. They are collected in
   [`docs/research/verification-backlog.md`](docs/research/verification-backlog.md). Do not act on a

@@ -11,11 +11,11 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 | Research | **13 reports done.** Fact-checked: R08–R14. Not yet fact-checked: R01–R04, R06, R07. One-page [summary](docs/research/summary.md); [index](docs/research/README.md) |
 | Offer and price list | **v1.2** — same prices; the reasoning was corrected after the fact-check: the prices are mid-market and matched by competitors, not a gap ([offer](docs/business/offer-and-pricing.md)) |
 | Finance model | **v1.1** — all inputs are assumptions; Base is the target, Low is what to plan personal money on ([model](docs/business/finance-model.md)) |
-| Sales playbook and Swedish scripts | **Draft v2** — rebuilt on the checked outreach rules (R11, R13) |
-| Company set-up, partnership agreement outline | **Draft v2** — on checked fees, lead times and tax facts (R10, R13) |
-| Customer terms outline, compliance checklist | **Draft v2** — still needs a lawyer or adviser to read it |
-| Tech architecture, website spec | **Draft v2** — platform prices and terms mostly unverified until R04 |
-| Delivery procedure, risk register | **Draft v2** |
+| Sales playbook and Swedish scripts | **Draft v3** — rebuilt on the checked outreach rules (R11, R13), with research run 2 applied |
+| Company set-up, partnership agreement outline | **Draft v3** — on checked fees, lead times and tax facts (R10, R13) |
+| Customer terms outline, compliance checklist | **Draft v3** — still needs a lawyer or adviser to read it |
+| Tech architecture, website spec | **Draft v3** — platform figures come from R04, which is not yet fact-checked |
+| Delivery procedure, risk register | **Draft v3** |
 | Company | Not registered. First name screen done: a welding firm is already registered as WSM AB ([name check](docs/company/name-check-wsm.md)) |
 | Code | None yet |
 | Customers | 0 approaches · 0 meetings · 0 customers |
@@ -90,6 +90,8 @@ Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 7 F
   ten new proposed decisions D-40 to D-49 (14-day right, what an unsolicited design may contain,
   lead data rules, follow-up rhythm, the first-100 experiment, payment handling, insurance, three
   contract clauses, the DNS launch rule, prices excl. and incl. moms). No founder decision changed.
+  (Run 2, below, widened the experiment in D-44 to 300 approaches and added a fourth clause to
+  D-47.)
 - Updated the offer (seven plain-language terms, prices incl. moms), the plan (three dates fixed by
   the research; file the handelsbolag by 11 December), the open questions (Q-24 to Q-34) and the
   research index and summary.
@@ -108,7 +110,7 @@ Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 7 F
   offer now says plainly what does and does not set WSM apart. The "4 % too expensive" figure was
   from 2016 (2019: 18 %, and 46 % said nobody had time). The launch rule D-48 could not work for
   bare domains on Cloudflare and was rewritten around www.
-- Revised 20 proposed decisions and corrected the evidence on 10 more; added 15 questions for the
+- Revised 21 proposed decisions and corrected the evidence on 10 more; added 15 questions for the
   founders (Q-36 to Q-50). No founder decision was changed.
 - The finance model gained a cancellation sensitivity table and a clear statement that Base is a
   target, not a forecast.

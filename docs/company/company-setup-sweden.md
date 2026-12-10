@@ -29,8 +29,8 @@ R-numbers in [research](../research/README.md).
 - **D-50 (Proposed):** file a longer name that contains WSM and keep "WSM" as the brand. A welding
   firm is already registered as WSM AB.
 - **Dates:** filed by 11 December; organisation number around the turn of the year; F-skatt and
-  moms number 2–6 weeks after that; bank account 5–15 banking days after registration (R13 Q4,
-  R06 §3). First invoice: late January or February 2027.
+  moms number 2–6 weeks after that; bank account 5–15 banking days after registration (R13 Q4;
+  R06 §3, not fact-checked). First invoice: late January or February 2027.
 - **Selling does not wait. Invoicing does.** The pilot of 30 calls by 23 December runs before the
   organisation number exists, and says so (D-21).
 
@@ -60,7 +60,7 @@ the other by 10 December. Only the CSN amount was re-checked (R13).
 
 | | Handelsbolag | Aktiebolag | Two sole-trader firms | Invoicing company |
 |---|---|---|---|---|
-| Cost (first-year figures: R10 §11) | About 1,800 kr plus 250 kr for the beneficial-owner filing (R13 Q4). First year about 7,700 kr lean | About 2,400 kr plus 250 kr, and 25,000 kr in share capital that stays in the company (R13 Q5). First year about 8,500 kr lean | 0 kr at Skatteverket (R10 §2). First year about 10,300 kr lean | About 4–6 % of every invoice (R13 Q8): 18,000 kr on 300,000 kr |
+| Cost (first-year figures: R10 §11) | About 1,800 kr plus 250 kr for the beneficial-owner filing (R13 Q4). First year about 7,700 kr lean | About 2,400 kr plus 250 kr, and 25,000 kr in share capital that stays in the company (R13 Q5). First year about 8,500 kr lean | 0 kr at Skatteverket (R10 §2). First year about 10,300 kr lean | About 4–6 % of every invoice (R13 Q8): 12,000–18,000 kr on 300,000 kr |
 | Time to first invoice | About 12 working days at Bolagsverket, then 2–6 weeks for F-skatt (R13 Q4) | About 10 working days, then F-skatt (R13 Q5) | F-skatt, 2–6 weeks (R13 Q4) | The same day (R10 §4) |
 | Liability | Unlimited and joint: a creditor can claim a whole debt from either partner (R13 Q4) | Limited to the capital (R10 §1) | Unlimited, each for their own firm (R10 §1) | Not researched |
 | Tax | None in the firm. Each partner is taxed on their share, with 28.97 % social fees in 2026 (R13 Q7) | Company tax 20.6 %; 31.42 % employer contributions on salaries; dividends under the 3:12 rules (R10 §3) | As the HB, each on their own firm (R10 §1) | Paid out as salary after the fee, employer contributions and income tax (R10 §4) |
@@ -82,7 +82,7 @@ At WSM's size tax is not the reason to be an AB. Liability is (R10 §3).
 | Nothing above 500 kr without both. No loan, lease or employee in the HB | D-33, D-29; [partnership agreement](founder-agreement-outline.md), clause 5 |
 | A liability cap in the customer terms: no indirect loss, no damages for delay | D-47; [customer terms](customer-terms-outline.md) |
 | The launch rule: a customer's mail records and name servers are not touched | D-48 |
-| Insurance as disaster cover: the usual excess is about 59,000 kr per claim (amount unverified), so a small claim lands on you | D-46; R06 §4 |
+| Insurance as disaster cover: usual excess one price base amount per claim (2024: 57,300 kr; current amount unverified), so small claims land on you | D-46; R06 §4 |
 
 **Each of you is taxed on half the profit, taken out or not (R13 Q7).**
 
@@ -114,7 +114,7 @@ It is a new company, not a conversion (R10 §3):
 The notice to each customer:
 
 > Hej [namn]. Från den [datum] drivs WSM av vårt nya aktiebolag, [namn] AB, organisationsnummer
-> [nummer]. Ditt avtal gäller precis som förut: samma pris, samma villkor och samma två personer.
+> [nummer]. Ert avtal gäller precis som förut: samma pris, samma villkor och samma två personer.
 > Det enda som ändras är bankgironumret på fakturan: [nummer].
 
 _Hi [name]. From [date] WSM is run by our new limited company, [name] AB, organisation number
@@ -136,7 +136,7 @@ The only change is the bankgiro number on the invoice: [number]._
 | 7 | Accounting program | Try two; R06 suggests Spiris, then Fortnox. The trial must show recurring invoices in advance and support for a handelsbolag (D-45). Automatic reminders on from the first invoice | Trial in December; set up when the number arrives | Trial: yes |
 | 8 | Insurance quotes | Three quotes for *konsultansvar*: same activity description, 1 and 3 million kr of cover, four written questions (the excess; are the partners covered personally; data breaches; image copyright). Then decide (D-46). R06 names Företagarna's GARANT with the IT add-on, Gjensidige and Svedea | Ask now; decide before the first site goes live | Ask: yes |
 | 9 | Företagarna | Join once the HB exists. Put the customer terms and the partnership agreement to its legal phone line before paying a lawyer (R06 §5) | Can wait a month or two | Must wait |
-| 10 | Terms to read | Tech lead: the AI coding plan's terms. Claude Pro and Max fall under consumer terms worded for individual use, Team under commercial terms; if in doubt, take Team (D-34, R04 §8). Cloudflare's agency terms and their "white label" clause (D-35, R04 §1.5) | AI terms before registration; Cloudflare's before the first customer site | Yes |
+| 10 | Terms to read | Tech lead: the AI coding plan's terms. Claude Pro and Max fall under consumer terms worded for individual use, Team under commercial terms; if in doubt, take Team (D-34; R04 §8, not fact-checked). Cloudflare's agency terms and their "white label" clause (D-35, R04 §1.5) | AI terms before registration; Cloudflare's before the first customer site | Yes |
 
 Three filing questions for the e-service or the adviser:
 
@@ -160,11 +160,12 @@ What sales may do while the numbers are on their way:
 
 If an owner asks for the organisation number before it exists:
 
-> Inte än. Vi är två personer här i Tyresö och bolaget registreras just nu hos Bolagsverket. Du får
-> organisationsnumret skriftligt innan vi skickar någon faktura.
+> Organisationsnummer har vi inte än. Bolaget är nytt och registreras just nu hos Bolagsverket. Du
+> får numret skriftligt innan vi skickar någon faktura.
 
-_Not yet. We are two people here in Tyresö and the company is being registered with Bolagsverket
-right now. You will get the organisation number in writing before we send any invoice._
+_We have no organisation number yet. The company is new and is being registered with Bolagsverket
+right now. You will get the number in writing before we send any invoice._ The same words as S3b in
+the [scripts](../sales/scripts-sv.md).
 
 Every written offer says the same until the number arrives: both founders' full names and
 "under registrering hos Bolagsverket" (_being registered with Bolagsverket_).
@@ -193,13 +194,14 @@ Add as well:
 **A customer says yes before WSM can invoice (open, Q-38).** Working default: build, show the site
 on a private link, launch when the invoice can be sent and is paid.
 
-> Tack för ditt ja. Vi bygger klart sidan nu, och du kan se den på en privat länk. Fakturan skickar
-> vi när vårt bolag är färdigregistrerat, troligen i [januari/februari]. Sidan läggs ut på din
-> domän när fakturan är betald, precis som det står i offerten.
+> Tack för ert ja. Vi bygger sidan nu, och ni får se den på en privat länk. Fakturan kommer när
+> vårt bolag är färdigregistrerat, troligen i [januari/februari]. Sidan läggs ut på er domän när
+> den första fakturan är betald, precis som det står i offerten.
 
-_Thank you for your yes. We are finishing the site now, and you can see it on a private link. We
-send the invoice when our company is fully registered, probably in [January/February]. The site
-goes live on your domain when the invoice is paid, as the offer says._
+_Thank you for your yes. We are building the site now, and you will see it on a private link. The
+invoice comes when our company is fully registered, probably in [January/February]. The site goes
+live on your domain when the first invoice is paid, as the offer says._ The full e-mail is S13 in
+the [scripts](../sales/scripts-sv.md).
 
 **Emergency bridge: an invoicing company (*egenanställning*).**
 
@@ -252,8 +254,8 @@ Method:
 
 1. Profit share = company profit × 50 %. Moms is not profit.
 2. Social fees (*egenavgifter*) are 28.97 % in 2026, and a deduction is made for them (R13 Q7). The
-   charge is therefore about 28.97 / 128.97 = 22.5 % of the share (our arithmetic). The 2027 rate
-   was not checked.
+   charge is therefore about 28.97 / 128.97 = 22.5 % of the share (our arithmetic, unverified).
+   The 2027 rate was not checked.
 3. Income tax on the rest depends on the basic allowance, Tyresö's municipal tax rate and the
    earned-income tax credit. None is in the research; the last column is our rough arithmetic for
    a founder with no other income (unverified). Run your own figures in Skatteverket's tax

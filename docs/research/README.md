@@ -48,8 +48,8 @@ built on:
 
 - **R08** — more than 60 real Swedish price points: do-it-yourself builders, the directory companies
   that sell by phone, 25 done-for-you subscription providers, 13 fixed-price providers, agency and
-  freelancer rates, and the booking and delivery platforms; a map of crowded and empty price bands.
-  WSM's price list (D-07) comes from this report.
+  freelancer rates, and the booking and delivery platforms; a map of crowded and less crowded
+  price bands (none is empty, see above). WSM's price list (D-07) comes from this report.
 - **R09** — how many Swedish small businesses there are per trade, how many lack a website and why,
   the official warnings about phone-sold websites, a ranking of trades for an outbound team, and
   rough market-size arithmetic.
@@ -115,7 +115,7 @@ Workflow scripts are saved in [`../../tools/research/`](../../tools/research/):
   documents: six editors rewriting to hard word budgets with run 2 applied, then four reviewers
   (consistency, Swedish language, unverified-claims backlog, red team).
 - `global-research.workflow.js` and `sweden-research.workflow.js` — the original, uncapped scripts
-  with the first twelve briefs. For run 2, copy the briefs that are still open, update the context
+  with the first twelve briefs. For a later run, copy the briefs that are still open, update the context
   to the decisions made since, and add the hard search cap from the run-1 script.
 
 ## Using the research

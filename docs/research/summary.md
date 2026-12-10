@@ -15,8 +15,9 @@ before relying on it in a contract. Nothing here is legal or tax advice._
    scam warnings point by point.
 3. A phone call is the lawful first touch. Sole traders — at least a third of Tyresö's firms — may
    not be emailed or texted before they have said yes.
-4. A live site costs about 20–30 kr a month. The scarce resource is founder hours: about 33 per
-   customer if 3 % of approaches become customers, about 70 if 1 % do.
+4. A live site costs about 20–30 kr a month (R04 §11, not fact-checked). The scarce resource is founder hours: about 33 per
+   customer if 3 % of approaches become customers, about 70 if 1 % do (R12 §3; the
+   [finance model](../business/finance-model.md), with 40 minutes per approach, gives 32 and 77).
 5. The 3 % is a guess. Nobody publishes a close rate for this method; the one Swedish first-hand
    account ended with two customers at 600 kr a month.
 6. Tyresö carries the three-month test, probably. It does not carry the year.
@@ -53,14 +54,14 @@ before relying on it in a contract. Nothing here is legal or tax advice._
 | Buyers expect one price to cover hosting, SSL, backup, domain, Swedish support, a monthly change allowance and basic SEO. | R08 |
 | Buyer guides warn about two things in subscription deals: who owns the site, and what happens when you leave. | R01, R08 |
 
-## Prices in Sweden (excl. moms, fact-checked)
+## Prices in Sweden (excl. moms; the R08 figures are fact-checked)
 
 | Finding | Source |
 |---|---|
 | Median published one-off price among 28 agencies: 7,750 kr. Most common band: 5,000–9,999 kr. Traditional agencies quote 15,000–50,000 kr for a simple site. | R08 §E |
 | **No price band is empty.** At least eight providers publish one-off prices between 10,000 and 20,000 kr, one of them at exactly 12,900 kr. At least six publish monthly prices between 600 and 800 kr. | R08 Verification log |
 | Done-for-you subscriptions cluster at 299–399 kr/month and around 995 kr/month. Sitelet charges 595 kr/month (12 months' binding). Siteflow and Synlighetsverket charge 995 kr/month with no start fee and no binding. | R08 |
-| An AI-built done-for-you offer is published at 5,000 kr + 500 kr/month, or 890 kr/month with no start fee. An owner building alone with an AI builder pays roughly 50–250 kr/month. | R07 §1 |
+| An AI-built done-for-you offer is published at 5,000 kr + 500 kr/month, or 890 kr/month with no start fee. An owner building alone with an AI builder pays roughly 50–250 kr/month. | R07 §1, not fact-checked |
 | The best-known phone seller (Eniro's business arm) lists a website at 1,059 kr/month on 24 months or 1,369 kr/month on 12 months, on a page from January 2024. hitta.se: 395 kr/month on 12 months. | R08 §B |
 | At least three Swedish competitors offer a free sketch or "finished before you pay"; seven agencies advertise a free sketch on request. | R08, R12 §1.4 |
 | A salon with a visible Bokadirekt profile pays 295–695 kr/month. Bokadirekt's booking button can be put on the salon's own site at no extra cost. Delivery apps are estimated to take 25–30 % per order (low confidence). | R08 §F, R03 |
@@ -71,7 +72,7 @@ before relying on it in a contract. Nothing here is legal or tax advice._
 | Finding | Source |
 |---|---|
 | A handelsbolag costs about 1,800 kr to register plus 250 kr for the beneficial-owner filing. An aktiebolag costs about 2,400 kr plus 250 kr and needs 25,000 kr in share capital. | R13 Q4, Q5 |
-| Bolagsverket takes about 12 working days for a new enterprise; F-skatt takes another 2–6 weeks; a bank account at a large bank a further 5–15 banking days. Filed by 11 December, the first invoice is realistically late January or February 2027. | R13 Q4, R06 §3 |
+| Bolagsverket takes about 12 working days for a new enterprise; F-skatt takes another 2–6 weeks; a bank account at a large bank a further 5–15 banking days. Filed by 11 December, the first invoice is realistically late January or February 2027. | R13 Q4; R06 §3, not fact-checked |
 | A handelsbolag does not exist until it is registered and cannot invoice before. An invoicing company can bridge the gap for about 4–6 % of the invoice. | R13 Q8 |
 | Both partners in a handelsbolag are liable for all its debts without limit; a creditor can claim everything from one of them. | R13 Q4 |
 | The handelsbolag pays no income tax. Each partner is taxed on half the profit, with 28.97 % social fees in 2026, whether or not the money is taken out. | R13 Q7 |
@@ -109,7 +110,7 @@ before relying on it in a contract. Nothing here is legal or tax advice._
 | Finding | Source |
 |---|---|
 | AI-built done-for-you sites are sold in Sweden at almost exactly WSM's price, and cheaper offers sit at 99–299 kr/month. AI-assisted building is normal, not a selling point. | R07 §1 |
-| No evidence was found that demand for done-for-you sites has collapsed. One hosting company says about half of site projects owners start themselves are abandoned (sponsored text, no study named). | R07 §2 |
+| No evidence was found that demand for done-for-you sites has collapsed. One hosting company says about half of site projects owners start themselves are abandoned (sponsored text, no study named). | R07 §2, §1.4 |
 | For Google and for AI assistants, the Google Business Profile is the largest single source of facts about a local business. | R07 §4 |
 | Image transparency duties under the EU AI Act have applied since 2 August 2026; a misleading image is unlawful in Swedish marketing law whether labelled or not. | R07 §3 |
 
@@ -129,7 +130,7 @@ before relying on it in a contract. Nothing here is legal or tax advice._
 | Finding | Source |
 |---|---|
 | Cleaning firms fit the trades kit with RUT in place of ROT. A plain one-page kit for consultants and accountants is the natural fourth. | R03 |
-| Trade-specific content is short and checkable in public registers: electricians, plumbers, restaurants (allergens), dental clinics (price list), clinics (care-provider register), driving schools (permit). | R03 §3 |
+| Trade-specific content is short and checkable in public registers: electricians, plumbers, restaurants (allergens), dental clinics (price list), clinics (care-provider register), driving schools (permit). | R03 §3, not fact-checked |
 | No lead site's price for trades firms could be confirmed, so sales calls to trades should open with a question, not a number. | R03 |
 | A restaurant's table-booking platform charges for guests from its own channels, not for bookings from the restaurant's own site. | R03 |
 
@@ -139,10 +140,10 @@ before relying on it in a contract. Nothing here is legal or tax advice._
 |---|---|
 | Late interest between businesses is the reference rate plus 8 points. A fixed 450 kr compensation applies without prior agreement; a 60 kr reminder fee only if agreed. Kronofogden: 300 kr. | R13 Q10 |
 | No statute governs suspending a service for non-payment between businesses; it has to be in the terms. | R13 Q10 |
-| One Swedish company in four is paid late; 17 % of small firms' invoices were late or unpaid in one large data set. | R11 §5.4 |
+| One Swedish company in four is paid late; 17 % of small and medium-sized firms' invoices were late or unpaid in one large data set. | R11 §5.4 |
 | A direct-debit payment costs about 2 kr; a card payment on plan A about 18 kr. | R11 §5.1, R06 §2 |
 | The three main accounting programs cost about 350–400 kr a month at 40 invoices. Tools without AI come to about 620–1,710 kr a month in the first month. | R06 |
-| An emailed yes plus an order confirmation is sufficient evidence of an agreement; no signing tool is needed for plans A and B. | R06 §6, R13 Q9 |
+| An oral yes binds a business, so an emailed yes does too; a signing tool buys evidence, not validity. R06 recommends an emailed yes plus an order confirmation for plans A and B, with no signing tool. | R13 Q9; R06 §6 |
 
 ## Sites WSM delivers
 

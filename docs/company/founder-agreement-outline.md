@@ -73,7 +73,8 @@ How a buy-out sum is taxed was not researched (unverified). Ask an accountant th
 R10's advice: spend at most 1,500 kr now and save the lawyer for the shareholders' agreement.
 
 Free reading of your own text: a start-up adviser (not a legal review, R10 §6), or Företagarna's
-legal phone line once the HB exists (unlimited calls; membership 1,850 kr a year, R06 §5).
+legal phone line once the HB exists (unlimited calls; membership 1,850 kr a year: R06 §5, not
+fact-checked).
 
 ## Ten questions to answer together before signing
 

@@ -23,7 +23,7 @@ paste the output over the generated section of this document.
    the Low scenario stays near break-even on cash. What the Low scenario does not do is pay two
    people.
 5. **Plan B with no binding is the weak spot.** A plan B customer who leaves after 3 months has paid
-   2,985 kr for about 32 hours of founder time — about 80 kr an hour.
+   2,985 kr for about 32 hours of founder time — about 80 kr an hour after variable costs.
 6. **The 3-month checkpoint (D-06) lines up with the scenarios:** Base has 6 signed customers after
    month 3, Low has 2. Fewer than 5 means the business is on the Low track.
 7. **Base is a target, not a forecast.** Its two key inputs are guesses that the research could not
@@ -44,9 +44,9 @@ None of these are measured yet. Each one is replaced by WSM's own number as soon
 | Support time per live site | 20 minutes/month | R02 planning figure; the included allowance is 60 minutes (D-13) | 10 live sites, 2 months |
 | Plan mix of new customers | A 60 % · B 25 % · C 15 % | Guess; A is the lead offer | 10 customers |
 | Monthly cancellations, plans A and B | 4 % (Low 6 %, High 2.5 %) | Optimistic. R02: 3 % is a reasonable plan after a minimum term, 5–7 % for no-commitment plans, 1.5 % a floor. WSM has no minimum term; the start fee on plan A is the only commitment. See the sensitivity table | 6 months |
-| Variable cost per live site | 40 kr/month | R04 puts hosting and domain at 19–33 kr a month, nearly all of it the .se fee (223–329 kr a year); the rest is invoicing and payment fees | First invoices from suppliers |
-| One-off cost per new customer | 300 kr | Estimate: domain registration, travel (unverified) | 5 customers |
-| Fixed costs | 3,000 kr/month | R06 prices the tools without AI at about 620–1,710 kr a month in month 1; AI subscriptions add about 440–2,200 kr (R04). The two fit inside 3,000 kr only with the cheaper AI plans | First 2 months of real costs |
+| Variable cost per live site | 40 kr/month | R04 (not fact-checked) puts hosting and domain at 19–33 kr a month, nearly all of it the .se fee (223–329 kr a year); the rest is invoicing and payment fees | First invoices from suppliers |
+| One-off cost per new customer | 300 kr | Our own estimate for domain registration and travel; no report prices it | 5 customers |
+| Fixed costs | 3,000 kr/month | R06 (not fact-checked) prices the tools without AI at about 620–1,710 kr a month in month 1; AI subscriptions add about 440–2,200 kr (R04). The two fit inside 3,000 kr only with the cheaper AI plans | First 2 months of real costs |
 | Founder time available | 2 × 140 productive hours/month | 75 % of it counted as available for winning and delivering customers | — |
 | Start-up costs before the first sale | Not in the tables | Registration, agreement, insurance, a possible bank start fee and three months of tools: roughly 8,000–26,000 kr according to the reports' own figures, against a budget of 5,000–25,000 kr. See the start budget in [`plan.md`](../../plan.md) | — |
 
@@ -184,10 +184,10 @@ first year.
 ## From profit to money in the pocket
 
 In a handelsbolag each partner is taxed personally on half the profit, with social fees
-(*egenavgifter*) and municipal income tax on top. As a rough guide, 35,000 kr/month in profit is
-17,500 kr each before tax, and noticeably less after — the exact figure depends on municipality and
-deductions. _(Unverified — calculate it with Skatteverket's own tools; see the
-[company set-up notes](../company/company-setup-sweden.md).)_ Plan living costs on the after-tax
+(*egenavgifter*, 28.97 % in 2026) and income tax on top (R13 Q7). As a rough guide, 35,000 kr/month
+in profit is 17,500 kr each before tax, and noticeably less after — the exact figure depends on
+municipality and deductions _(unverified: no report calculates it; use Skatteverket's own tools and
+see the [company set-up notes](../company/company-setup-sweden.md))_. Plan living costs on the after-tax
 figure, not on the profit line.
 
 ## Triggers

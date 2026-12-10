@@ -37,7 +37,7 @@ Ready-to-use Swedish texts for every customer contact, each with a short English
 | `[wsm-domän]` `[förslagssida]` | WSM's website; its page "Har du fått ett förslag från oss?" (D-41) |
 | `[signatur]` | Name · `WSM – [Bolagsnamn], org.nr [org.nr]` · postal address (open, Q-43) · phone · e-mail · website |
 
-Until the organisation number exists (about 30 December, R13 Q4), and only once the application is filed, the signature says: "Handelsbolaget är under registrering hos Bolagsverket. Vi fakturerar ingenting innan dess." (_The partnership is being registered. We invoice nothing before then._)
+Until the organisation number exists (around New Year, R13 Q4), and only once the application is filed, the signature says: "Handelsbolaget är under registrering hos Bolagsverket. Vi fakturerar ingenting innan dess." (_The partnership is being registered. We invoice nothing before then._)
 
 ## S1. Phone opener: no website
 
@@ -45,7 +45,7 @@ For leads with no site, a dead site, or only a social-media or booking page.
 
 > Hej, jag heter [Förnamn] [Efternamn] och ringer från WSM här i Tyresö. Är det du som driver [Företag]?
 >
-> Det här är ett säljsamtal, så säg till direkt om det passar dåligt. Vi är två personer som bygger hemsidor åt lokala företag. Jag hittade [Företag] på [källa] och såg att ni inte har någon egen hemsida, så jag har redan gjort ett förslag på hur den skulle kunna se ut. Får jag mejla eller sms:a bilden, så kan du titta i lugn och ro?
+> Det här är ett säljsamtal, så säg till direkt om det passar dåligt. Vi är två personer som bygger hemsidor åt lokala företag. Jag hittade [Företag] på [källa] och såg att ni inte har någon egen hemsida. Så jag har redan gjort ett förslag på hur den skulle kunna se ut. Får jag mejla eller sms:a bilden, så kan du titta i lugn och ro?
 >
 > Du bestämmer ingenting i telefon. Allt får du skriftligt, och säger du nej stryker jag er från listan direkt.
 
@@ -53,19 +53,19 @@ _I'm [name], calling from WSM here in Tyresö. Do you run [Company]? This is a s
 
 | When | Say | Gloss |
 |---|---|---|
-| Pilot | Vi är två personer som precis har startat ett eget företag här i Tyresö. | _We are two people who have just started our own company here in Tyresö._ |
-| No-picture half (D-44): no proposal sentence | Får jag mejla eller sms:a en länk till våra priser och villkor? | _May I e-mail or text a link to our prices and terms?_ |
-| Picture not made yet (open, Q-09) | … så jag vill gärna göra ett förslag. Får jag skicka bilden inom en timme? | _… so I would like to make a proposal. May I send the picture within the hour?_ |
+| Pilot: instead of the "Vi är två personer" sentence | Vi är två personer som precis har startat eget, och vi bygger hemsidor åt lokala företag. | _We are two people who have just started our own business, and we build websites for local businesses._ |
+| No-picture half (D-44): leave out the "Så jag har redan gjort" sentence | Får jag mejla eller sms:a en länk till våra priser och villkor? | _May I e-mail or text a link to our prices and terms?_ |
+| Picture not made yet (open, Q-09): instead of the "Så jag har redan gjort" sentence and the ask | Jag vill gärna göra ett förslag på hur den skulle kunna se ut. Får jag mejla eller sms:a bilden inom en timme? | _I would like to make a proposal for how it could look. May I e-mail or text the picture within the hour?_ |
 | Yes | Tack. Vilken adress eller vilket nummer? Bilden kommer inom en timme. Får jag ringa på [dag]? | _Thanks. Which address or number? It comes within the hour. May I call on [day]?_ |
 | Yes, sole trader: the owner writes first (D-25) | Sms:a gärna "bild" till det här numret, så skickar jag den direkt. | _Text "bild" to this number and I'll send it at once._ |
-| No | Det är helt okej. Då stryker jag er från listan. Tack för din tid. | _That's fine. I'll take you off the list. Thanks for your time._ |
+| No | Det är helt okej. Då stryker jag er från listan. Tack för att du tog dig tid. | _That's fine. I'll take you off the list. Thanks for taking the time._ |
 | Wants to buy | Ett ja i telefon räcker inte hos oss. Jag mejlar erbjudandet i dag. | _A yes on the phone is not enough with us. I'll e-mail the offer today._ |
 
 Log every yes at once: date, time, the words used (D-25).
 
 ## S2. Phone opener: outdated website
 
-As S1; only the "Jag hittade" sentence and the ask change. The observation must be true, checked the same day. Never call the site bad or old.
+As S1; only the "Jag hittade" sentence, the proposal sentence and the ask change. The observation must be true, checked the same day. Never call the site bad or old.
 
 > Jag hittade [Företag] på [källa], tittade på er hemsida i mobilen och såg att [en konkret sak]. Jag har gjort ett förslag på hur sidan skulle kunna se ut i dag. Får jag mejla eller sms:a bilden, så kan du jämföra själv?
 
@@ -109,19 +109,21 @@ _Not yet; the company is being registered. You get the number in writing before 
 |---|---|---|
 | S3c. Var har ni fått mitt nummer ifrån? | Vi hittade [Företag] på [källa], där numret står som företagets. Vill du att jag stryker er från listan gör jag det direkt. | _Found on [source], listed as the business's number. Shall I take you off the list?_ |
 | S3d. Spelar ni in samtalet? | Nej. Vi spelar aldrig in samtal. Det vi kommer överens om får du skriftligt, och inget gäller förrän du har svarat ja skriftligt. | _No, never. What we agree on comes in writing; nothing counts before your written yes._ |
-| S3e. Jag hittade samma för 500 kr i månaden. | Det finns billigare, det stämmer. Skillnaden är att vi finns här i Tyresö, att förslaget redan är klart, och att det är oss två du ringer när något ska ändras. Titta på bilden och jämför. | _Cheaper exists, true. We are here in Tyresö, the proposal is made, and you call the two of us for changes. Compare._ |
-| S3f. Jag gör det själv med AI. | Det går, och verktygen är bra. Det som tar tid är resten: texter, Google-profil, domän och att hålla allt uppdaterat. Det gör vi åt er. Får jag skicka bilden att jämföra med? | _You can; the tools are good. The rest takes the time, and we do it. May I send the picture to compare?_ |
+| S3e. Jag hittade samma sak för 500 kr i månaden. | Det finns billigare, det stämmer. Skillnaden är att vi finns här i Tyresö, att förslaget redan är klart, och att det är oss två du ringer när något ska ändras. Titta på bilden och jämför. | _Cheaper exists, true. We are here in Tyresö, the proposal is made, and you call the two of us for changes. Compare._ |
+| S3f. Jag gör det själv med AI. | Det går, och verktygen är bra. Det som tar tid är resten: texter, Google-profil, domän och att hålla allt uppdaterat. Det gör vi åt er. Får jag skicka bilden, så har du något att jämföra med? | _You can; the tools are good. The rest takes the time, and we do it. May I send the picture, so you have something to compare with?_ |
 | S3g. Jag har inte tid. | Det förstår jag. Därför sköter vi allt: text, Google-profil, domän och ändringar. Får jag skicka bilden, så tittar du när det passar? | _That is why we do it all. May I send the picture, for when it suits you?_ |
 
 S3e: no discount; never run a competitor down. More objections: [playbook](outbound-playbook.md), section 7.
 
 ## S4. Voicemail
 
-Counts as one of the four contacts (D-43).
+Counts as one of the four contacts: the playbook's own reading of "a delivered message" in D-43, not a decision.
 
 > Hej, det här är [Förnamn] [Efternamn] från WSM här i Tyresö. Det här är ett säljsamtal, så jag fattar mig kort. Vi bygger hemsidor åt lokala företag. Jag hittade [Företag] på [källa] och har gjort ett förslag till er. Du når mig på [telefonnummer]. Vill du inte att jag ringer igen? Sms:a "nej tack" till det här numret, så stryker jag er från listan.
 
 _[Name], WSM, Tyresö. A sales call, briefly: we build websites for local businesses; I found you on [source] and have made a proposal. Call [number], or text "nej tack" to leave the list._
+
+No-picture half (D-44), or no picture made yet: say "Jag hittade [Företag] på [källa]." and stop there. "Har gjort ett förslag" is said only when it is true (rule 5).
 
 ## S5. Message to a sole trader after a yes on the phone
 
@@ -135,6 +137,14 @@ _Thanks for the call. The proposal you said I could send: a draft, nothing publi
 
 As an e-mail: add a subject and `[signatur]`.
 
+No-picture half (D-44), where the owner said yes to the link:
+
+```text
+Hej [Förnamn]. [Förnamn] [Efternamn] från WSM i Tyresö här. Tack för samtalet. Här är länken till våra priser och villkor som du sa att jag fick skicka: [wsm-domän]. Vill du inte höra mer? Svara "nej tack", så stryker jag er från listan.
+```
+
+_Thanks for the call. The link to our prices and terms that you said I could send. "Nej tack" takes you off the list._
+
 ## S6. First e-mail to a company address
 
 Only to the general address of an AB or HB; never to a sole trader or a named person (R13 Q1). Not in the pilot. Picture attached.
@@ -146,9 +156,9 @@ Hej,
 
 Jag heter [Förnamn] [Efternamn] och driver WSM tillsammans med [Förnamn 2] här i Tyresö. Vi bygger hemsidor åt lokala företag. Det här är reklam som ni inte har bett om, så jag håller det kort.
 
-Jag har gjort ett förslag på hur en hemsida för [Företag] skulle kunna se ut. Bilden är bifogad. Den är ett utkast som tillhör oss: inget är publicerat, bilderna är exempel, och vi tar bort den efter 21 dagar om ni inte hör av er. Mer om varför ni har fått den: [förslagssida]
+Jag har gjort ett förslag på hur en hemsida för [Företag] skulle kunna se ut. Bilden är bifogad. Det är ett utkast som tillhör oss: inget är publicerat, bilderna är exempel, och vi tar bort förslaget efter 21 dagar om ni inte hör av er. Mer om varför ni har fått det: [förslagssida]
 
-Gillar ni förslaget sköter vi allt: text, Google-profil, domän och ändringar. Priserna står på [wsm-domän]: ungefär en tusenlapp i månaden första året exklusive moms (ungefär 1 250 kr med moms). Ni bestämmer ingenting förrän ni har fått ett skriftligt erbjudande.
+Gillar ni förslaget sköter vi allt: text, Google-profil, domän och ändringar. Priserna står på [wsm-domän]: ungefär en tusenlapp i månaden första året, exklusive moms (ungefär 1 250 kr inklusive moms). Ni bestämmer ingenting förrän ni har fått ett skriftligt erbjudande.
 
 Vill ni inte ha fler mejl från oss? Svara "nej tack", så tar jag bort er adress direkt.
 
@@ -161,7 +171,7 @@ Vi hittade er adress på [källa].
 _Who we are; unrequested advertising; the attached draft is ours, unpublished, deleted after 21 days; we do all of it; price excl. and incl. moms; nothing decided before a written offer; opt-out; source of the address._
 
 - Marketing notice, sender, source and opt-out go in every marketing e-mail, also to a company (R13 Q1; D-25).
-- No-picture half (D-44): delete the second paragraph and the attachment.
+- No-picture half (D-44): delete the second paragraph and the attachment. The subject becomes "En hemsida för [Företag] – från WSM i Tyresö" (_A website for [Company] – from WSM in Tyresö_), and the third paragraph opens "Vi sköter allt: text, Google-profil, domän och ändringar." (_We do all of it: …_). Nothing in the e-mail may mention a proposal that was not made.
 
 ## S7. Follow-up call
 
@@ -171,6 +181,9 @@ Day 2.
 
 _[Name] from WSM again. I sent the proposal last [Tuesday]. Had a chance to look?_
 
+- No-picture half (D-44): "I [tisdags] skickade jag en länk till våra priser och villkor." (_Last [Tuesday] I sent a link to our prices and terms._)
+- If someone other than the owner answers: say who you are as in S1 and ask when the owner can be reached. Do not pitch ([playbook](outbound-playbook.md), section 5).
+
 ## S8. Follow-up e-mail to a company
 
 A reply in the same thread. Also for an owner who agreed to e-mail.
@@ -178,7 +191,7 @@ A reply in the same thread. Also for an owner who agreed to e-mail.
 ```text
 Hej,
 
-Jag ville bara höra att förslaget till [Företag] kom fram. Bilden är bifogad igen.
+Jag vill bara höra om förslaget till [Företag] kom fram. Bilden är bifogad igen.
 
 Svara gärna med en rad om vad ni tycker. Skriver ni "nej tack" tar jag bort er adress direkt.
 
@@ -190,7 +203,9 @@ Det här är reklam från WSM. Vi hittade er adress på [källa].
 
 _Did the proposal arrive? Reply with a line; "nej tack" removes your address. Advertising from WSM; address found on [source]._
 
-Day 5–7, to an owner who showed interest, add: "Nu finns förslaget som en riktig sida: [länk]. Vi tar bort den [datum]." (_Now a real page: [link]. Removed on [date]._)
+- To an owner who gave the address on a call: delete the "Vi hittade er adress" sentence. It is not true for that address.
+- No-picture half (D-44): the first paragraph is "Jag vill bara höra om mitt mejl om en hemsida till [Företag] kom fram." (_I just want to hear whether my e-mail about a website for [Company] arrived._)
+- Day 5–7, to an owner who showed interest, add: "Nu kan ni klicka runt i förslaget på en privat länk: [länk]. Vi tar bort sidan den [datum]." (_Now you can click around in the proposal on a private link: [link]. We remove the page on [date]._)
 
 ## S9. At a visit, handing over a printed proposal
 
@@ -202,10 +217,10 @@ _As S1, in person: this is a sales visit; two of us build websites for businesse
 
 ## S10. The last message (day 14)
 
-The fourth and last contact (D-43). `[datum]`: 21 days after the proposal was sent (D-41). To a company, add `[signatur]` and S8's footer lines. Without a yes to written messages, say it on a call or a voicemail.
+The fourth and last contact (D-43). `[datum]`: 21 days after the proposal was sent (D-41). Without a yes to written messages, say it on a call or a voicemail. No-picture half (D-44): write "om en hemsida till [Företag]" (_about a website for [Company]_) and delete the "Vi tar bort förslaget" sentence.
 
 ```text
-Hej [Förnamn],
+Hej [Förnamn], det är [Förnamn] [Efternamn] från WSM i Tyresö.
 
 Jag har hört av mig några gånger om förslaget till [Företag] och vill inte tjata. Det här är mitt sista meddelande.
 
@@ -215,7 +230,15 @@ Vänliga hälsningar
 [Förnamn] [Efternamn], WSM i Tyresö
 ```
 
-_I don't want to nag; this is my last message. We remove the proposal on [date]. Reach me later on [number]._
+_[Name] from WSM in Tyresö. I don't want to nag; this is my last message. We remove the proposal on [date]. Reach me later on [number]._
+
+To a company's general address: open with "Hej, det är …", write "når ni mig", and end with `[signatur]`, the line below and S8's footer lines. Every marketing e-mail to a company says how to opt out (D-25).
+
+```text
+Vill ni inte att vi hör av oss igen? Svara "nej tack", så tar jag bort er adress direkt.
+```
+
+_Don't want to hear from us again? Reply "nej tack" and I remove your address at once._
 
 ## S11. The written offer
 
@@ -229,7 +252,7 @@ Hej [Förnamn],
 Tack för [mötet/samtalet] i dag. Här kommer allt skriftligt. Ni behöver inte svara direkt.
 
 DET HÄR INGÅR
-- Er företagsprofil på Google: vi sätter upp den eller ser över den, med samma uppgifter som på hemsidan. Profilen är er.
+- Er företagsprofil på Google: vi skapar den eller ser över den, med samma uppgifter som på hemsidan. Profilen är er.
 - En färdig hemsida utifrån förslaget: en lång sida eller upp till cirka 5 sidor, med text på svenska som vi skriver utifrån era svar på några frågor.
 - Drift, SSL-certifikat, säkerhetskopior och en .se-domän i ert namn. Vi betalar årsavgiften för en ny domän; en domän ni redan har betalar ni som förut.
 - Bokningslänk, meny eller prislista, öppettider, kontaktformulär, ring-knapp och karta.
@@ -249,12 +272,12 @@ Därför halverar vi startavgiften i alternativ A till 2 450 kr (3 062,50 kr). I
 
 VILLKOREN I KLARTEXT
 1. Ingen bindningstid. Ni säger upp när som helst med ett mejl. Tjänsten gäller den betalda månaden ut.
-2. Ni ser designen innan ni betalar. Den första fakturan skickas när ni har godkänt designen, med 10 dagars betalningstid, och sidan läggs ut på er domän när den är betald. Månadsavgiften faktureras i förskott.
+2. Ni ser designen innan ni betalar. Den första fakturan skickas när ni har godkänt designen, med 10 dagars betalningstid, och sidan läggs ut på er domän när fakturan är betald. Månadsavgiften faktureras i förskott.
 3. Domänen är alltid er. Den registreras i ert namn. Vi håller aldrig kvar en domän eller en mejladress.
 4. Om fakturor inte betalas skickar vi en påminnelse och sedan en skriftlig varning. 30 dagar efter förfallodagen tas sidan tillfälligt ner, och efter 60 dagar stängs den.
 5. Om ni vill ta med er sidan. Med engångspriset (C) äger ni sidan. Med A eller B kan ni när som helst köpa loss den, till ett pris som sjunker varje månad: 12 900 kr (16 125 kr) minus betald startavgift, minus 300 kr (375 kr) per betald månad i alternativ A eller 500 kr (625 kr) i alternativ B. Efter 24 betalda månader får ni den utan kostnad om ni ber om det.
 6. Alltid skriftligt. Inget som sägs i telefon gäller förrän ni har fått erbjudandet på mejl och svarat ja skriftligt.
-7. 14 dagar att ändra sig. Som ny kund kan ni ångra er inom 14 dagar från ert skriftliga ja och få tillbaka allt ni har betalat.
+7. 14 dagar att ångra sig. Som ny kund kan ni ångra er inom 14 dagar från ert skriftliga ja och få tillbaka allt ni har betalat.
 
 Vid sen betalning tar vi ut dröjsmålsränta enligt räntelagen och en påminnelseavgift på 60 kr.
 
@@ -284,12 +307,14 @@ Tack för ert ja. Den [datum] svarade ni skriftligt på vår offert: "[kundens s
 
 Beställare: [Företag], org.nr [kundens org.nr]
 Leverantör: WSM – [Bolagsnamn], org.nr [org.nr]
-Ert val: [A. Start + månad: 4 900 kr (6 125 kr inklusive moms) i startavgift och 595 kr (743,75 kr) per månad]
+Ert val: [A. Start + månad: 4 900 kr (6 125 kr) i startavgift och 595 kr (743,75 kr) per månad]
+Priserna är exklusive moms. Priset inklusive 25 % moms står inom parentes.
 
+Så går vi vidare:
 1. Ni svarar på frågorna i bilagan.
 2. Vi bygger sidan och skickar en länk.
 3. Ni godkänner designen med ett mejl och får den första fakturan, med 10 dagars betalningstid.
-4. När den är betald lägger vi ut sidan på [domän].
+4. När fakturan är betald lägger vi ut sidan på [domän].
 
 Ni kan ångra er till och med [datum] och få tillbaka allt ni har betalat.
 
@@ -311,9 +336,9 @@ Until WSM has organisation number, F-skatt and moms number (default; open, Q-38)
 ```text
 Hej [Förnamn],
 
-Tack för ert ja. Vi bygger sidan nu, och ni ser den på en privat länk.
+Tack för ert ja. Vi bygger sidan nu, och ni får se den på en privat länk.
 
-Fakturan kommer när vårt bolag är färdigregistrerat, vilket vi räknar med i [januari/februari]. Orderbekräftelsen med vårt organisationsnummer skickar vi så snart numret finns. Sidan läggs ut på er domän när den första fakturan är betald, precis som det står i offerten.
+Fakturan kommer när vårt bolag är färdigregistrerat, troligen i [januari/februari]. Orderbekräftelsen med vårt organisationsnummer skickar vi så snart numret finns. Sidan läggs ut på er domän när den första fakturan är betald, precis som det står i offerten.
 
 Ni betalar ingenting innan dess, och aldrig till ett privat konto.
 
@@ -321,7 +346,7 @@ Vänliga hälsningar
 [Förnamn] [Efternamn], WSM i Tyresö
 ```
 
-_We build now; you see the site on a private link. Invoice when our company is registered, expected in [month]; order confirmation when the organisation number exists. Live when the invoice is paid. Pay nothing before then, never to a private account._
+_We build now; you will see the site on a private link. Invoice when our company is registered, probably in [month]; order confirmation when the organisation number exists. Live when the invoice is paid. Pay nothing before then, never to a private account._
 
 ## S14. Handover at launch
 
@@ -334,9 +359,9 @@ Hej [Förnamn],
 
 Nu ligger er nya hemsida ute: [länk]
 
-- Er företagsprofil på Google är [uppsatt / uppdaterad] med samma uppgifter som på sidan. Profilen är er.
+- Er företagsprofil på Google är [skapad / uppdaterad] med samma uppgifter som på sidan. Profilen är er.
 - [Ny domän: domänen är registrerad i ert namn, och vi betalar årsavgiften.]
-- [Egen domän: sidans adress är www.[domän], och [domän] utan www skickas dit. Vi har lagt till en DNS-post för www och en omdirigering. Mejlposter och namnservrar är orörda, och vi testade mejlen före och efter.]
+- [Egen domän: sidans adress är www.[domän], och [domän] utan www leder dit. Vi har lagt till en DNS-post för www och en omdirigering. Era mejlinställningar och namnservrar är orörda, och vi testade mejlen före och efter.]
 - Ändringar: mejla [e-postadress] eller sms:a [telefonnummer]. Upp till 60 minuter per månad ingår. Behövs mer säger vi till först: 750 kr per timme exklusive moms (937,50 kr inklusive moms).
 - Månadsavgiften faktureras i förskott. Ni säger upp med ett mejl.
 - [Ni kan ångra er till och med [datum] och få tillbaka allt ni har betalat.]

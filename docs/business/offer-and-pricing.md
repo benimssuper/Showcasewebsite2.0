@@ -12,7 +12,7 @@ _Version 1.2, 9 December 2026 (after research runs 1 and 2). All prices in SEK *
 In Swedish, for the pitch and the website:
 
 > **"Vi är två personer här i Tyresö som bygger hemsidor åt lokala företag. Vi har gjort ett förslag
-> på hur er nya hemsida kan se ut. Gillar ni det sköter vi allt — fast pris, ingen bindningstid."**
+> på hur er nya hemsida kan se ut. Gillar ni det sköter vi allt – fast pris, ingen bindningstid."**
 
 ## What sets WSM apart — and what does not
 
@@ -20,7 +20,7 @@ The research is blunt about this, so the offer should be too.
 
 | Claim | Is it a difference? | Evidence |
 |---|---|---|
-| Price | **No.** Others publish 595 kr/month, 995 kr/month with no start fee and no binding, and 12,900 kr one-off. An AI-built offer is published at 5,000 kr + 500 kr/month | R08 fact-check, R07 |
+| Price | **No.** Others publish 595 kr/month, 995 kr/month with no start fee and no binding, and 12,900 kr one-off. An AI-built offer is published at 5,000 kr + 500 kr/month | R08 fact-check; R07 (not fact-checked) |
 | No binding period | **No longer.** At least three Swedish providers publish it. It is a condition for being trusted | R08, R07 |
 | A free sketch before you pay | **No.** At least three competitors offer it, on request | R08, R12 |
 | Built with AI | **No.** It is now normal, and not something to lead with | R07 |
@@ -39,7 +39,7 @@ Tyresö, att förslaget redan är klart, och att det är oss två du ringer när
 ## Who it is for
 
 Small businesses with 0–9 employees in Tyresö and nearby, then Haninge and the rest of Stockholm
-(D-01, D-02, D-51). Tyresö is a trades town: about a quarter of its companies are in construction.
+(D-01, D-02, D-51). Tyresö is a trades town: about a quarter of its companies are in construction (R14 §1).
 The typical buyer has no website, an outdated one, or only a Facebook, Instagram or Bokadirekt page.
 
 ## Price list v1 (D-07)
@@ -75,7 +75,7 @@ open question (Q-37).
 - Contact form, click-to-call button, map
 - Basic local SEO and structured business data
 - What the trade has to show: F-skatt and insurance for trades, an allergen line for restaurants,
-  and so on ([R03](../research/03-what-each-trade-needs.md))
+  and so on ([R03](../research/03-what-each-trade-needs.md), not fact-checked)
 - Changes by message: up to 60 minutes a month (D-13)
 - Support in Swedish and English
 
@@ -150,7 +150,7 @@ customer.
 | Median published one-off price among 28 Swedish agencies: 7,750 kr; most common band 5,000–9,999 kr | Plan C at 12,900 kr is above the median, in a band where at least eight others publish prices (DagensWebb at exactly 12,900 kr) |
 | Done-for-you subscriptions cluster at 299–399 kr/month and around 995 kr/month, with at least six prices between 600 and 800 kr | Plan A's 595 kr is mid-market (Sitelet charges the same); plan B's 995 kr matches Siteflow and Synlighetsverket, who also have no start fee and no binding |
 | Eniro's business arm lists a website at 1,059 kr/month on 24 months or 1,369 kr/month on 12 months (a page from January 2024) | WSM costs about the same per month as the best-known phone seller, with no binding at all |
-| An AI-built done-for-you offer is published at 5,000 kr + 500 kr/month, or 890 kr/month with no start fee | The same job is already sold at plan A's price with AI named as the method |
+| An AI-built done-for-you offer is published at 5,000 kr + 500 kr/month, or 890 kr/month with no start fee (R07 §1.3, not fact-checked) | The same job is already sold at plan A's price with AI named as the method |
 | Traditional agencies quote 15,000–50,000 kr for a simple site | WSM is clearly below them |
 | Buyers expect hosting, SSL, backup, domain, support, a change allowance and basic SEO in one price | All of it is included (D-14) |
 
@@ -186,8 +186,8 @@ hours of work. That is the accepted cost of D-08. Two rules keep it under contro
 - Quote prices excl. moms to businesses, state "exkl. moms" every time, and show the amount incl.
   moms next to it in writing.
 - Most customers deduct the moms, so the price excl. moms is their real cost. Some cannot — a firm
-  that is not registered for moms itself, or one whose own sales are moms-exempt, such as much of
-  healthcare and dental care _(unverified)_. For them plan A costs 15,050 kr in year 1, and that is
+  that is not registered for moms itself (R13 Q6), or one whose own sales are moms-exempt, such as
+  much of healthcare and dental care _(unverified)_. For them plan A costs 15,050 kr in year 1, and that is
   the figure to say.
 
 ## Discount rules
