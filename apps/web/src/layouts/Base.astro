@@ -1,0 +1,36 @@
+---
+/**
+ * The page shell. No scripts, no cookies, no third-party requests
+ * (spec section 8; R13 Q12). A page is indexed only when every fact in
+ * src/config/facts.ts is filled in: until then it is a draft.
+ */
+import { facts, missingFacts } from '../config/facts';
+import { copy } from '../content/copy';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title = copy.meta.title, description = copy.meta.description } = Astro.props;
+const draft = missingFacts().length > 0;
+const canonical = facts.domain ? `https://${facts.domain}${Astro.url.pathname}` : null;
+---
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {draft ? <meta name="robots" content="noindex, nofollow" /> : canonical && <link rel="canonical" href={canonical} />}
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <slot name="head" />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

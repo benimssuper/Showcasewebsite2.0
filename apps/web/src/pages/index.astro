@@ -1,0 +1,182 @@
+---
+/**
+ * The minimal one-page site (docs/tech/showcase-site-spec.md, section 9).
+ * Exactly: header with the number; who we are; the two answers of section 1;
+ * "Har vi ringt er?" with the picture block; prices; the seven terms;
+ * contact; footer with identity and the status line. Nothing else.
+ */
+import Base from '../layouts/Base.astro';
+import Fill from '../components/Fill.astro';
+import Parts from '../components/Parts.astro';
+import FounderPhoto from '../components/FounderPhoto.astro';
+import { facts, phoneHref } from '../config/facts';
+import { copy, plans, priceSentence, priceSentenceInclMoms, terms } from '../content/copy';
+
+const [first, second] = facts.founders;
+const fullName = (f: typeof first, i: number) =>
+  f.firstName && f.lastName ? `${f.firstName} ${f.lastName}` : null;
+const nameToken = (i: number) => (i === 0 ? '[Förnamn Efternamn]' : '[Förnamn Efternamn 2]');
+
+const ctaHref = facts.email
+  ? `mailto:${facts.email}?subject=${encodeURIComponent(copy.contact.cta)}`
+  : null;
+const { company } = facts;
+---
+<Base>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="WSM, till början av sidan">WSM</a>
+    <p class="header-phone">
+      <span class="header-phone__label">{copy.header.phoneLabel}</span>{" "}
+      <Fill text="[telefonnummer]" />
+    </p>
+  </header>
+
+  <main id="innehall">
+    <section class="hero" aria-labelledby="vilka">
+      <h1 id="vilka"><Fill text={copy.hero.headline} /></h1>
+      <p class="hero__sub">{copy.hero.sub}</p>
+      <ul class="founders" role="list">
+        {
+          facts.founders.map((f, i) => (
+            <li class="founder">
+              <FounderPhoto founder={f} index={i} width={320} />
+              <p class="founder__name">
+                {fullName(f, i) ?? (
+                  <span class="placeholder" data-placeholder>
+                    {nameToken(i)}
+                  </span>
+                )}
+              </p>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="answers" aria-label="Pris och villkor i korthet">
+      <div class="answer">
+        <h2>{copy.answers.cost.question}</h2>
+        <p>{priceSentence} {priceSentenceInclMoms}</p>
+        <p><a href="#priser">{copy.answers.cost.link}</a></p>
+      </div>
+      <div class="answer">
+        <h2>{copy.answers.tied.question}</h2>
+        <p>{copy.answers.tied.text}</p>
+        <p><a href="#villkor">{copy.answers.tied.link}</a></p>
+      </div>
+    </section>
+
+    <section class="called" id="har-vi-ringt" aria-labelledby="har-vi-ringt-rubrik">
+      <h2 id="har-vi-ringt-rubrik">{copy.called.heading}</h2>
+      {copy.called.paragraphs.map((p) => <p><Fill text={p} /></p>)}
+      <p class="called__stop"><Fill text={copy.called.stop} /></p>
+      <aside class="picture-note" aria-labelledby="bild-rubrik">
+        <h3 id="bild-rubrik">{copy.picture.heading}</h3>
+        <p>{copy.picture.text}</p>
+      </aside>
+    </section>
+
+    <section class="prices" id="priser" aria-labelledby="priser-rubrik">
+      <h2 id="priser-rubrik">{copy.prices.heading}</h2>
+      <p class="section-sub">{copy.prices.sub}</p>
+      <ol class="plans" role="list">
+        {
+          plans.map((plan) => (
+            <li class="plan" data-plan={plan.letter}>
+              <h3 class="plan__name">
+                {plan.letter}. {plan.name}
+                {plan.note && <span class="plan__note">({plan.note})</span>}
+              </h3>
+              <p class="plan__price">
+                <Parts parts={plan.parts} />
+              </p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <section class="terms" id="villkor" aria-labelledby="villkor-rubrik">
+      <h2 id="villkor-rubrik">{copy.terms.heading}</h2>
+      <p class="section-sub">{copy.terms.sub}</p>
+      <ol class="terms__list">
+        {
+          terms.map((term) => (
+            <li>
+              <strong>{term.lead}</strong> <Parts parts={term.rest} />
+            </li>
+          ))
+        }
+      </ol>
+      <p class="terms__changed">{copy.terms.changed} {facts.termsChanged}.</p>
+    </section>
+
+    <section class="contact" id="kontakt" aria-labelledby="kontakt-rubrik">
+      <h2 id="kontakt-rubrik">{copy.contact.heading}</h2>
+      <p class="section-sub">{copy.contact.sub}</p>
+      {
+        ctaHref ? (
+          <a class="cta" href={ctaHref}>{copy.contact.cta}</a>
+        ) : (
+          <span class="cta cta--draft">{copy.contact.cta} <span class="placeholder" data-placeholder>[e-postadress]</span></span>
+        )
+      }
+      <dl class="contact__ways">
+        <div>
+          <dt>{copy.contact.phoneLabel}</dt>
+          <dd><Fill text="[telefonnummer]" /></dd>
+        </div>
+        <div>
+          <dt>{copy.contact.emailLabel}</dt>
+          <dd><Fill text="[e-postadress]" /></dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__who">
+      <strong>WSM</strong>
+      {
+        facts.founders.map((f, i) => (
+          <span>
+            {fullName(f, i) ?? (
+              <span class="placeholder" data-placeholder>
+                {nameToken(i)}
+              </span>
+            )}
+          </span>
+        ))
+      }
+    </p>
+    <address class="site-footer__address">
+      {
+        facts.postalAddress?.length ? (
+          facts.postalAddress.map((line) => <span>{line}</span>)
+        ) : (
+          <span class="placeholder" data-placeholder>[postadress]</span>
+        )
+      }
+      <span><Fill text="[e-postadress]" /></span>
+      <span><Fill text="[telefonnummer]" /></span>
+    </address>
+    {
+      company.stage === 'registered' ? (
+        <p class="site-footer__company">
+          {company.registeredName ?? <span class="placeholder" data-placeholder>[Bolagsnamn]</span>}
+          <span>
+            {copy.footer.orgNumber} {company.orgNumber ?? <span class="placeholder" data-placeholder>[org.nr]</span>}
+          </span>
+          {company.vatNumber && (
+            <span>
+              {copy.footer.vatNumber} {company.vatNumber}
+            </span>
+          )}
+          {company.fSkatt && <span>{copy.footer.fSkatt}</span>}
+        </p>
+      ) : (
+        <p class="site-footer__status">{copy.status[company.stage]}</p>
+      )
+    }
+  </footer>
+</Base>

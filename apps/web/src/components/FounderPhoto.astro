@@ -1,0 +1,50 @@
+---
+/**
+ * A founder's real photo, or a marked empty frame until there is one.
+ * Never a stock or AI-generated picture (spec section 4; D-41).
+ * Put the file in src/assets/founders/ and name it in src/config/facts.ts.
+ */
+import { Picture } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import type { Founder } from '../config/facts';
+import { copy } from '../content/copy';
+
+interface Props {
+  founder: Founder;
+  index: number;
+  /** Rendered width in CSS pixels at its largest. */
+  width: number;
+}
+
+const { founder, index, width } = Astro.props;
+
+const files = import.meta.glob<{ default: ImageMetadata }>(
+  '../assets/founders/*.{jpg,jpeg,png,webp,avif}',
+  { eager: true },
+);
+const image = founder.photo ? files[`../assets/founders/${founder.photo}`]?.default : undefined;
+if (founder.photo && !image) {
+  throw new Error(`Photo not found: src/assets/founders/${founder.photo}`);
+}
+
+const fullName =
+  founder.firstName && founder.lastName ? `${founder.firstName} ${founder.lastName}` : null;
+const token = index === 0 ? '[Förnamn Efternamn]' : '[Förnamn Efternamn 2]';
+---
+{
+  image ? (
+    <Picture
+      src={image}
+      alt={fullName ?? ''}
+      widths={[width, width * 2]}
+      sizes={`(max-width: 40rem) 45vw, ${width}px`}
+      formats={['avif', 'webp']}
+      class="founder-photo"
+      loading="eager"
+    />
+  ) : (
+    <div class="founder-photo founder-photo--missing" role="img" aria-label={`${copy.photo.missing}: ${fullName ?? token}`}>
+      <span class="placeholder" data-placeholder>[foto]</span>
+    </div>
+  )
+}

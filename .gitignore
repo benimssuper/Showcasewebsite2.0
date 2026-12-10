@@ -19,3 +19,7 @@ dist/
 .DS_Store
 *.swp
 __pycache__/
+
+# Test output
+test-results/
+playwright-report/

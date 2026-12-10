@@ -1,0 +1,18 @@
+{
+  "name": "wsm",
+  "private": true,
+  "description": "WSM: the showcase site, and later the shared building blocks for customer sites",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @wsm/web dev",
+    "build": "pnpm --filter @wsm/web build",
+    "preview": "pnpm --filter @wsm/web preview",
+    "check": "pnpm --filter @wsm/web check",
+    "test": "pnpm --filter @wsm/web test",
+    "test:e2e": "pnpm --filter @wsm/web test:e2e",
+    "release-check": "pnpm --filter @wsm/web release-check"
+  }
+}

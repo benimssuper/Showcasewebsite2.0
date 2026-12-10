@@ -1,0 +1,23 @@
+---
+/**
+ * Running text with amounts. An amount is printed as in S11: the price excl.
+ * moms, then the price incl. moms in brackets.
+ */
+import type { Part } from '../content/copy';
+import { inclMoms, kr } from '../lib/money';
+
+interface Props {
+  parts: readonly Part[];
+}
+
+const { parts } = Astro.props;
+---
+{
+  parts.map((p) =>
+    typeof p === 'string' ? (
+      p
+    ) : (
+      <span class="amount"><span class="excl">{kr(p.excl)}</span> <span class="incl">({kr(inclMoms(p.excl))})</span></span>
+    ),
+  )
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@wsm/web",
+  "private": true,
+  "type": "module",
+  "description": "WSM's own website: the minimal one-page site (docs/tech/showcase-site-spec.md, section 9)",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "vitest run",
+    "test:e2e": "astro build && playwright test",
+    "release-check": "node scripts/release-check.mjs"
+  },
+  "dependencies": {
+    "astro": "7.5.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
+    "typescript": "5.9.3",
+    "vitest": "4.1.2"
+  }
+}
