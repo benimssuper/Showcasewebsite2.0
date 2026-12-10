@@ -43,10 +43,14 @@ const nbsp = (s: string) => s.replace(/ /g, ' ');
   pieces.map((p) =>
     p.kind === 'text' ? (
       p.value
+    ) : p.kind === 'phone' ? (
+      p.value === null ? (
+        <span class="tel"><span class="placeholder" data-placeholder>{p.token}</span></span>
+      ) : (
+        <a class="tel" href={phoneHref(p.value)}>{nbsp(p.value)}</a>
+      )
     ) : p.value === null ? (
       <span class="placeholder" data-placeholder>{p.kind === 'name' ? '[Förnamn]' : p.token}</span>
-    ) : p.kind === 'phone' ? (
-      <a href={phoneHref(p.value)}>{nbsp(p.value)}</a>
     ) : p.kind === 'email' ? (
       <a href={`mailto:${p.value}`}>{p.value}</a>
     ) : (

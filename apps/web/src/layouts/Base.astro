@@ -6,6 +6,10 @@
  */
 import { facts, missingFacts } from '../config/facts';
 import { copy } from '../content/copy';
+// Archivo, self-hosted (no request to another domain). Weight and width axes:
+// the width axis gives the van lettering. Only the latin file is downloaded.
+import '@fontsource-variable/archivo/wdth.css';
+import archivoLatin from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url';
 import '../styles/global.css';
 
 interface Props {
@@ -26,7 +30,8 @@ const canonical = facts.domain ? `https://${facts.domain}${Astro.url.pathname}` 
     <meta name="description" content={description} />
     {draft ? <meta name="robots" content="noindex, nofollow" /> : canonical && <link rel="canonical" href={canonical} />}
     <meta name="format-detection" content="telephone=no" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#1d4f37" />
+    <link rel="preload" href={archivoLatin} as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <slot name="head" />
   </head>

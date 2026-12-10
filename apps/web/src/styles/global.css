@@ -1,1 +1,782 @@
-/* Design comes later; this file exists so the layout imports resolve. */
+/*
+ * WSM's one-page site.
+ *
+ * One idea, spent in one place: the header is lettered like the side of a
+ * tradesperson's van. "WSM" and the phone number are set in heavy, wide,
+ * slanted type on a pine-green panel with a pinstripe, and every phone number
+ * on the page wears the same lettering so an owner can match it to their call
+ * log. The footer repeats the panel like the van's back doors. Everything
+ * between is plain: one reading column, no cards, no shadows.
+ *
+ * One typeface: Archivo (weight and width axes), self-hosted.
+ */
+
+:root {
+  /* Colour */
+  --white: #ffffff; /* lackvit, the page */
+  --pine: #1d4f37; /* tallgrön (Tyresta pine): the panel, links, numerals, the button */
+  --asphalt: #22272b; /* asfalt: all text */
+  --rock: #edeeea; /* häll: the one quiet panel */
+  --signal: #f2b81f; /* signalgul: the pinstripe, the stop line, focus on green */
+  --frame: #6b7176; /* the frame of a missing photo */
+  --todo: #fff0b3; /* a missing fact */
+  --todo-line: #7a5a00;
+
+  /* Space */
+  --gutter: 20px;
+  --measure: 34em;
+  --max: 1160px;
+
+  /* Type */
+  --font: 'Archivo Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--asphalt);
+  font-family: var(--font);
+  font-size: 18px;
+  font-weight: 420;
+  font-stretch: 100%;
+  line-height: 1.5;
+  font-kerning: normal;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+}
+
+.wrap {
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* ---------- Links and focus ---------- */
+
+a {
+  color: var(--pine);
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 3px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--pine);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---------- A missing fact: unmistakable, and never published ---------- */
+
+.placeholder {
+  background: var(--todo);
+  color: var(--asphalt);
+  outline: 2px dashed var(--todo-line);
+  outline-offset: -2px;
+  border-radius: 3px;
+  padding: 0 0.18em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* ---------- Van lettering ---------- */
+
+/* The name: wide, heavy and slanted the way a sign-maker's plotter slants a grotesque. */
+.livery {
+  display: inline-block;
+  font-weight: 850;
+  font-stretch: 125%;
+  letter-spacing: 0.005em;
+  line-height: 1;
+  transform: skewX(-10deg);
+  white-space: nowrap;
+}
+
+/* Every phone number: the same lettering, a little less slanted, with
+   tabular figures so it can be checked digit by digit. */
+.tel {
+  display: inline-block;
+  font-weight: 850;
+  font-stretch: 125%;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  transform: skewX(-6deg);
+  white-space: nowrap;
+}
+
+a.tel {
+  text-decoration: none;
+}
+
+/* ---------- The van panel ---------- */
+
+.panel {
+  background: var(--pine);
+  color: var(--white);
+}
+
+.panel__inner {
+  max-width: var(--max);
+  margin-inline: auto;
+  padding: 6px var(--gutter) 12px;
+}
+
+.panel a {
+  color: var(--white);
+}
+
+.panel a:focus-visible {
+  outline-color: var(--signal);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+}
+
+.brand .livery {
+  font-size: 34px;
+}
+
+.header-phone__label {
+  display: block;
+  font-size: 17px;
+  font-weight: 560;
+  line-height: 1.3;
+}
+
+.header-phone .tel {
+  /* Nearly fills a phone's width (a mobile number is about 9.4em wide) and
+     stays clear of the sweep at the right edge. */
+  font-size: clamp(24px, 8.1vw, 38px);
+  padding-block: 5px 3px;
+}
+
+/* A missing number is longer than a real one: let it shrink and wrap. */
+.tel .placeholder {
+  font-stretch: 100%;
+  white-space: normal;
+}
+
+.header-phone .tel .placeholder {
+  font-size: 0.8em;
+}
+
+/* The pinstripe. One SVG draws the straight stripes and the sweep at the
+   right edge. --s scales it. */
+.site-header,
+.site-footer {
+  position: relative;
+  --s: 0.8;
+}
+
+.pinstripe {
+  height: calc(25px * var(--s));
+}
+
+.swoosh {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: block;
+  width: 100%;
+  height: calc(85px * var(--s));
+  pointer-events: none;
+}
+
+.swoosh__cut {
+  fill: var(--white);
+}
+
+.swoosh__yellow {
+  fill: var(--signal);
+}
+
+.swoosh__green {
+  fill: var(--pine);
+}
+
+/* Footer: the back doors. The same stripe, mirrored, above the panel. */
+.swoosh--above {
+  top: 0;
+  bottom: auto;
+  transform: scaleY(-1);
+}
+
+/* ---------- Who we are ---------- */
+
+.hero {
+  padding-top: 16px;
+}
+
+.hero h1 {
+  font-size: 30px;
+  line-height: 1.13;
+  font-weight: 780;
+  font-stretch: 106%;
+  letter-spacing: -0.012em;
+  max-width: 17em;
+}
+
+.hero__sub {
+  margin-top: 10px;
+  max-width: var(--measure);
+}
+
+.founders {
+  list-style: none;
+  padding: 0;
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+}
+
+.founder-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  /* A phone portrait cropped to the frame keeps the face. */
+  object-position: 50% 30%;
+  border-radius: 4px;
+  background: var(--rock);
+}
+
+.founder-photo--missing {
+  display: grid;
+  place-items: center;
+  border: 2px dashed var(--frame);
+  font-size: 17px;
+}
+
+.founder__name {
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: 720;
+  line-height: 1.3;
+}
+
+/* ---------- The two short answers ---------- */
+
+.answers {
+  margin-top: 20px;
+  background: var(--rock);
+  padding-block: 16px 14px;
+}
+
+.answers__grid {
+  display: grid;
+  gap: 18px;
+}
+
+.answer h2 {
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 800;
+  font-stretch: 108%;
+  margin-bottom: 6px;
+}
+
+.answer p {
+  max-width: var(--measure);
+}
+
+.answer__more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  padding-top: 44px;
+}
+
+.section__title {
+  font-size: 28px;
+  line-height: 1.15;
+  font-weight: 800;
+  font-stretch: 108%;
+  margin-bottom: 14px;
+}
+
+.section__body > * + * {
+  margin-top: 16px;
+}
+
+.section__body p {
+  max-width: var(--measure);
+}
+
+/* An amount: excl. moms in bold, then incl. moms in brackets at the same size
+   and colour. Each figure stays on one line; a line may break between them. */
+.amount {
+  font-variant-numeric: tabular-nums;
+}
+
+.excl,
+.incl {
+  white-space: nowrap;
+}
+
+.excl {
+  font-weight: 760;
+}
+
+/* ---------- Har vi ringt er? ---------- */
+
+.called__lead {
+  font-size: 20px;
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+.called .tel {
+  color: var(--pine);
+  font-size: 1em;
+  font-stretch: 112%;
+  /* The slant leans the bottom of the number left: no gap before a full stop. */
+  margin-inline: 0.08em -0.03em;
+}
+
+.called a.tel {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
+}
+
+.called__stop {
+  border-left: 6px solid var(--signal);
+  padding: 4px 0 4px 14px;
+  font-weight: 620;
+}
+
+.section__body > .picture-note {
+  margin-top: 24px;
+}
+
+.picture-note {
+  background: var(--rock);
+  border-radius: 4px;
+  padding: 16px 18px 18px;
+  max-width: calc(var(--measure) + 36px);
+}
+
+.picture-note h3 {
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 780;
+  font-stretch: 106%;
+  margin-bottom: 4px;
+}
+
+/* ---------- Priser ---------- */
+
+.plans {
+  list-style: none;
+  padding: 0;
+  max-width: var(--measure);
+}
+
+.plan {
+  border-top: 2px solid var(--asphalt);
+  padding: 14px 0 18px;
+}
+
+.plan:last-child {
+  border-bottom: 2px solid var(--asphalt);
+}
+
+/* Plan A is our suggestion, and says so in words; the rule above it is pine
+   and heavier. Nothing else marks it. */
+.plan--suggested {
+  border-top: 5px solid var(--pine);
+  padding-top: 11px;
+}
+
+.plan__name {
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 800;
+  font-stretch: 106%;
+}
+
+.plan__title {
+  white-space: nowrap;
+}
+
+.plan__note {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+  font-stretch: 100%;
+  color: var(--pine);
+}
+
+.plan__price {
+  margin-top: 6px;
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+/* ---------- Villkor ---------- */
+
+/* The terms are what a burned buyer reads most carefully: a size above the
+   body, with large pine numerals, because they are cited by number. */
+.terms__list {
+  padding-left: 2.1em;
+  max-width: calc(var(--measure) + 2.1em);
+  font-size: 19px;
+}
+
+.terms__list > li {
+  padding-left: 0.25em;
+  scroll-margin-top: 16px;
+}
+
+.terms__list > li + li {
+  margin-top: 18px;
+}
+
+.terms__list > li::marker {
+  color: var(--pine);
+  font-weight: 850;
+  font-stretch: 125%;
+  font-size: 1.3em;
+  font-variant-numeric: tabular-nums;
+}
+
+.terms__list strong {
+  font-weight: 760;
+}
+
+.terms__list > li:target {
+  outline: 3px solid var(--signal);
+  outline-offset: 6px;
+  border-radius: 2px;
+}
+
+.terms__changed {
+  font-size: 17px;
+}
+
+/* ---------- Kontakt ---------- */
+
+.cta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4em;
+  min-height: 56px;
+  padding: 12px 22px;
+  background: var(--pine);
+  color: var(--white);
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+a.cta:hover {
+  text-decoration: underline;
+}
+
+a.cta:focus-visible {
+  outline-color: var(--asphalt);
+}
+
+.section__body > .contact__ways {
+  margin-top: 24px;
+}
+
+.contact__ways {
+  display: grid;
+  gap: 14px;
+}
+
+.contact__ways dt {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.contact__ways dd {
+  font-size: 20px;
+}
+
+.contact__ways .tel {
+  font-size: 28px;
+  color: var(--pine);
+  padding-block: 6px 4px;
+}
+
+/* ---------- Footer: the back doors of the same van ---------- */
+
+.site-footer {
+  margin-top: 56px;
+}
+
+.site-footer__inner {
+  padding-block: 24px 36px;
+  display: grid;
+  gap: 18px;
+}
+
+.site-footer__who,
+.site-footer__address,
+.site-footer__company {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  font-style: normal;
+}
+
+.site-footer__who .livery {
+  font-size: 34px;
+  margin-bottom: 4px;
+}
+
+.site-footer .tel {
+  font-size: 24px;
+  padding-block: 6px 4px;
+}
+
+.site-footer__status {
+  max-width: var(--measure);
+  padding-top: 16px;
+  border-top: 2px solid rgb(255 255 255 / 0.35);
+}
+
+/* ---------- Wider screens ---------- */
+
+@media (min-width: 760px) {
+  :root {
+    --gutter: 40px;
+  }
+
+  body {
+    font-size: 19px;
+  }
+
+  .site-header,
+  .site-footer {
+    --s: 1.2;
+  }
+
+  .site-header .panel__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    padding-block: 18px 20px;
+  }
+
+  .brand .livery {
+    font-size: 64px;
+  }
+
+  .header-phone {
+    /* Clear of the sweep at the right edge. */
+    margin-right: 28px;
+    text-align: right;
+  }
+
+  .header-phone__label {
+    font-size: 19px;
+  }
+
+  .header-phone .tel {
+    font-size: 46px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero__sub {
+    font-size: 20px;
+  }
+
+  .founders {
+    max-width: 620px;
+  }
+
+  .founder-photo {
+    aspect-ratio: 4 / 5;
+  }
+}
+
+@media (min-width: 980px) {
+  .hero {
+    padding-top: 40px;
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 56px;
+    align-items: start;
+  }
+
+  .hero h1 {
+    font-size: 54px;
+    line-height: 1.08;
+  }
+
+  .hero__sub {
+    margin-top: 22px;
+    font-size: 21px;
+  }
+
+  .founders {
+    margin-top: 6px;
+    gap: 18px;
+  }
+
+  .answers {
+    margin-top: 48px;
+    padding-block: 36px 28px;
+  }
+
+  .answers__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+  }
+
+  .answer h2 {
+    font-size: 30px;
+  }
+
+  /* A heading column and a reading column. */
+  .section {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    column-gap: 48px;
+    padding-top: 72px;
+  }
+
+  .section__title {
+    font-size: 36px;
+    margin: 0;
+    align-self: start;
+  }
+
+  /* The heading stays in view while the seven terms scroll past. */
+  .terms .section__title {
+    position: sticky;
+    top: 24px;
+  }
+
+  .called__lead {
+    font-size: 23px;
+  }
+
+  /* Plans as rows: the name on the left, the price beside it, so the three
+     can be compared in one sweep. */
+  .plans {
+    max-width: none;
+  }
+
+  .plan {
+    display: grid;
+    grid-template-columns: 15em minmax(0, 1fr);
+    column-gap: 32px;
+    align-items: baseline;
+  }
+
+  .plan__price {
+    margin-top: 0;
+    max-width: 30em;
+  }
+
+  .terms__list {
+    font-size: 20px;
+  }
+
+  .site-footer {
+    margin-top: 96px;
+  }
+
+  .site-footer__inner {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 3fr) minmax(0, 6fr);
+    gap: 40px;
+    padding-block: 32px 48px;
+  }
+
+  .site-footer__status {
+    padding-top: 0;
+    border-top: 0;
+  }
+}
+
+/* ---------- Print: the prices and terms on paper ---------- */
+
+@media print {
+  body {
+    font-size: 11pt;
+  }
+
+  .pinstripe,
+  .swoosh,
+  .cta {
+    display: none;
+  }
+
+  .panel {
+    background: none;
+    color: var(--asphalt);
+  }
+
+  .panel a {
+    color: var(--asphalt);
+  }
+
+  .answers,
+  .picture-note {
+    background: none;
+    padding-inline: 0;
+  }
+
+  .site-footer {
+    border-top: 2px solid var(--asphalt);
+  }
+
+  .terms__list > li {
+    break-inside: avoid;
+  }
+}

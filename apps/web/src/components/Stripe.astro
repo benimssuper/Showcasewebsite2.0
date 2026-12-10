@@ -1,0 +1,26 @@
+---
+/**
+ * The livery stripe under the header panel (and, mirrored, above the footer
+ * panel): a yellow and a green pinstripe that sweep up along a slanted cut at
+ * the right edge, like the decal on a tradesperson's van. One SVG, pinned to
+ * the right, so there is no seam between the straight part and the sweep.
+ * Decoration only: hidden from assistive technology.
+ */
+interface Props {
+  /** "below" the header panel, or "above" the footer panel (mirrored). */
+  side: 'below' | 'above';
+}
+const { side } = Astro.props;
+---
+<div class="pinstripe" aria-hidden="true"></div>
+<svg
+  class:list={['swoosh', { 'swoosh--above': side === 'above' }]}
+  viewBox="0 0 140 85"
+  preserveAspectRatio="xMaxYMax meet"
+  aria-hidden="true"
+  focusable="false"
+>
+  <polygon class="swoosh__cut" points="59.5,60.4 140,4 140,61 59.5,61"></polygon>
+  <polygon class="swoosh__yellow" points="-4000,65 61.575,65 140,10.1 140,22.31 64.725,75 -4000,75"></polygon>
+  <polygon class="swoosh__green" points="-4000,80 66.3,80 140,28.41 140,34.51 67.875,85 -4000,85"></polygon>
+</svg>
