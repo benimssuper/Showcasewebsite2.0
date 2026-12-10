@@ -35,7 +35,7 @@ Owners follow D-32 (proposed; roles open, Q-02): the Tech lead sends invoices an
 | First invoice | Tech lead | Approval day | One invoice, 10 days to pay (D-09; section 10). The launch call is booked in the same message, as S12 says: the customer or their login is needed at the DNS host |
 | Waiting for payment | Tech lead | Bank checked every working day | Site on the private link. Launch steps 1 to 3 done |
 | Unpaid first invoice | Tech lead; the Sales lead phones | Reminder 5 days after the due date, a call a week later (defaults); 30 days after the invoice date | Paid, or the private link is removed, the order closed and the customer told in writing (D-09; S16) |
-| Launch | Tech lead | Within 1 working day of payment, at the booked call | Section 6. The first launch also waits for the form handler (D-35) |
+| Launch | Tech lead | Within 1 working day of payment, at the booked call | Section 6. For the first customer the form handler and launch tooling are built from the written yes (D-35) |
 | Google profile | Sales lead | Access at the visit; link at launch | Created or reviewed with the owner, who owns it (D-14; section 7) |
 | Handover | Sales lead | Launch day | S14 sent, with the last day of the 14 days (D-40) |
 | Review request | Sales lead | Three to four weeks after launch | S19, to every customer (D-18) |

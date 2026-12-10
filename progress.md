@@ -8,7 +8,7 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 |---|---|
 | Founder interview | **Done** — 32 questions in eight rounds, recorded as 27 answers ([record](docs/founder-interview.md)) |
 | Decisions | **v1.3** — 51 decisions: 15 decided by the founders, 32 proposed, 4 partly proposed ([log](docs/decisions.md)). 18 proposals were revised on 10 December after the red-team review; no founder decision changed |
-| Open questions | 53, of which **ten block the filing and the pilot** — listed first in [open questions](docs/open-questions.md) |
+| Open questions | 53, of which **thirteen block the filing, the one-page site and the pilot** — listed first in [open questions](docs/open-questions.md) |
 | Research | **13 reports done.** Fact-checked: R08–R14. Not yet fact-checked: R01–R04, R06, R07, and the four follow-up answers R13 Q16–Q19. One-page [summary](docs/research/summary.md); [index](docs/research/README.md); [what is still unverified](docs/research/verification-backlog.md) |
 | Offer and price list | **v1.3** — same prices. New: the 14 days count from launch, a plain founding price, the buy-out formula fixed, the phone wording gives the real prices ([offer](docs/business/offer-and-pricing.md)) |
 | Finance model | **v1.2** — now with a cash table from December to June and hours spent ([model](docs/business/finance-model.md)) |
@@ -32,7 +32,7 @@ Dates are in [`plan.md`](plan.md).
 
 **Founders**
 
-1. Answer the ten questions at the top of [`docs/open-questions.md`](docs/open-questions.md).
+1. Answer the questions listed first in [`docs/open-questions.md`](docs/open-questions.md).
 2. Each of you: check whether student aid, unemployment support, another job or your age affects starting a company (Q-08) — **before** filing anything.
 3. Finish the name check by hand and choose the name to register.
 4. Sign the five clauses of the partnership agreement that cannot wait; file the handelsbolag with F-skatt and moms registration.
@@ -81,8 +81,8 @@ Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 5 F
 - The ten working documents were rewritten to hard word budgets (from about 150,000 words in total
   to about 40,000) and reviewed four ways: consistency, Swedish language, unverified claims, red
   team. The first three fixed what they found. The
-  [verification backlog](docs/research/verification-backlog.md) now exists: 47 open rows, 20 of
-  them High.
+  [verification backlog](docs/research/verification-backlog.md) now exists: 52 rows, 20 of them
+  High.
 - **The red-team review found 38 gaps, nine of them serious.** Its verdict: the documents are honest
   about what is unknown, but did not yet make two first-time sellers able to call, and the plan was
   tighter than it admitted. Every finding has a ruling in
@@ -110,6 +110,10 @@ Targets (Base scenario): 31 approaches a week; 1 / 3 / 6 customers signed by 5 F
   for the pilot, a letter for sole traders and a separate review request; the playbook gained a
   funnel table, outcome codes and a daily call rhythm; the delivery procedure gained the missing
   steps between a yes and money in the bank and now holds the only launch checklist.
+- A closing check went through all 38 findings: 36 closed, one deferred (the Swedish terms and
+  privacy papers, a January task), and one settled by a ruling — sales texts live in the scripts,
+  texts sent during delivery in the delivery procedure, website copy in the site specification.
+  The check found no broken links, and the finance document matches the script's output.
 - Not done, and next: the minimal one-page site; the Swedish customer terms, data-processing
   appendix, legitimate-interest assessment and privacy notice; research run 3.
 

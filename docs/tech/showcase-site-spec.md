@@ -159,7 +159,7 @@ Nothing else: no FAQ, examples, form, included list or English.
 
 - `/forslag/` is live before the first S6 e-mail, which links to it, and before the first level-2 link (D-41).
 - `/integritetspolicy/` and the legitimate-interest assessment exist before the first sole trader is contacted (D-42).
-- The contact form waits for the form handler (D-35); until then the call to action is a mail link.
+- The contact form waits for the form handler, which is built from the first written yes (D-35); until then the call to action is a mail link.
 
 **Later.** The first real customer example, with written permission. Pages per trade and per area only where there is something real to show (R12 §4).
 

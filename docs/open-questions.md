@@ -5,14 +5,15 @@ question; the answer then moves into [`decisions.md`](decisions.md)._
 
 "Default" is what the plan assumes until you answer. Dates are in [`plan.md`](../plan.md), not here.
 
-## Answer these ten first
+## Answer these first
 
 Nothing else needs an answer before January. The rest of this file can wait.
 
 | Blocks | Questions |
 |---|---|
 | Filing the company | **Q-08** your own situations (student aid, unemployment support, other job, age) · **Q-26** aktiebolag after all? The facts changed: the 25,000 kr is not locked · **Q-05 and Q-28** what WSM stands for and the name to file |
-| The partnership agreement | **Q-06** money in · **Q-20** who decides when you disagree · **Q-36** what "paying customer" means on 9 April |
+| The five clauses signed before filing | **Q-06** money in · **Q-20** who decides when you disagree |
+| The one-page site (it prints these) | **Q-11** the phone number and whose name it is in · **Q-43** whose address is shown · **Q-25** 14 days counted from launch · **Q-53** customers get the site if WSM stops |
 | The pilot calls | **Q-02** who is Sales lead · **Q-03** what the lead list is and where it came from · **Q-24** pilot before the company exists |
 
 ## Company, money and the lead list
@@ -27,6 +28,7 @@ Nothing else needs an answer before January. The rest of this file can wait.
 | Q-06 | How much money exactly can each of you put in, and by when? | Decides the reserve and whether anything optional is affordable | 7,000 kr each in December |
 | Q-07 | What do each of you need per month after tax to keep going, and from which month? Where does it come from until the business pays it? | In month 12 the Low scenario gives about 7,500 kr each before tax and the Base scenario about 17,500 kr. Neither is a living wage in Stockholm during 2027 (our judgement; living costs were not researched) | Assume other income or savings are needed for all of 2027 |
 | Q-08 | Is either of you studying with CSN, registered with Arbetsförmedlingen, receiving a-kassa, employed elsewhere, or under 18? Was either of you born 2003–2007? | Arbetsförmedlingen's start-up support must be approved **before** a company is started; a-kassa treats an active HB partner as an entrepreneur; CSN counts business profit as income; under-18s need consent (R10 §6). The birth years matter later for the cost of salaries in an AB (R10 §3) | No to all — check before filing |
+| Q-20 | At the 9 April checkpoint, who has the final say if you disagree on continue / change / stop? | A 50/50 split has no tie-breaker | Written into the partnership agreement |
 
 ## Company form and trust (after research run 1)
 
@@ -44,10 +46,10 @@ Nothing else needs an answer before January. The rest of this file can wait.
 
 | # | Question | Why it matters | Default if unanswered |
 |---|---|---|---|
-| Q-36 | On 9 April, does "paying customer" mean money received, an invoice sent, or a written yes? Do founding customers at half the start fee count towards the five? If five customers come from a close rate under 1.5 %, which rule wins — the count in D-06 or the 1.5 % line in the finance model? | You said "paying". By 9 April invoicing will have been possible for about six weeks. The answer is written into clause 9 of the partnership agreement, so it is needed before that is signed | Money received: the first invoice paid by 9 April and the 14 days not used. Founding customers count. The count wins, but hours per customer are looked at too. The close rate is read on approaches made up to 5 March |
+| Q-36 | On 9 April, does "paying customer" mean money received, an invoice sent, or a written yes? Do founding customers at half the start fee count towards the five? If five customers come from a close rate under 1.5 %, which rule wins — the count in D-06 or the 1.5 % line in the finance model? | You said "paying". By 9 April invoicing will have been possible for about six weeks. The answer is written into clause 9 of the partnership agreement, one of the clauses agreed within a month of filing | Money received: the first invoice paid by 9 April and the 14 days not used. Founding customers count. The count wins, but hours per customer are looked at too. The close rate is read on approaches made up to 5 March |
 | Q-37 | In year 2, plan A costs the customer 7,140 kr, plan B 11,940 kr and plan C 3,540 kr. Which plan do you want most customers on? | The price list steers customers; today the cheapest long-term plan for them is the one that brings WSM least | Plan A; review C's care-plan price after ten customers |
 | Q-38 | An owner says yes on 20 January and F-skatt arrives on 15 February. Do you build and launch unpaid, ask them to wait, or send that one invoice through an invoicing company (about 4–6 %, R13 Q8)? | D-09 says the site goes live when the first invoice is paid, and no invoice can be sent yet | Build, show it on a private link, launch when the invoice can be sent and is paid |
-| Q-39 | Should a 30-minute photo visit be included in plan A inside the home area, instead of costing 1,900 kr? | Real photos are the visible difference from AI-built offers at the same price (R07); it costs founder time | Include it for the five founding customers, then decide |
+| Q-39 | For the first five customers the intake is a 45-minute visit on site, with photos ([delivery procedure](operations/delivery-sop.md)). After that, should a short photo visit stay included in plan A inside the home area, instead of costing 1,900 kr? | Real photos are the visible difference from AI-built offers at the same price (R07); it costs founder time | Included for the first five customers, then decide |
 | Q-40 | The reports' figures add up to roughly 8,000–26,000 kr before the first customer pays. If money is short, in what order do you cut: insurance, Företagarna, the more expensive AI plan, a paid legal check of the terms? | The budget is 5,000–25,000 kr | Cheapest AI plan first; Företagarna's phone line instead of a lawyer; insurance decided on the quotes |
 | Q-41 | What is the smallest business you will pitch? | A firm that cannot deduct moms pays 15,050 kr in year 1 on plan A; about 9,000 Swedish hair companies report turnover of at most 499,000 kr (R09) | Not chair-renters or dormant firms |
 | Q-42 | D-16 says every kind of business. Is there any you refuse, and who decides? | Better agreed before the first awkward request | Either founder can say no; both must agree to say yes to a doubtful one |
@@ -60,7 +62,7 @@ Nothing else needs an answer before January. The rest of this file can wait.
 | Q-49 | Plan B is the weak spot: a customer who leaves after three months has paid 2,985 kr for about 32 hours of work. Do you invoice its first three months together? | Limits the loss without adding a binding period (D-08 stands). D-09 puts only plan B's first month on the first invoice | No: the first month only, as in D-09. Three months together, or a small start fee, if more than one in four plan B customers leaves within six months ([offer](business/offer-and-pricing.md)) |
 | Q-50 | After looking at what the three competitors on your prices actually deliver: in one sentence that does not use the word "local", what does a Tyresö owner get from you that they do not get there? | Every price and every claim except the ready-made design and the two named people is matched (R07, R08) | — |
 
-## Before the pilot calls
+## Before full-pace outreach
 
 | # | Question | Why it matters | Default if unanswered |
 |---|---|---|---|
@@ -88,7 +90,6 @@ Nothing else needs an answer before January. The rest of this file can wait.
 
 | # | Question | Why it matters | Default if unanswered |
 |---|---|---|---|
-| Q-20 | At the 9 April checkpoint, who has the final say if you disagree on continue / change / stop? | A 50/50 split has no tie-breaker | Written into the partnership agreement |
 | Q-21 | When Tyresö's list runs out, which area is next — Haninge, Nacka or southern Stockholm? Do you have a car? | Tyresö holds an estimated 630 reachable prospects, about 20 weeks of outreach (R14). A car decides whether Haninge or Skarpnäck/Farsta is easier | Haninge (D-51) |
 | Q-35 | Are chain and franchise outlets out of scope? Will you join Företagarna Tyresö if the fee fits? | Most tenants in Tyresö Centrum are chains; Företagarna Tyresö is the one local business network found (R14) | Chains out of scope; ask the fee first |
 | Q-22 | Would you narrow to two or three trades if one clearly closes better? | Reusable designs cut minutes per approach | Yes, decide with data |

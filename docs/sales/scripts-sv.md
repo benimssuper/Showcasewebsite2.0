@@ -309,12 +309,12 @@ C. Engångspris: 12 900 kr (16 125 kr), med drift och support i 12 månader. Dä
 
 VILLKOREN I KLARTEXT
 1. Ingen bindningstid. Ni säger upp när som helst med ett mejl. Tjänsten gäller den betalda månaden ut.
-2. Ni ser designen innan ni betalar. Den första fakturan skickas när ni har godkänt designen, med 10 dagars betalningstid, och sidan läggs ut på er domän när fakturan är betald. I alternativ A innehåller den startavgiften och den första månaden. Månadsavgiften faktureras i förskott.
+2. Ni ser designen innan ni betalar. Den första fakturan skickas när ni har godkänt designen, med 10 dagars betalningstid, och sidan läggs ut på er domän när fakturan är betald. I alternativ A innehåller den startavgiften och den första månaden. Månadsavgiften faktureras i förskott. Är den första fakturan inte betald 30 dagar efter fakturadatum avslutar vi beställningen.
 3. Domänen är alltid er. Den registreras i ert namn. Vi håller aldrig kvar en domän eller en mejladress.
 4. Om fakturor inte betalas skickar vi en påminnelse och sedan en skriftlig varning. 30 dagar efter förfallodagen tas sidan tillfälligt ner, och efter 60 dagar stängs den.
-5. Om ni vill ta med er sidan. Med engångspriset (C) äger ni sidan. Med A eller B kan ni när som helst köpa loss den, till ett pris som sjunker varje månad: i alternativ A 8 000 kr (10 000 kr) minus 300 kr (375 kr) för varje betald månad, i alternativ B 12 900 kr (16 125 kr) minus 500 kr (625 kr) för varje betald månad. Efter 24 betalda månader får ni den utan kostnad om ni ber om det. Om WSM upphör med tjänsten får ni sidan och filerna utan kostnad.
+5. Om ni vill ta med er sidan. Med engångspriset (C) äger ni sidan. Med A eller B kan ni när som helst köpa loss den, till ett pris som sjunker varje månad: i alternativ A 8 000 kr (10 000 kr) minus 300 kr (375 kr) för varje betald månad, i alternativ B 12 900 kr (16 125 kr) minus 500 kr (625 kr) för varje betald månad. Efter 24 betalda månader får ni den utan kostnad om ni ber om det. Efter ett utköp betalar ni serviceavtalet på 295 kr (368,75 kr) per månad för drift och ändringar, eller flyttar sidan. Om WSM upphör med tjänsten får ni sidan och filerna utan kostnad.
 6. Alltid skriftligt. Inget som sägs i telefon gäller förrän ni har fått erbjudandet på mejl och svarat ja skriftligt.
-7. 14 dagar att ångra sig. Som ny kund kan ni ångra er till och med 14 dagar efter att sidan har lagts ut på er domän och få tillbaka allt ni har betalat.
+7. 14 dagar att ångra sig. Som ny kund kan ni ångra er till och med 14 dagar efter att sidan har lagts ut på er domän och få tillbaka allt ni har betalat. Innan den första fakturan är betald kan ni avbryta beställningen utan kostnad.
 
 Vid sen betalning tar vi ut dröjsmålsränta enligt räntelagen och en påminnelseavgift på 60 kr.
 

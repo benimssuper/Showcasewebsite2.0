@@ -13,7 +13,7 @@ How WSM builds, shows, launches and looks after websites: for the Tech lead and 
 1. Pilot: WSM's [one-page site](showcase-site-spec.md) and pictures made by hand. No kit, no tool.
 2. Before the first written yes: one kit, a hand-made level-1 picture, a hand-deployed level-2 page. Shared layout first: proposal banner, indexing rule, identity footer.
 3. Before any deploy tooling: read the terms in section 12.
-4. When the first customer has paid: forms, export, DNS snapshot, paused page, CI gates.
+4. From the first written yes: forms, export, DNS snapshot, paused page, CI gates — ready before that customer's site goes live.
 5. Before the first launch: the launch test on WSM's own domain (D-48).
 
 Milestones: section 14. Dates: the [plan](../../plan.md), and only there.
@@ -39,7 +39,7 @@ The time targets are untested. Log minutes from the first draft: the model break
 | Customer sites | Cloudflare Pages, one project per site | Free, unmetered static requests; the documented route for `www` on outside DNS (R04 §1.3) | 100 projects per account: move to Workers before about 80 sites (R04 §13) |
 | Deploy | GitHub Actions builds and uploads finished files | The gates run first; meant to stay clear of Cloudflare's 500 builds a month | Whether an upload from GitHub Actions counts against the 500 was not found (R04 §1.2). Cloudflare's agency terms are read before any deploy tooling is built (V-012) |
 | Proposals | One Pages project for all, on WSM's own domain | WSM sets the no-index header itself (D-41) | 20,000 files per project (R04 §1.2) |
-| Forms | One shared handler on the paid Workers plan, built when the first customer has paid | One function to secure; it may e-mail any address (R04 §13) | 5 USD a month (R04 §1.2) |
+| Forms | One shared handler on the paid Workers plan, built from the first written yes | One function to secure; it may e-mail any address (R04 §13) | 5 USD a month (R04 §1.2) |
 
 Not chosen: Vercel, whose free tier excludes commercial sites, and white-label builders at about 14 USD per extra site a month (R04 §3).
 
@@ -181,7 +181,7 @@ Registrars (R04 §6): Loopia charges 329 kr a year excl. moms at renewal from 29
 
 ## 7. Forms, spam check, e-mail, analytics, cookies
 
-Built when the first customer has paid (D-35).
+Built from the first written yes (D-35).
 
 | Part | Choice | Limit or condition |
 |---|---|---|
@@ -207,7 +207,7 @@ Link by default. Embed only on request, and loaded on a click: the cookies each 
 
 ## 9. Deploying and quality gates
 
-The CI gates are built when the first customer has paid (D-35). Until then the checks are made by hand; the ignore rules and the secret scan (section 12) apply from the first commit.
+The CI gates are built from the first written yes (D-35). Until then the checks are made by hand; the ignore rules and the secret scan (section 12) apply from the first commit.
 
 - Production deploys come only from `main`, only through GitHub Actions: build, run the gates, upload finished files with `tools/deploy`.
 - Every branch gets a preview deployment; previews are unlimited and no-index by default (R04 §1).
@@ -270,7 +270,7 @@ Each milestone starts on an event in sales, not on a date (D-35). Dates: the [pl
 | **M0** One kit and a hand-made picture | After the pilot | Repository skeleton with the ignore rules; shared layout with banner, indexing rule and identity footer; the schema with the D-41 rules; the trades kit | A founder goes from a lead's row to a phone screenshot of the draft, by hand, three times, timed against the 10-minute target |
 | **M1** Level 2 by hand | The first owner who wants to see more | The proposals project with its `_headers` file and the expired page; the draft uploaded by hand; a calendar reminder to delete it on day 21. No open counting | A draft is live on a private link, timed against the 45-minute target, and gone on day 21 |
 | **M2** The first site | The first written yes | `sites/<slug>/` from the prospect file; the customer's own preview; the SOP's definition of done, checked by hand | Ready within 10 working days of the yes, the target for the first five customers |
-| **M3** Launch tooling | The first customer has paid | `apps/forms`; `dns-snapshot`; `export-site`; the paused page; the CI gates in section 9; `tools/deploy` | A form message reaches a test mailbox. A placeholder in a live build fails CI. The SOP's launch checklist is complete |
+| **M3** Launch tooling | The first written yes | `apps/forms`; `dns-snapshot`; `export-site`; the paused page; the CI gates in section 9; `tools/deploy` | A form message reaches a test mailbox. A placeholder in a live build fails CI. The SOP's launch checklist is complete |
 | **M4** Changes and monitoring | The first live site | Previews per change, time log and monthly report, uptime and certificate checks | Ten real changes with a median under 10 minutes. A test outage alerts both founders |
 | **Later** | When the numbers justify it | `mockup` and `demo` tools; kits two to four; the full version of WSM's site, English after Q-51 is answered (default: after the checkpoint) | — |
 

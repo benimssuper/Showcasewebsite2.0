@@ -1,6 +1,6 @@
 # Research — index and status
 
-_Last updated: 9 December 2026, after research runs 1 and 2._
+_Last updated: 10 December 2026, after research runs 1 and 2 and the four follow-up answers R13 Q16–Q19._
 
 A one-page summary of the findings is in [`summary.md`](summary.md). The fifteen legal and tax
 questions that matter in the first weeks are answered in

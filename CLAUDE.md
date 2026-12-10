@@ -60,10 +60,12 @@ application code yet.**
 | `docs/tech/architecture.md` | Stack, repository layout, demo and launch flow |
 | `docs/tech/showcase-site-spec.md` | Specification for WSM's own website |
 | `docs/operations/delivery-sop.md` | Lead-to-live procedure and checklists |
-| `docs/risks.md` | Risk register and the assumptions being bet on |
+| `docs/risks.md` | The ten risks that matter in the first months, with early signs and limits |
 | `docs/research/` | Research reports (R01 …), index, summary of findings, checked legal facts (R13), verification backlog |
 | `docs/glossary.md` | Swedish business terms and WSM's own terms |
 | `tools/finance_model.py` | Finance model; `python3 tools/finance_model.py` prints the tables |
+| `tools/pipeline-template.csv` | Empty pipeline sheet (header row only); real lead data never goes in git |
+| `tools/research/` | Workflow scripts and their briefs; the red-team findings of 10 December with a ruling on each |
 
 ## Writing conventions
 
@@ -73,6 +75,9 @@ application code yet.**
 - Plain language, short sentences, tables and checklists. No emojis, no filler.
 - Refer to decisions by ID (D-07) and research by report number (R08).
 - The three plans are always called **A. Start + månad**, **B. Bara månad**, **C. Engångspris**.
+- One home per text. Sales texts in Swedish: `docs/sales/scripts-sv.md`. Texts sent during delivery:
+  `docs/operations/delivery-sop.md`. Website copy: `docs/tech/showcase-site-spec.md`. Prices and the
+  seven terms: `docs/business/offer-and-pricing.md`. Dated tasks: `plan.md`. Other documents link.
 
 ## Technology (proposed — see D-35 to D-39 and `docs/tech/architecture.md`)
 

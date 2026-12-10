@@ -75,7 +75,7 @@ it could not be done, so it is cut to three blocks.
 
 ### Block 1 — Decide and file (by Wednesday 16 December)
 
-- [ ] **Both:** answer the ten questions at the top of [`docs/open-questions.md`](docs/open-questions.md) — by Mon 14 Dec
+- [ ] **Both:** answer the questions listed first in [`docs/open-questions.md`](docs/open-questions.md) — by Mon 14 Dec
 - [ ] **Both:** each founder checks their own situation before anything is filed: student aid (CSN), unemployment support or a-kassa, another job, age under 18 (Q-08, R10 §6). If either of you gets support, do not file until the authority has answered in writing
 - [ ] **Both:** answer Q-26 again on the new facts: an aktiebolag's 25,000 kr may be spent in the business, down to the half-capital line (D-29, R13 Q16)
 - [ ] **Sales lead:** finish the [name check](docs/company/name-check-wsm.md) by hand; agree what WSM stands for and the longer name to register, with two alternatives (D-50) — by Mon 14 Dec
@@ -87,9 +87,9 @@ it could not be done, so it is cut to three blocks.
 - [ ] **Sales lead:** document the lead list (how many, which fields, where it came from, how old) and keep it outside every git repository (D-26, Q-03)
 - [ ] **Sales lead:** pick 60 companies (AB or HB, not the best-scored) and note for each the company form, where it was checked and the date; re-read each phone number on the business's own page the day before the call and record that as the source (D-21, D-42). How to check is in the [playbook](docs/sales/outbound-playbook.md)
 - [ ] **Sales lead:** start the do-not-contact list and the pipeline sheet from [`tools/pipeline-template.csv`](tools/pipeline-template.csv)
-- [ ] **Tech lead:** register the WSM domain; one shared mailbox; one mobile number that is printed on the site (Q-11)
-- [ ] **Tech lead + Claude:** a minimal one-page site, Swedish only: who the two founders are, with photos; the number WSM calls from; prices excl. and incl. moms; the seven terms; "you were called by us" with how to be removed; a true line about the company's status ([spec](docs/tech/showcase-site-spec.md)) — live by Mon 14 Dec
-- [ ] **Both:** make the first ten level-1 pictures by hand; no kit or tool is needed for the pilot
+- [ ] **Tech lead:** register the WSM domain; one shared mailbox; one mobile number that is printed on the site (Q-11); read the business-use terms of the AI coding subscription before paying for it (D-34)
+- [ ] **Tech lead + Claude:** a minimal one-page site, Swedish only: who the two founders are, with photos; the number WSM calls from; prices excl. and incl. moms; the seven terms; "you were called by us" with how to be removed and the short block on proposals that D-41 requires; a true line about the company's status ([spec](docs/tech/showcase-site-spec.md)) — live by Mon 14 Dec
+- [ ] **Both:** make the first ten level-1 pictures by hand; no kit or tool is needed for the pilot. A call card may say "jag har gjort ett förslag" only when the picture exists; otherwise use the "not made yet" wording in the scripts
 - [ ] **Both:** if you know any business owners (Q-13), show five of them a picture and ask whether it would make them take the call
 - [ ] **Both:** rehearse the three call cards in the [Swedish scripts](docs/sales/scripts-sv.md) on each other, ten calls each — Mon 14 Dec
 
@@ -106,7 +106,8 @@ Goal: turn what the pilot taught into tools and papers. **No outreach contact fr
 8 January.**
 
 - [ ] **Tech lead + Claude:** repository skeleton and the first starter kit — trades and local services with the ROT/RUT switch, unless the lead count says otherwise (D-39, [R03](docs/research/03-what-each-trade-needs.md)) — so that a level-1 picture is a phone screenshot of a draft made from one small data file (target 10 minutes). The proposal rules are built in (D-41). Nothing more is built before the first written yes (D-35)
-- [ ] **Tech lead:** read Cloudflare's agency terms and the terms of the AI coding subscription for business use **before** any deploy tooling is built (D-34, D-35, V-012)
+- [ ] **Tech lead:** read Cloudflare's agency terms **before** any deploy tooling is built (D-35, V-012)
+- [ ] **Tech lead + Claude:** version 1 of WSM's site, Swedish only: the page "you received a proposal from us" (D-41) and the privacy notice (D-42) live before the first email to a company and the first contact with a sole trader — by Fri 8 Jan
 - [ ] **Claude, then both, then an adviser:** the working papers that only exist as English outlines — Swedish customer terms and data-processing appendix (D-47), a one-page legitimate-interest assessment and a privacy notice (D-42). Företagarna's legal phone line can read them once the company exists
 - [ ] **Both:** set up or review one Google Business Profile from start to finish — WSM's own or a friend's business — and time it (D-14, V-019)
 - [ ] **Both:** one day on the lead list: count the Tyresö rows and classify 100 by hand — trading or dormant, sells to the public or not, no site / weak site / fine, company form. Fewer than about 400 usable rows means the low case in R14
@@ -132,7 +133,7 @@ Every week:
 - [ ] 31 or more personalised approaches in total; more from February if the founders say yes to Q-52
 - [ ] Two call blocks every working day for both founders, with call attempts counted
 - [ ] Every reply answered the same day; every meeting ends with a day and a time for the next call, and the written offer follows within 24 hours
-- [ ] The cap in D-43: four contacts, six call attempts and one voicemail per business in 14 days, then stop
+- [ ] The cap in D-43: four contacts, six call attempts, at most one unanswered attempt a day and one voicemail per business in 14 days, then stop
 - [ ] One afternoon of visits to sole traders with premises in Tyresö, measured like calls (D-23, if the founders agree)
 - [ ] Friday, 30 minutes: numbers into [`progress.md`](progress.md), one thing to change next week
 
@@ -195,7 +196,7 @@ real ones.
 | Mail on WSM's own domain and one company mobile subscription | about 200–330 a month (R06) | December | No |
 | AI coding subscription(s) | about 220–2,200 a month | December | Start on the cheapest plan whose terms allow business use |
 | Paid hosting plan for the form handler | about 55 a month | First live site | Until the first live site |
-| Företagarna membership (legal phone line, templates) | about 1,850 a year | When the company exists | Yes, a month or two |
+| Företagarna membership (legal phone line, templates) | about 1,850 a year | When the company exists | Only until the first written offer, if its legal line is the adviser who reads the terms (D-47) |
 | Professional-indemnity insurance | not published — get quotes | Before the first site goes live | Decide on the quotes (D-46) |
 | Reserve: three months of running costs with no revenue | 3,000–9,000 | — | — |
 

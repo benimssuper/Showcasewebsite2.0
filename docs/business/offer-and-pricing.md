@@ -33,8 +33,7 @@ So the pitch leads with **who we are and that the work is already done**, never 
 binding", "free preview" or "AI".
 
 When an owner says "I found the same for 500 kronor a month": the answer is the local person and the
-finished job, not a discount. _"Det finns billigare, det stämmer. Skillnaden är att vi finns här i
-Tyresö, att förslaget redan är klart, och att det är oss två du ringer när något ska ändras."_
+finished job, not a discount. The worded reply is S3e in the [scripts](../sales/scripts-sv.md).
 
 ## Who it is for
 
@@ -113,7 +112,8 @@ opening of the website phone scam.
    already paid.
 2. **You see the design before you pay.** The first invoice is sent when the owner approves the
    design, with 10 days to pay, and the site goes live on their domain when it is paid. On plan A
-   it carries the start fee and the first month. Monthly fees are invoiced in advance.
+   it carries the start fee and the first month. Monthly fees are invoiced in advance. If the first
+   invoice is still unpaid 30 days after its date, the order is closed.
 3. **The domain is always yours.** It is registered in the customer's name. WSM never holds a
    domain or an email address hostage.
 4. **If invoices are not paid,** WSM sends a reminder, then a written warning, then takes the site
@@ -121,12 +121,14 @@ opening of the website phone scam.
 5. **Leaving with the site.** Plan C customers own their site. Plan A and B customers can buy the
    site out at any time, at a price that falls every month: on plan A 8,000 kr minus 300 kr for
    each month paid, on plan B 12,900 kr minus 500 kr for each month paid. After 24 paid months it
-   is free on request. If WSM stops offering the service, the customer gets the site and its files
+   is free on request. After a buy-out the customer pays the 295 kr care plan for hosting and
+   changes, or moves the site. If WSM stops offering the service, the customer gets the site and its files
    at no cost (D-11).
 6. **Written confirmation, always.** Nothing agreed on the phone counts until the customer has
    received the offer by email and answered yes in writing.
 7. **14 days to change your mind.** A new customer can cancel up to 14 days after the site goes
-   live on their domain and get everything paid back (D-40, proposed).
+   live on their domain and get everything paid back. Before the first invoice is paid, an order can
+   be cancelled at no cost (D-40, proposed).
 
 These seven points go on WSM's website word for word. Points 6 and 7 are WSM's own promises, not
 legal duties: between businesses an oral yes is binding and there is no right of withdrawal
