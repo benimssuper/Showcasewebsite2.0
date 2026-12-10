@@ -30,11 +30,24 @@ export function partsText(parts: readonly Part[]): string {
 
 const { a, b, c } = prices;
 
-/** The price sentence, word for word as said on the phone (offer and pricing; spec section 1). */
-export const priceSentence =
-  `Antingen ${kronor(b.monthly)} i månaden utan startavgift, ` +
-  `eller ${kronor(a.start)} i start och ${kronor(a.monthly)} i månaden. ` +
-  `Allt exklusive moms. Det finns också ett engångspris.`;
+/**
+ * The price sentence, word for word as said on the phone (offer and pricing;
+ * spec section 1), in runs so that the page can set the amounts in bold.
+ */
+export const priceSentenceRuns: readonly (string | { amount: string })[] = [
+  'Antingen ',
+  { amount: kronor(b.monthly) },
+  ' i månaden utan startavgift, eller ',
+  { amount: kronor(a.start) },
+  ' i start och ',
+  { amount: kronor(a.monthly) },
+  ' i månaden. Allt exklusive moms. Det finns också ett engångspris.',
+];
+
+/** The price sentence as plain text. */
+export const priceSentence = priceSentenceRuns
+  .map((r) => (typeof r === 'string' ? r : r.amount))
+  .join('');
 
 /** The same, incl. moms (spec section 1; D-49). */
 export const priceSentenceInclMoms =
@@ -140,6 +153,12 @@ export const terms: readonly Term[] = [
   },
 ];
 
+/**
+ * The day the seven terms last changed, as the note under S11 in
+ * docs/sales/scripts-sv.md records it. Printed under the terms.
+ */
+export const termsChanged = '10 december 2026';
+
 /** "1. Ingen bindningstid. Ni säger upp …" as S11 writes it. */
 export function termText(term: Term, index: number): string {
   return `${index + 1}. ${term.lead} ${partsText(term.rest)}`;
@@ -155,6 +174,8 @@ export const copy = {
   header: {
     /** Shown before the number, so the number reads as WSM's own. */
     phoneLabel: 'Vi ringer från',
+    /** Accessible name of the WSM link at the top. */
+    brandLabel: 'WSM, till början av sidan',
   },
 
   /** Spec section 3, Hem: headline and sub-line. */
@@ -168,9 +189,11 @@ export const copy = {
    * owner on a phone has all three answers within one scroll.
    */
   answers: {
+    /** Accessible name of the band that holds the two answers. */
+    label: 'Pris och villkor i korthet',
     cost: {
       question: 'Vad kostar det?',
-      link: 'Alla tre sätt att betala',
+      link: 'Alla tre sätten att betala',
     },
     tied: {
       question: 'Vad binder jag mig till?',
@@ -184,7 +207,7 @@ export const copy = {
     heading: 'Har vi ringt er?',
     paragraphs: [
       'Vi ringer från [telefonnummer]. Det var ett säljsamtal, och det sa vi direkt. Du bestämmer ingenting i telefon. Allt får du skriftligt. Vi spelar aldrig in samtal.',
-      'Under 14 dagar hör vi av oss högst fyra gånger, med samtal eller meddelanden. Vi ringer högst sex gånger, aldrig mer än ett obesvarat samtal om dagen, och lämnar högst ett röstmeddelande. Sedan slutar vi. Har ni bett om en offert bestämmer vi tillsammans när vi hörs. Ett nej räcker: då hör vi inte av oss igen, i någon kanal.',
+      'Under 14 dagar hör vi av oss högst fyra gånger, med samtal eller meddelanden. Vi ringer högst sex gånger, aldrig mer än ett obesvarat samtal om dagen, och lämnar högst ett röstmeddelande. Sedan slutar vi. Säger ni ”inte nu” hör vi av oss en gång till efter sex månader. Har ni bett om en offert eller bokat ett möte bestämmer vi tillsammans när vi hörs. Ett nej räcker: då hör vi inte av oss igen, i någon kanal.',
     ],
     stop: 'Vill ni inte att vi hör av oss? Ring eller sms:a [telefonnummer] eller mejla [e-postadress], så slutar vi samma dag.',
   },
@@ -232,7 +255,15 @@ export const copy = {
   },
 
   photo: {
-    /** Alt text of a founder's photo: their full name. */
+    /**
+     * Label of the empty frame shown until a founder's photo exists. A real
+     * photo has empty alt text, because the full name is printed under it.
+     */
     missing: 'Foto saknas',
   },
 } as const;
+
+/** Shown where a founder's full name will stand, until it is filled in. */
+export function nameToken(index: number): string {
+  return index === 0 ? '[Förnamn Efternamn]' : '[Förnamn Efternamn 2]';
+}

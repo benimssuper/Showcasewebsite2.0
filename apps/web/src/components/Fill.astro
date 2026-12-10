@@ -4,8 +4,10 @@
  * from src/config/facts.ts. A fact that is still missing is shown as the
  * documents write it, for example [telefonnummer], and marked with
  * data-placeholder so that `pnpm release-check` refuses the build.
+ * A number and the word after it are kept on one line (src/lib/typography.ts).
  */
-import { facts, phoneHref } from '../config/facts';
+import { facts, filled, phoneHref } from '../config/facts';
+import { keepTogether } from '../lib/typography';
 
 interface Props {
   text: string;
@@ -25,13 +27,13 @@ const pieces: Piece[] = text
   .map((s): Piece => {
     switch (s) {
       case '[Förnamn]':
-        return { kind: 'name', value: facts.founders[0].firstName, token: s };
+        return { kind: 'name', value: filled(facts.founders[0].firstName), token: s };
       case '[Förnamn 2]':
-        return { kind: 'name', value: facts.founders[1].firstName, token: s };
+        return { kind: 'name', value: filled(facts.founders[1].firstName), token: s };
       case '[telefonnummer]':
-        return { kind: 'phone', value: facts.phone, token: s };
+        return { kind: 'phone', value: filled(facts.phone), token: s };
       case '[e-postadress]':
-        return { kind: 'email', value: facts.email, token: s };
+        return { kind: 'email', value: filled(facts.email), token: s };
       default:
         return { kind: 'text', value: s };
     }
@@ -42,7 +44,7 @@ const nbsp = (s: string) => s.replace(/ /g, ' ');
 {
   pieces.map((p) =>
     p.kind === 'text' ? (
-      p.value
+      keepTogether(p.value)
     ) : p.kind === 'phone' ? (
       p.value === null ? (
         <span class="tel"><span class="placeholder" data-placeholder>{p.token}</span></span>
@@ -52,7 +54,7 @@ const nbsp = (s: string) => s.replace(/ /g, ' ');
     ) : p.value === null ? (
       <span class="placeholder" data-placeholder>{p.kind === 'name' ? '[Förnamn]' : p.token}</span>
     ) : p.kind === 'email' ? (
-      <a href={`mailto:${p.value}`}>{p.value}</a>
+      <a class="email" href={`mailto:${p.value}`}>{p.value}</a>
     ) : (
       p.value
     ),

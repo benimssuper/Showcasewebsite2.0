@@ -1,7 +1,8 @@
 /**
  * The site says what the documents say, word for word (spec sections 1 and 8).
  * A text is changed in the documents first, then in src/content/copy.ts; if
- * only one of them changes, these tests fail.
+ * only one of them changes, these tests fail. Blocks are compared whole, so a
+ * sentence added, dropped or cut short on either side fails too.
  */
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -14,6 +15,7 @@ import {
   priceSentenceInclMoms,
   termText,
   terms,
+  termsChanged,
 } from '../../src/content/copy';
 
 const repo = fileURLToPath(new URL('../../../../', import.meta.url));
@@ -27,46 +29,71 @@ const norm = (s: string) =>
     .replace(/\s+/g, ' ')
     .trim();
 
-const spec = norm(read('docs/tech/showcase-site-spec.md'));
+const specRaw = read('docs/tech/showcase-site-spec.md');
 const offer = norm(read('docs/business/offer-and-pricing.md'));
 const scripts = read('docs/sales/scripts-sv.md');
 
-/** The text block of S11, the written offer, and its lines. */
+/** The one capture of `pattern` in `text`; fails if there is none. */
+const capture = (text: string, pattern: RegExp) => {
+  const m = text.match(pattern);
+  expect(m, `not found in the document: ${pattern}`).not.toBeNull();
+  return norm(m![1]);
+};
+
+/** The paragraphs of the first "> " quote after `marker` in the spec. */
+const quoteAfter = (marker: string) => {
+  const lines = specRaw.split('\n');
+  let i = lines.findIndex((l) => l.includes(marker));
+  expect(i, `marker not in the spec: ${marker}`).toBeGreaterThan(-1);
+  while (i < lines.length && !lines[i].startsWith('>')) i++;
+  const quote: string[] = [];
+  for (; i < lines.length && lines[i].startsWith('>'); i++) quote.push(lines[i].replace(/^>\s?/, ''));
+  return quote
+    .join('\n')
+    .split(/\n\s*\n/)
+    .map(norm)
+    .filter(Boolean);
+};
+
+/** The lines of S11, the written offer. */
 const s11 = (() => {
   const start = scripts.indexOf('## S11.');
   const end = scripts.indexOf('## S12.');
   expect(start).toBeGreaterThan(-1);
   expect(end).toBeGreaterThan(start);
-  return scripts
-    .slice(start, end)
-    .split('\n')
-    .map((line) => norm(line));
+  return scripts.slice(start, end).split('\n').map(norm);
 })();
 
+/** The lines of one block of the S11 text, from its heading to the next empty line. */
+const s11Block = (heading: string) => {
+  const from = s11.indexOf(heading);
+  expect(from, `S11 has no heading ${heading}`).toBeGreaterThan(-1);
+  const to = s11.indexOf('', from);
+  return s11.slice(from + 1, to);
+};
+
 describe('the seven terms (S11, "VILLKOREN I KLARTEXT")', () => {
-  it('are seven', () => {
-    expect(terms).toHaveLength(7);
-    const docTerms = s11.filter((l) => /^[1-7]\. /.test(l));
-    expect(docTerms).toHaveLength(7);
+  it('are the seven of S11, word for word and in order', () => {
+    expect(terms.map((t, i) => norm(termText(t, i)))).toEqual(s11Block('VILLKOREN I KLARTEXT'));
   });
 
-  terms.forEach((term, i) => {
-    it(`term ${i + 1} is word for word`, () => {
-      expect(s11).toContain(norm(termText(term, i)));
-    });
+  it('carry the date S11 records', () => {
+    const recorded = capture(scripts, /The seven terms were last changed on (\d{1,2} [A-Z][a-z]+ \d{4})/);
+    expect(termsChanged).toBe(recorded.toLowerCase());
   });
 });
 
 describe('the three price lines (S11, "TRE SÄTT ATT BETALA")', () => {
-  plans.forEach((plan) => {
-    it(`plan ${plan.letter} is word for word`, () => {
-      expect(s11).toContain(norm(planLineText(plan)));
-    });
+  it('are the three of S11, word for word and in order', () => {
+    const block = s11Block('TRE SÄTT ATT BETALA').filter((l) => /^[ABC]\. /.test(l));
+    expect(plans.map((p) => norm(planLineText(p)))).toEqual(block);
   });
 
-  it('the sub-line about moms matches S11 and the spec', () => {
-    expect(s11).toContain('Alla priser är exklusive moms. Priset inklusive 25 % moms står inom parentes.');
-    expect(spec).toContain(norm(copy.prices.sub));
+  it('S11 still states the moms rule; the Priser sub-line is the spec\'s', () => {
+    expect(s11Block('TRE SÄTT ATT BETALA')[0]).toBe(
+      'Alla priser är exklusive moms. Priset inklusive 25 % moms står inom parentes.',
+    );
+    expect(capture(specRaw, /\*\*Priser\.\*\* "(.+?)" _/)).toBe(norm(copy.prices.sub));
   });
 });
 
@@ -76,28 +103,62 @@ describe('the price sentence', () => {
     expect(norm(scripts)).toContain(norm(priceSentence));
   });
 
-  it('incl. moms is the one in spec section 1', () => {
-    expect(spec).toContain(norm(priceSentenceInclMoms));
+  it('is the one in spec section 1, with the amounts incl. moms', () => {
+    expect(capture(specRaw, /\| What does it cost\? \| (.+?) _/)).toBe(norm(`${priceSentence} ${priceSentenceInclMoms}`));
   });
 });
 
 describe('website copy in the spec', () => {
-  const sameAsSpec = (label: string, text: string) =>
-    it(label, () => {
-      expect(spec).toContain(norm(text.replace('[Förnamn 2]', '[Förnamn]')));
-    });
+  it('headline and sub-line of Hem', () => {
+    const hem = capture(specRaw, /\*\*Hem\.\*\* "(.+?)" _/);
+    expect(hem).toBe(norm(`${copy.hero.headline.replace('[Förnamn 2]', '[Förnamn]')} ${copy.hero.sub}`));
+  });
 
-  sameAsSpec('headline', copy.hero.headline);
-  sameAsSpec('sub-line', copy.hero.sub);
-  sameAsSpec('what am I tied to', copy.answers.tied.text);
-  copy.called.paragraphs.forEach((p, i) => sameAsSpec(`"Har vi ringt er?" paragraph ${i + 1}`, p));
-  sameAsSpec('"Har vi ringt er?" how to stop', copy.called.stop);
-  sameAsSpec('picture block', `${copy.picture.heading} ${copy.picture.text}`);
-  sameAsSpec('Villkor sub-line', copy.terms.sub);
-  sameAsSpec('Kontakt sub-line', copy.contact.sub);
-  sameAsSpec('the call to action', copy.contact.cta);
-  sameAsSpec('status before filing', copy.status['not-filed']);
-  sameAsSpec('status after filing', copy.status.filed);
+  it('what am I tied to (section 1)', () => {
+    expect(capture(specRaw, /\| What am I tied to\? \| (.+?) _/)).toBe(norm(copy.answers.tied.text));
+  });
+
+  it('"Har vi ringt er?", whole', () => {
+    expect(quoteAfter('**"Har vi ringt er?"** on Hem')).toEqual(
+      [`${copy.called.heading} ${copy.called.paragraphs[0]}`, copy.called.paragraphs[1], copy.called.stop].map(norm),
+    );
+  });
+
+  it('the picture block', () => {
+    expect(capture(specRaw, /the block carries what D-41 asks of that page: "([^"]+)"/)).toBe(
+      norm(`${copy.picture.heading} ${copy.picture.text}`),
+    );
+  });
+
+  it('the Villkor and Kontakt sub-lines', () => {
+    expect(capture(specRaw, /\*\*Villkor\.\*\* "(.+?)" _/)).toBe(norm(copy.terms.sub));
+    expect(capture(specRaw, /\*\*Kontakt\.\*\* "(.+?)" _/)).toBe(norm(copy.contact.sub));
+  });
+
+  it('the call to action', () => {
+    expect(capture(specRaw, /One call to action on every page: "(.+?)"/)).toBe(norm(copy.contact.cta));
+  });
+
+  it('the status lines (spec section 4)', () => {
+    expect(quoteAfter('Before the application is filed:')).toEqual([norm(copy.status['not-filed'])]);
+    expect(quoteAfter('Once it is filed, and only then:')).toEqual([norm(copy.status.filed)]);
+  });
+});
+
+describe('the status lines are the scripts\' [status] and [signatur] sentences', () => {
+  const status = scripts.split('\n').find((l) => l.startsWith('- `[status]`'))!;
+  const signatur = scripts.split('\n').find((l) => l.startsWith('- `[signatur]`'))!;
+  const noOffers = capture(signatur, /and "([^"]+)"/);
+
+  it('before filing', () => {
+    const line = capture(status, /Before the application is filed: "([^"]+)"/);
+    expect(norm(copy.status['not-filed'])).toBe(`${line} ${noOffers}`);
+  });
+
+  it('once filed', () => {
+    const line = capture(status, /Once it is filed, and only then: "([^"]+)"/);
+    expect(norm(copy.status.filed)).toBe(`${line} ${noOffers}`);
+  });
 });
 
 describe('what must never be on the site (spec section 7; scripts rule 7)', () => {

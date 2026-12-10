@@ -24,7 +24,7 @@
 
   /* Space */
   --gutter: 20px;
-  --measure: 34em;
+  --measure: 32em;
   --max: 1160px;
 
   /* Type */
@@ -69,6 +69,12 @@ ol,
 dl,
 dd {
   margin: 0;
+}
+
+/* No single word alone on the last line of a paragraph. */
+p,
+li {
+  text-wrap: pretty;
 }
 
 .wrap {
@@ -137,6 +143,11 @@ a:focus-visible {
 
 a.tel {
   text-decoration: none;
+}
+
+/* An e-mail address is never split at its hyphen or dot. */
+.email {
+  white-space: nowrap;
 }
 
 /* ---------- The van panel ---------- */
@@ -264,6 +275,8 @@ a.tel {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 12px;
+  /* Photos stay small enough that both answers are reached in one scroll. */
+  max-width: 440px;
 }
 
 .founder-photo {
@@ -505,7 +518,9 @@ a.tel {
   align-items: center;
   gap: 0.4em;
   min-height: 56px;
-  padding: 12px 22px;
+  padding: 10px 20px;
+  /* Invisible on pine; in forced-colours mode it draws the button's edge. */
+  border: 2px solid transparent;
   background: var(--pine);
   color: var(--white);
   border-radius: 6px;
@@ -542,9 +557,17 @@ a.cta:focus-visible {
 }
 
 .contact__ways .tel {
-  font-size: 28px;
+  font-size: clamp(22px, 8vw, 28px);
   color: var(--pine);
   padding-block: 6px 4px;
+}
+
+/* Phone and e-mail links big enough to tap (44 px). */
+.contact__ways dd > a,
+.site-footer__address a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 /* ---------- Footer: the back doors of the same van ---------- */
@@ -603,6 +626,8 @@ a.cta:focus-visible {
 
   .site-header .panel__inner {
     display: flex;
+    /* With larger text spacing the number moves under WSM instead of off the panel. */
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: flex-end;
     gap: 24px;
@@ -635,10 +660,6 @@ a.cta:focus-visible {
     font-size: 20px;
   }
 
-  .founders {
-    max-width: 620px;
-  }
-
   .founder-photo {
     aspect-ratio: 4 / 5;
   }
@@ -654,8 +675,9 @@ a.cta:focus-visible {
   }
 
   .hero h1 {
-    font-size: 54px;
+    font-size: clamp(42px, 4.25vw, 54px);
     line-height: 1.08;
+    text-wrap: balance;
   }
 
   .hero__sub {
@@ -714,7 +736,7 @@ a.cta:focus-visible {
 
   .plan {
     display: grid;
-    grid-template-columns: 15em minmax(0, 1fr);
+    grid-template-columns: 11.5em minmax(0, 1fr);
     column-gap: 32px;
     align-items: baseline;
   }
@@ -741,6 +763,8 @@ a.cta:focus-visible {
   .site-footer__status {
     padding-top: 0;
     border-top: 0;
+    /* Clear of the sweep at the right edge. */
+    padding-right: 56px;
   }
 }
 

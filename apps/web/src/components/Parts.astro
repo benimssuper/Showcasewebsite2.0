@@ -5,6 +5,7 @@
  */
 import type { Part } from '../content/copy';
 import { inclMoms, kr } from '../lib/money';
+import { keepTogether } from '../lib/typography';
 
 interface Props {
   parts: readonly Part[];
@@ -15,7 +16,7 @@ const { parts } = Astro.props;
 {
   parts.map((p) =>
     typeof p === 'string' ? (
-      p
+      keepTogether(p)
     ) : (
       <span class="amount"><span class="excl">{kr(p.excl)}</span> <span class="incl">({kr(inclMoms(p.excl))})</span></span>
     ),

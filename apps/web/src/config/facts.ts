@@ -54,8 +54,6 @@ export interface Facts {
     /** True only once Skatteverket has approved F-skatt. */
     fSkatt: boolean;
   };
-  /** The date the seven terms were last changed in docs/sales/scripts-sv.md (S11). */
-  termsChanged: string;
 }
 
 export const facts: Facts = {
@@ -74,36 +72,84 @@ export const facts: Facts = {
     vatNumber: null,
     fSkatt: false,
   },
-  termsChanged: '10 december 2026',
 };
+
+/** A filled-in value, trimmed; null when it is empty or only spaces. */
+export function filled(value: string | null | undefined): string | null {
+  const v = value?.trim();
+  return v ? v : null;
+}
+
+/** "Förnamn Efternamn", or null until both names are filled in. */
+export function fullName(founder: Founder): string | null {
+  const first = filled(founder.firstName);
+  const last = filled(founder.lastName);
+  return first && last ? `${first} ${last}` : null;
+}
 
 /** The facts that are still missing, by the placeholder the documents use. */
 export function missingFacts(f: Facts = facts): string[] {
   const missing: string[] = [];
   f.founders.forEach((founder, i) => {
     const n = i === 0 ? '' : ' 2';
-    if (!founder.firstName) missing.push(`[Förnamn${n}]`);
-    if (!founder.lastName) missing.push(`[Efternamn${n}]`);
-    if (!founder.photo) missing.push(`[foto${n}]`);
+    if (!filled(founder.firstName)) missing.push(`[Förnamn${n}]`);
+    if (!filled(founder.lastName)) missing.push(`[Efternamn${n}]`);
+    if (!filled(founder.photo)) missing.push(`[foto${n}]`);
   });
-  if (!f.phone) missing.push('[telefonnummer]');
-  if (!f.email) missing.push('[e-postadress]');
-  if (!f.domain) missing.push('[wsm-domän]');
-  if (!f.postalAddress?.length) missing.push('[postadress]');
+  if (!filled(f.phone)) missing.push('[telefonnummer]');
+  if (!filled(f.email)) missing.push('[e-postadress]');
+  if (!filled(f.domain)) missing.push('[wsm-domän]');
+  if (!f.postalAddress?.some((line) => filled(line))) missing.push('[postadress]');
   if (f.company.stage === 'registered') {
-    if (!f.company.registeredName) missing.push('[Bolagsnamn]');
-    if (!f.company.orgNumber) missing.push('[org.nr]');
+    if (!filled(f.company.registeredName)) missing.push('[Bolagsnamn]');
+    if (!filled(f.company.orgNumber)) missing.push('[org.nr]');
   }
   return missing;
 }
 
-/** "+46701234567" from "070-123 45 67", for tel: links. */
+/**
+ * "tel:+46701234567" from "070-123 45 67", "+46 (0)70-123 45 67" or
+ * "0046 70 123 45 67". Throws on anything that is not a Swedish number, so a
+ * typo fails the build instead of publishing a link that rings nobody.
+ */
 export function phoneHref(display: string): string {
-  const digits = display.replace(/[^\d+]/g, '');
+  const digits = display.replace(/\(0\)/g, '').replace(/[^\d+]/g, '');
   const international = digits.startsWith('+')
     ? digits
     : digits.startsWith('00')
       ? `+${digits.slice(2)}`
-      : `+46${digits.replace(/^0/, '')}`;
+      : digits.startsWith('0')
+        ? `+46${digits.slice(1)}`
+        : null;
+  if (!international || !/^\+46[1-9]\d{6,9}$/.test(international)) {
+    throw new Error(`Not a Swedish phone number: "${display}" (src/config/facts.ts)`);
+  }
   return `tel:${international}`;
+}
+
+/**
+ * Throws when a filled-in fact has the wrong shape. Called when the page is
+ * built, so that a mistake stops the build instead of going live.
+ */
+export function validateFacts(f: Facts = facts): void {
+  const problems: string[] = [];
+  const phone = filled(f.phone);
+  if (phone) {
+    try {
+      phoneHref(phone);
+    } catch (e) {
+      problems.push((e as Error).message);
+    }
+  }
+  const email = filled(f.email);
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    problems.push(`email: "${f.email}" is not an e-mail address`);
+  }
+  const domain = filled(f.domain);
+  if (domain && !/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(domain)) {
+    problems.push(`domain: "${f.domain}" should be written like example.se: lower case, no https://, no slash`);
+  }
+  if (problems.length) {
+    throw new Error(`Facts to correct in src/config/facts.ts:\n- ${problems.join('\n- ')}`);
+  }
 }

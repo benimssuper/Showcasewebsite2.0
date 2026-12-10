@@ -4,7 +4,7 @@
  * (spec section 8; R13 Q12). A page is indexed only when every fact in
  * src/config/facts.ts is filled in: until then it is a draft.
  */
-import { facts, missingFacts } from '../config/facts';
+import { facts, filled, missingFacts, validateFacts } from '../config/facts';
 import { copy } from '../content/copy';
 // Archivo, self-hosted (no request to another domain). Weight and width axes:
 // the width axis gives the van lettering. Only the latin file is downloaded.
@@ -18,8 +18,10 @@ interface Props {
 }
 
 const { title = copy.meta.title, description = copy.meta.description } = Astro.props;
+validateFacts(); // a fact with the wrong shape stops the build
 const draft = missingFacts().length > 0;
-const canonical = facts.domain ? `https://${facts.domain}${Astro.url.pathname}` : null;
+const domain = filled(facts.domain);
+const canonical = domain ? `https://${domain}${Astro.url.pathname}` : null;
 ---
 <!doctype html>
 <html lang="sv">

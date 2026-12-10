@@ -13,22 +13,29 @@ import Fill from '../components/Fill.astro';
 import Parts from '../components/Parts.astro';
 import FounderPhoto from '../components/FounderPhoto.astro';
 import Stripe from '../components/Stripe.astro';
-import { facts, type Founder } from '../config/facts';
-import { copy, plans, priceSentence, priceSentenceInclMoms, terms } from '../content/copy';
+import { facts, filled, fullName } from '../config/facts';
+import {
+  copy,
+  nameToken,
+  plans,
+  priceSentenceInclMoms,
+  priceSentenceRuns,
+  terms,
+  termsChanged,
+} from '../content/copy';
+import { keepTogether } from '../lib/typography';
 
-const fullName = (f: Founder) => (f.firstName && f.lastName ? `${f.firstName} ${f.lastName}` : null);
-const nameToken = (i: number) => (i === 0 ? '[Förnamn Efternamn]' : '[Förnamn Efternamn 2]');
-
-const ctaHref = facts.email
-  ? `mailto:${facts.email}?subject=${encodeURIComponent(copy.contact.cta)}`
-  : null;
+const email = filled(facts.email);
+// The subject keeps ordinary spaces: keepTogether is for the page only.
+const ctaHref = email ? `mailto:${email}?subject=${encodeURIComponent(copy.contact.cta)}` : null;
 const { company } = facts;
+const address = facts.postalAddress?.map((line) => filled(line)).filter((line) => line !== null) ?? [];
 ---
 <Base>
   <header class="site-header">
     <div class="panel">
       <div class="panel__inner">
-        <a class="brand" href="/" aria-label="WSM, till början av sidan"><span class="livery">WSM</span></a>
+        <a class="brand" href="/" aria-label={copy.header.brandLabel}><span class="livery">WSM</span></a>
         <p class="header-phone">
           <span class="header-phone__label">{copy.header.phoneLabel}</span>{' '}
           <Fill text="[telefonnummer]" />
@@ -62,16 +69,19 @@ const { company } = facts;
       </ul>
     </section>
 
-    <section class="answers" aria-label="Pris och villkor i korthet">
+    <section class="answers" aria-label={copy.answers.label}>
       <div class="wrap answers__grid">
         <div class="answer">
           <h2>{copy.answers.cost.question}</h2>
-          <p>{priceSentence} {priceSentenceInclMoms}</p>
+          <p>
+            {priceSentenceRuns.map((r) => (typeof r === 'string' ? r : <span class="excl">{r.amount}</span>))}{' '}
+            {priceSentenceInclMoms}
+          </p>
           <p class="answer__more"><a href="#priser">{copy.answers.cost.link}</a></p>
         </div>
         <div class="answer">
           <h2>{copy.answers.tied.question}</h2>
-          <p>{copy.answers.tied.text}</p>
+          <p>{keepTogether(copy.answers.tied.text)}</p>
           <p class="answer__more"><a href="#villkor">{copy.answers.tied.link}</a></p>
         </div>
       </div>
@@ -92,7 +102,7 @@ const { company } = facts;
     <section class="section prices wrap" id="priser" aria-labelledby="priser-rubrik">
       <h2 class="section__title" id="priser-rubrik">{copy.prices.heading}</h2>
       <div class="section__body">
-        <p class="section-sub">{copy.prices.sub}</p>
+        <p class="section-sub">{keepTogether(copy.prices.sub)}</p>
         <ul class="plans" role="list">
           {
             plans.map((plan) => (
@@ -124,12 +134,12 @@ const { company } = facts;
           {
             terms.map((term, i) => (
               <li id={`villkor-${i + 1}`}>
-                <strong>{term.lead}</strong> <Parts parts={term.rest} />
+                <strong>{keepTogether(term.lead)}</strong> <Parts parts={term.rest} />
               </li>
             ))
           }
         </ol>
-        <p class="terms__changed">{copy.terms.changed} {facts.termsChanged}.</p>
+        <p class="terms__changed">{copy.terms.changed} {keepTogether(termsChanged)}.</p>
       </div>
     </section>
 
@@ -139,10 +149,10 @@ const { company } = facts;
         <p class="section-sub">{copy.contact.sub}</p>
         {
           ctaHref ? (
-            <a class="cta" href={ctaHref}>{copy.contact.cta}</a>
+            <a class="cta" href={ctaHref}>{keepTogether(copy.contact.cta)}</a>
           ) : (
             <p class="cta cta--draft">
-              {copy.contact.cta}{' '}
+              {keepTogether(copy.contact.cta)}{' '}
               <span class="placeholder" data-placeholder>[e-postadress]</span>
             </p>
           )
@@ -181,8 +191,8 @@ const { company } = facts;
         </p>
         <address class="site-footer__address">
           {
-            facts.postalAddress?.length ? (
-              facts.postalAddress.map((line) => <span>{line}</span>)
+            address.length ? (
+              address.map((line) => <span>{line}</span>)
             ) : (
               <span><span class="placeholder" data-placeholder>[postadress]</span></span>
             )
@@ -193,11 +203,12 @@ const { company } = facts;
         {
           company.stage === 'registered' ? (
             <p class="site-footer__company">
-              <span>{company.registeredName ?? <span class="placeholder" data-placeholder>[Bolagsnamn]</span>}</span>
+              <span>{filled(company.registeredName) ?? <span class="placeholder" data-placeholder>[Bolagsnamn]</span>}</span>
               <span>
-                {copy.footer.orgNumber} {company.orgNumber ?? <span class="placeholder" data-placeholder>[org.nr]</span>}
+                {copy.footer.orgNumber}{' '}
+                {filled(company.orgNumber) ?? <span class="placeholder" data-placeholder>[org.nr]</span>}
               </span>
-              {company.vatNumber && (
+              {filled(company.vatNumber) && (
                 <span>
                   {copy.footer.vatNumber} {company.vatNumber}
                 </span>
