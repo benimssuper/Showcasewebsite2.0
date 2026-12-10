@@ -17,7 +17,7 @@ code for customer sites. There is no application code yet.
 | Answer the questions that are waiting for you | [`docs/open-questions.md`](docs/open-questions.md) |
 | Know the prices and terms | [`docs/business/offer-and-pricing.md`](docs/business/offer-and-pricing.md) |
 | Check whether the numbers work | [`docs/business/finance-model.md`](docs/business/finance-model.md) |
-| Make calls tomorrow | [`docs/sales/outbound-playbook.md`](docs/sales/outbound-playbook.md) and [`docs/sales/scripts-sv.md`](docs/sales/scripts-sv.md) |
+| Prepare and make the first calls | [`docs/sales/outbound-playbook.md`](docs/sales/outbound-playbook.md) and [`docs/sales/scripts-sv.md`](docs/sales/scripts-sv.md) |
 | Register the company | [`docs/company/company-setup-sweden.md`](docs/company/company-setup-sweden.md) |
 | Write the partnership agreement | [`docs/company/founder-agreement-outline.md`](docs/company/founder-agreement-outline.md) |
 | Draft the customer agreement | [`docs/company/customer-terms-outline.md`](docs/company/customer-terms-outline.md) |

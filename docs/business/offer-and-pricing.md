@@ -1,6 +1,6 @@
 # Offer and pricing
 
-_Version 1.2, 9 December 2026 (after research runs 1 and 2). All prices in SEK **excluding moms**
+_Version 1.3, 10 December 2026 (after research runs 1 and 2 and the red-team review). All prices in SEK **excluding moms**
 (25 % is added on the invoice). Decisions referenced as D-xx are in
 [`../decisions.md`](../decisions.md)._
 
@@ -24,7 +24,7 @@ The research is blunt about this, so the offer should be too.
 | No binding period | **No longer.** At least three Swedish providers publish it. It is a condition for being trusted | R08, R07 |
 | A free sketch before you pay | **No.** At least three competitors offer it, on request | R08, R12 |
 | Built with AI | **No.** It is now normal, and not something to lead with | R07 |
-| The design is already made when WSM first gets in touch | **Yes.** Nobody was found doing this in Sweden | R12, R07 |
+| The design is already made when WSM first gets in touch | **Probably, and easy to copy.** Not found in one Swedish search. A company gets the picture in the first email; a sole trader sees it only after a yes, at a visit or in a letter (D-20) | R12, R07 (one search, not proof) |
 | Two named people from the same town, who can come by | **Yes.** A call centre or an online-only seller cannot copy it | R11, R07, R14 |
 | Written terms that answer every official scam warning, point by point | **Yes**, as a package | R11 §1 |
 | "We do all of it" — text, Google profile, domain, changes | Partly. Rivals include changes too, but nearly half of owners without a site say nobody has time for one | R09 fact-check |
@@ -55,8 +55,11 @@ The typical buyer has no website, an outdated one, or only a Facebook, Instagram
 | Who owns the site | WSM while the subscription runs; buy-out possible (D-12) | Same as A | The customer |
 | Best for | Most customers | Owners who cannot pay anything up front | Owners who dislike subscriptions |
 
-How to say it on the phone: _"Det kostar ungefär en tusenlapp i månaden första året, exklusive moms,
-och ni väljer själva hur ni vill betala."_
+How to say it on the phone — the real figures, never a monthly average that hides the start fee:
+"Antingen 995 kronor i månaden utan startavgift, eller 4 900 kronor i start och 595 kronor i
+månaden. Allt exklusive moms. Det finns också ett engångspris." _(Either 995 kr a month with no
+start fee, or 4,900 kr to start and 595 kr a month. All excluding moms. There is also a one-off
+price.)_
 
 Year 2 is very different between the plans. Plan C brings WSM the least from year 2 on, plan B the
 most. Which plan WSM wants most customers on, and whether year-2 prices should be evened out, is an
@@ -64,9 +67,10 @@ open question (Q-37).
 
 ### Included in every plan (D-14)
 
-- **Your Google Business Profile set up or cleaned up**, with the same facts as the site, so that
-  Google and AI assistants describe the business correctly. The profile stays yours.
 - Design and build of the site: one long page or up to about 5 pages
+- **Your Google Business Profile created or reviewed together with you**, with the same facts as
+  the site, so that Google and AI assistants describe the business correctly. The profile stays
+  yours. It moves to the top of this list once WSM has done one from start to finish (D-14)
 - Swedish text written from a short intake (the owner answers a few questions; WSM writes)
 - Hosting, SSL certificate, backups
 - A .se domain **registered in the customer's name**. WSM pays the yearly fee for a new domain; a
@@ -92,33 +96,37 @@ WSM promises correct facts and a site that works. It never promises a position o
 | Extra change time beyond the included hour | 750 kr/hour |
 | Webshop (cart and checkout) | Separate quote; hosted shop platform or payment links (D-17) |
 
-### Founding-customer offer (D-18)
+### Founding-customer price (D-18)
 
-The first 5 customers get the start fee halved (plan A: 2,450 kr + 595 kr/month) in return for
-permission to show their site as an example. WSM asks for an honest Google review afterwards; it is
-a request, never a condition of the discount. Use the offer in meetings and written offers. **Do not
-open a cold call with "we need reference customers"** — that phrase is the classic opening of the
-website phone scam.
+The first 5 customers pay half the start fee on plan A (2,450 kr + 595 kr/month) or 2,450 kr less on
+plan C (10,450 kr). Plan B has no start fee and no discount. The price is written in ordinary type
+in the offer, with nothing asked in return; a written offer is valid for 30 days.
+
+Two requests go to **every** customer and are tied to no price: permission to show the site as an
+example, and an honest Google review three to four weeks after launch. **Never say "we need
+reference customers"**, and never offer a discount "in return for" anything — that is the classic
+opening of the website phone scam.
 
 ## Terms in plain language (D-08 to D-12, D-40)
 
 1. **No binding period.** Cancel any time by email; the service runs to the end of the month
    already paid.
 2. **You see the design before you pay.** The first invoice is sent when the owner approves the
-   design, with 10 days to pay, and the site goes live on their domain when it is paid. Monthly fees
-   are invoiced in advance.
+   design, with 10 days to pay, and the site goes live on their domain when it is paid. On plan A
+   it carries the start fee and the first month. Monthly fees are invoiced in advance.
 3. **The domain is always yours.** It is registered in the customer's name. WSM never holds a
    domain or an email address hostage.
 4. **If invoices are not paid,** WSM sends a reminder, then a written warning, then takes the site
    offline 30 days after the due date and closes it after 60 days.
 5. **Leaving with the site.** Plan C customers own their site. Plan A and B customers can buy the
-   site out at any time, at a price that falls every month: 12,900 kr minus the start fee paid,
-   minus 300 kr (plan A) or 500 kr (plan B) for each month paid. After 24 paid months it is free on
-   request.
+   site out at any time, at a price that falls every month: on plan A 8,000 kr minus 300 kr for
+   each month paid, on plan B 12,900 kr minus 500 kr for each month paid. After 24 paid months it
+   is free on request. If WSM stops offering the service, the customer gets the site and its files
+   at no cost (D-11).
 6. **Written confirmation, always.** Nothing agreed on the phone counts until the customer has
    received the offer by email and answered yes in writing.
-7. **14 days to change your mind.** A new customer can cancel within 14 days of the written yes and
-   get everything paid back (D-40, proposed).
+7. **14 days to change your mind.** A new customer can cancel up to 14 days after the site goes
+   live on their domain and get everything paid back (D-40, proposed).
 
 These seven points go on WSM's website word for word. Points 6 and 7 are WSM's own promises, not
 legal duties: between businesses an oral yes is binding and there is no right of withdrawal
@@ -126,8 +134,9 @@ legal duties: between businesses an oral yes is binding and there is no right of
 and closing it voluntarily is the point.
 
 The legal text behind the seven points is outlined in
-[`../company/customer-terms-outline.md`](../company/customer-terms-outline.md) and must be checked
-before the first contract is signed. What the law lets WSM charge a late payer is fixed: interest at
+[`../company/customer-terms-outline.md`](../company/customer-terms-outline.md). No written offer
+goes out until those terms exist in Swedish, an adviser has read them, and they are attached to the
+offer as part of it (D-47). What the law lets WSM charge a late payer is fixed: interest at
 the reference rate plus 8 percentage points, 450 kr in late-payment compensation, and a 60 kr
 reminder fee if the terms say so (R13 Q10).
 
@@ -137,6 +146,10 @@ reminder fee if the terms say so (R13 Q10).
 | 12 months paid | 4,400 kr | 6,900 kr |
 | 18 months paid | 2,600 kr | 3,900 kr |
 | 24 months paid | free on request | free on request |
+
+The table holds for founding customers too: the list start fee is deducted, not the fee they paid.
+After a buy-out the customer pays the 295 kr care plan for hosting and changes, or moves the site
+(D-12, Q-14).
 
 ## Why this price level
 
@@ -192,10 +205,8 @@ hours of work. That is the accepted cost of D-08. Two rules keep it under contro
 
 ## Discount rules
 
-- The only standing discount is the founding-customer offer (first 5 customers).
-- Annual prepayment: 2 months free on the monthly fee (pay for 10, get 12). The customer can still
-  leave; unused whole months are refunded.
-- No other discounts on the phone. If price is the objection, move the customer between plans A, B
+- The only discount is the founding-customer price (first 5 customers, D-18).
+- No other discounts, on the phone or in writing. If price is the objection, move the customer between plans A, B
   and C instead of lowering a price.
 
 ## The fallback offer, if the checkpoint is missed

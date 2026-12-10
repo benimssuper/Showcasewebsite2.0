@@ -14,7 +14,7 @@ application code yet.**
 ## Read these first
 
 1. [`docs/decisions.md`](docs/decisions.md) — every decision, with an ID (D-01 to D-51) and a status. **Source of truth.**
-2. [`plan.md`](plan.md) — phases, dated tasks, targets.
+2. [`plan.md`](plan.md) — phases, dated tasks, targets. Dated tasks live only here.
 3. [`progress.md`](progress.md) — what is done, what is blocked, what is next.
 4. [`docs/founder-interview.md`](docs/founder-interview.md) — what the founders actually said.
 
@@ -78,7 +78,7 @@ application code yet.**
 
 - Static sites built with Astro and TypeScript, hosted on Cloudflare, pnpm workspaces.
 - Planned layout: `apps/web` (WSM's site), `packages/ui` (shared sections), `packages/site-kit`
-  (site config schema, SEO helpers), `kits/` (salon, restaurant, trades), `sites/<slug>/` (one folder
+  (site config schema, SEO helpers), `kits/` (trades first, then salon, restaurant, one-page — D-39), `sites/<slug>/` (one folder
   per prospect or customer), `tools/`, `docs/`.
 - Customers get no CMS: content is in files and WSM makes the changes (D-36).
 - Booking, ordering and payments are linked or embedded, never built (D-37).

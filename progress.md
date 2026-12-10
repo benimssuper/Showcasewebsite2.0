@@ -6,7 +6,7 @@ _Updated at the end of every working session and every Friday. Newest entries fi
 
 | Area | Status |
 |---|---|
-| Founder interview | **Done** — 32 questions answered ([record](docs/founder-interview.md)) |
+| Founder interview | **Done** — 32 questions in eight rounds, recorded as 27 answers ([record](docs/founder-interview.md)) |
 | Decisions | **v1.2** — 51 decisions: 15 decided by the founders, 32 proposed, 4 partly proposed ([log](docs/decisions.md)) |
 | Research | **13 reports done.** Fact-checked: R08–R14. Not yet fact-checked: R01–R04, R06, R07. One-page [summary](docs/research/summary.md); [index](docs/research/README.md) |
 | Offer and price list | **v1.2** — same prices; the reasoning was corrected after the fact-check: the prices are mid-market and matched by competitors, not a gap ([offer](docs/business/offer-and-pricing.md)) |
